@@ -1,6 +1,6 @@
 In this example a rdl viewer is created and then we assign a .net DataTable as the data for the reports DataSet "DataSetNameInYourReport".
 
-``
+```C#
 using fyiReporting.RDL;
 using fyiReporting.RdlViewer;
 using fyiReporting.Data;
@@ -14,4 +14,4 @@ rdlView.Parameters += string.Format("&parameter_name={0}", "What ever you want t
 rdlView.Report.DataSets["DataSetNameInYourReport"].SetData(YourDataTable);  
 
 rdlView.Rebuild();
-``
+```
