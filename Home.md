@@ -1,1 +1,1 @@
-Welcome to the My-FyiReporting wiki!
+Go to the [contents page](https://github.com/majorsilence/My-FyiReporting/wiki/_pages).
