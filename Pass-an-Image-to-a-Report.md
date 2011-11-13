@@ -2,13 +2,13 @@ In this example an image is passed to a report to be displayed.  You must conver
 
 IN the report you need an image.  Once the image is on the report right click it and select properties.  In the Image tab in the source groupbox make sure the Database radio button is selected and the combobox is image/jpeg.  In the function line below make sure you have =Convert.FromBase64String(Parameters!image_parameter_name.Value)
 
-Image field on the report.
+Image field on the report:
 ```
 =Convert.FromBase64String(Parameters!image_parameter_name.Value)
 ```
 
 
-C# source code.
+C# source code:
 ```C#
 using System.IO;
 using fyiReporting.RDL;
