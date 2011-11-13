@@ -6,13 +6,15 @@ using fyiReporting.RDL;
 using fyiReporting.RdlViewer;
 using fyiReporting.Data;
 
-
-Bitmap yourImage = (Bitmap)ResizeImage("\\the\Path\to\your\image.jpg", 75, 50);
-string base64Image = Image2Base64(yourImage);
-
 fyiReporting.RdlViewer rdlView = new fyiReporting.RdlViewer.RdlViewer();
 rdlView.ShowWaitDialog = false; //  If not set to false immediately this causes thread exceptions.
 rdlView.SourceFile = "\path\to\your\report.rdl";
+
+// Setup the image to be passed into the report
+Bitmap yourImage = (Bitmap)ResizeImage("\\the\Path\to\your\image.jpg", 75, 50);
+string base64Image = Image2Base64(yourImage);
+
+// This is where you pass your image into the report.
 rdlView.Parameters += string.Format("&image_parameter_name={0}", base64Image);
 
 // This table needs to match the one you are setting
