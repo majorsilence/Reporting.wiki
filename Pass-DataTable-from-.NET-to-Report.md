@@ -14,5 +14,4 @@ rdlView.Parameters += string.Format("&parameter_name={0}", "What ever you want t
 rdlView.Report.DataSets["DataSetNameInYourReport"].SetData(YourDataTable);  
 
 rdlView.Rebuild();
-
 ``
