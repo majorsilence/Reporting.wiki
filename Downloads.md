@@ -5,6 +5,12 @@ Currently all downloads are for target type AnyCPU.  There are problems with thi
 
 32 bit
 Will be added soon.  This should work with all data providers.  The only problem then is that your program must be built as 32bit.
+* MS SQL
+* SQLite
+* MySQL
+* PostgreSQL
+* everything else
+
 
 64 bit 
 Will be added soon.  Only compatible with a few data providers.  The good thing is that it is not that small of a list.
