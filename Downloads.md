@@ -9,11 +9,31 @@ Will be added soon.  This should work with all data providers.  The only problem
 * SQLite
 * MySQL
 * PostgreSQL
+* Firebird.NET
+* OracleSp
+* ODBC
+* OLEDB
+* XML
+* WebService
+* WebLog
+* Text
+* iTunes
+* FileDirectory
+* BarCode EAN-13
+* BarCode Bookland
 * everything else
 
 
 # 64 bit 
 Will be added soon.  Only compatible with a few data providers.  The good thing is that it is not that small of a list.
-
-
-
+* MS SQL
+* ODBC
+* OLEDB
+* XML
+* WebService
+* WebLog
+* Text
+* iTunes
+* FileDirectory
+* BarCode EAN-13
+* BarCode Bookland
