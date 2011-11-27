@@ -24,7 +24,7 @@ Will be added soon.  This should work with all data providers.  The only problem
 * everything else
 
 
-# 64 bit 
+64 bit 
 Will be added soon.  Only compatible with a few data providers.  The good thing is that it is not that small of a list.
 * MS SQL
 * ODBC
