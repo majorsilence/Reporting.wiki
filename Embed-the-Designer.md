@@ -11,6 +11,20 @@ System.Drawing.Icon a = new Icon(@"Path\to\yourIcon.ico");
 designer.Icon = a;
 ```
 
+# Track file saves - C Sharp
+```C#
+fyiReporting.RdlDesign.RdlDesigner designer = new fyiReporting.RdlDesign.RdlDesigner("myFyiChannel", false);
+designer.Show();
+designer.OpenFile(@"Path\to\a\report.rdl");
+
+designer.SavedFileEvent += new fyiReporting.RdlDesign.RdlDesignerSavedFileEventHandler(designer_SavedFileEvent);
+
+void designer_SavedFileEvent(object sender, fyiReporting.RdlDesign.RdlDesignerSavedFileEvent e)
+{
+    System.Console.WriteLine(e.FilePath.AbsolutePath);
+}
+```
+
 # Simple Usage VB.NET
 ```VB
 Dim designer As New fyiReporting.RdlDesign.RdlDesigner("myFyiChannel", false)
