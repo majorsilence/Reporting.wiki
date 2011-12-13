@@ -5,6 +5,10 @@ In your project add a new reference to RdlDesigner.exe.  Once that is done you c
 fyiReporting.RdlDesign.RdlDesigner designer = new fyiReporting.RdlDesign.RdlDesigner("myFyiChannel");
 designer.Show();
 designer.OpenFile(@"Path\to\a\report.rdl");
+
+designer.Text = "Test Window";
+System.Drawing.Icon a = new Icon(@"Path\to\yourIcon.ico");
+designer.Icon = a;
 ```
 
 # Simple Usage VB.NET
@@ -12,6 +16,10 @@ designer.OpenFile(@"Path\to\a\report.rdl");
 Dim designer As New fyiReporting.RdlDesign.RdlDesigner("myFyiChannel")
 designer.Show() 
 designer.OpenFile("Path\to\a\report.rdl")
+
+designer.Text = "Test Window"
+Dim a As New System.Drawing.Icon(@"Path\to\yourIcon.ico")
+designer.Icon = a
 ```
 
 At the time of this writing that is all that is supported when using the designer.  More methods, properties, and events will be added to make it easier to work with in the future.
