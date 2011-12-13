@@ -2,7 +2,7 @@ In your project add a new reference to RdlDesigner.exe.  Once that is done you c
 
 # Simple Usage C Sharp
 ```C#
-fyiReporting.RdlDesign.RdlDesigner designer = new fyiReporting.RdlDesign.RdlDesigner("myFyiChannel");
+fyiReporting.RdlDesign.RdlDesigner designer = new fyiReporting.RdlDesign.RdlDesigner("myFyiChannel", false);
 designer.Show();
 designer.OpenFile(@"Path\to\a\report.rdl");
 
@@ -13,7 +13,7 @@ designer.Icon = a;
 
 # Simple Usage VB.NET
 ```VB
-Dim designer As New fyiReporting.RdlDesign.RdlDesigner("myFyiChannel")
+Dim designer As New fyiReporting.RdlDesign.RdlDesigner("myFyiChannel", false)
 designer.Show() 
 designer.OpenFile("Path\to\a\report.rdl")
 
