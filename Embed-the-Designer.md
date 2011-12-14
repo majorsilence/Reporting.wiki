@@ -27,7 +27,7 @@ void designer_SavedFileEvent(object sender, fyiReporting.RdlDesign.RdlDesignerSa
 
 # Create a new report - C Sharp
 ```C#
-DialogDatabase dlgDB = new DialogDatabase(this)
+DialogDatabase dlgDB = new fyiReporting.RdlDesign.DialogDatabase(this)
 dlgDB.SetConnection("The Connection String", false, DialogDatabase.ConnectionType.SQLITE);
 dlgDB.ShowDialog();
 if (dlgDB.DialogResult == DialogResult.OK)
