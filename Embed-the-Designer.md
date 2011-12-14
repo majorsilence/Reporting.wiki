@@ -25,6 +25,19 @@ void designer_SavedFileEvent(object sender, fyiReporting.RdlDesign.RdlDesignerSa
 }
 ```
 
+# Create a new report - C Sharp
+```C#
+DialogDatabase dlgDB = new DialogDatabase(this)
+dlgDB.SetConnection("The Connection String", false, DialogDatabase.ConnectionType.SQLITE);
+dlgDB.ShowDialog();
+if (dlgDB.DialogResult == DialogResult.OK)
+{
+    string rdl = dlgDB.ResultReport;
+    System.IO.File.WriteAllText("Path\to\new\report.rdl", dlgDB.ResultReport);
+}
+
+```
+
 # Simple Usage VB.NET
 ```VB
 Dim designer As New fyiReporting.RdlDesign.RdlDesigner("myFyiChannel", false)
