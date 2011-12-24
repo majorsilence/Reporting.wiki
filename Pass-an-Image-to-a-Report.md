@@ -1,4 +1,4 @@
-In this example an image is passed to a report to be displayed.  You must convert any image you want to pass in to the report int a base64 string.  Then once passed to the report as a string parameter your report will convert it back into an image.
+In this example an image is passed to a report to be displayed.  You must convert any image you want to pass in to the report into a base64 string.  Then once passed to the report as a string parameter your report will convert it back into an image.
 
 IN the report you need an image.  Once the image is on the report right click it and select properties.  In the Image tab in the source groupbox make sure the Database radio button is selected and the combobox is image/jpeg.  In the function line below make sure you have =Convert.FromBase64String(Parameters!image_parameter_name.Value)
 
