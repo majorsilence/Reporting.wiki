@@ -7,3 +7,16 @@ There is a file called RdlEngineConfig.xml that has paths to all the databases t
 * Firebird.NET 2.0
 * Firebird.NET
 * MySQL.NET
+
+## Sqlite Mono
+When using SQLite on Linux or Mac using mono the data provider section (in RdlEngineConfig.xml) will be different then when running on Windows.  The the section should look the following.  As you can tell the ClassName and CodeModule is different.
+
+```xml
+<DataSource> 
+	<DataProvider>SQLite</DataProvider> 
+    	<CodeModule>/usr/lib/mono/4.0/Mono.Data.Sqlite.dll</CodeModule> 
+    	<ClassName>Mono.Data.Sqlite.SqliteConnection</ClassName> 
+    	<TableSelect>SELECT name FROM sqlite_master WHERE type = 'table'</TableSelect> 
+    	<Interface>SQL</Interface> 
+</DataSource>
+```
