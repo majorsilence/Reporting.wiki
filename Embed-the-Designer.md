@@ -11,6 +11,21 @@ System.Drawing.Icon a = new Icon(@"Path\to\yourIcon.ico");
 designer.Icon = a;
 ```
 
+NOTE 1:  Each open concurrent open designer window must have its own unieque name passed in place of "myFyiChannel".
+
+
+
+NOTE 2:  You can open multiple reports with one designer by calling the OpenFile function on multiple reports.
+```C#
+fyiReporting.RdlDesign.RdlDesigner designer = new fyiReporting.RdlDesign.RdlDesigner("myFyiChannel", false);
+designer.Show();
+
+designer.OpenFile(@"SimpleTest1.rdl");
+designer.OpenFile(@"SimpleTest2.rdl");
+designer.OpenFile(@"SimpleTest3.rdl");
+
+```
+
 # Track file saves - C Sharp
 ```C#
 fyiReporting.RdlDesign.RdlDesigner designer = new fyiReporting.RdlDesign.RdlDesigner("myFyiChannel", false);
