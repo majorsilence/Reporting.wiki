@@ -1,4 +1,4 @@
-The latest binary downloads are always available from [http://files.majorsilence.com/myfyireporting/](http://files.majorsilence.com/myfyireporting/)
+The latest binary downloads are always available from [https://github.com/majorsilence/My-FyiReporting/downloads/](https://github.com/majorsilence/My-FyiReporting/downloads)
 
 All downloads are available for .net 3.5 and 4.0.  Both builds are available for 32bit and 64bit.
 
