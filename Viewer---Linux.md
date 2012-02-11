@@ -28,7 +28,7 @@ The example below is a full working example.
      viewer.LoadReport(new Uri(@"/home/peter/Projects/My-FyiReporting/Examples/SqliteExamples/SimpleTest3WithParameters.rdl"), 
          "TestParam1=Hello and Goodbye&TestParam2=Testing parameter 2"); 
  
-     // Add the gtk# viewer to the form  
+     // Add the gtk sharp viewer to the form  
      myWin.Add(viewer);
     
      myWin.ShowAll();
