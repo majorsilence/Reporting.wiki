@@ -37,3 +37,7 @@ The example below is a full working example.
    }
  }
 ```
+
+## Requirements
+Make sure to include RdlEngineConfig.xml and setup the path to the database provider assembly (see https://github.com/majorsilence/My-FyiReporting/wiki/Database-Providers-Howto)
+
