@@ -12,7 +12,7 @@ The code above is passing in the filepath to the report and the parameters that 
 
 The example below is a full working example.
 
-'''C#
+```C#
  using System;
  using Gtk;
  
