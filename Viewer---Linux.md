@@ -4,7 +4,8 @@ Lets say I added a new instance of the RdlGtkViewer class called rdlgtkviewer1 t
 
 ```C#
 RdlGtkViewer viewer = new RdlGtkViewer();
-viewer.LoadReport(new Uri(@"/home/peter/Projects/My-FyiReporting/Examples/SqliteExamples/SimpleTest3WithParameters.rdl"), "TestParam1=Hello and Goodbye&TestParam2=Testing parameter 2"); 
+viewer.LoadReport(new Uri(@"/home/peter/Projects/My-FyiReporting/Examples/SqliteExamples/SimpleTest3WithParameters.rdl"), 
+    "TestParam1=Hello and Goodbye&TestParam2=Testing parameter 2"); 
 ```
 
 The code above is passing in the filepath to the report and the parameters that the reports takes.
