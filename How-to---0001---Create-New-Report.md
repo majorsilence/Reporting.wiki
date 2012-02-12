@@ -14,3 +14,12 @@ If you want parameter the next thing to do is go to the parameters tab and add s
 Now for the most important step, open the SQL tab to enter the SQL statement that will pull back the data.  On the left side you will see a list of tables that you can select the data from.  You can select a table and click the &gt;&gt; button to add all the columns from a table to the report.  You can also write your own SQL to do a custom select.
 
 ![Report SQL Statement](images/fyi-0001-new-report-report-sql.png)
+
+You can add grouping if applicable to the report.
+![Report Grouping](images/fyi-0001-new-report-report-grouping.png)
+
+Next you can review the report XML syntax if you want.
+![Report Syntax](images/fyi-0001-new-report-report-syntax.png)
+
+Finally you can preview the report before creating it to see if it contains the information that you want.
+![Report Preview](images/fyi-0001-new-report-report-preview.png)
