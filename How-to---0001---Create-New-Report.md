@@ -23,3 +23,6 @@ Next you can review the report XML syntax if you want.
 
 Finally you can preview the report before creating it to see if it contains the information that you want.
 ![Report Preview](images/fyi-0001-new-report-report-preview.png)
+
+You are now done.  To have the report created all you need to do is click the OK button.  Once that is done the report will open in the designer and is ready for you to start editing.
+![Report Designer](images/fyi-0001-new-report.png)
