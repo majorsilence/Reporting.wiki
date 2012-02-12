@@ -4,3 +4,6 @@ Find RdlDesigner in your start menu or in folder you downloaded it into.  Run Rd
 
 Enter the report information.  Select the report type.  Select the page orientation that the report will use.
 ![Basic Report Info](images/fyi-0001-new-report-report-info.png)
+
+Now enter the connection info that the report will use to connect to the data source.  This example is using sqlite but there are many other options.  Some other connection options are: SQL (Microsoft), ODBC, OLEDB, Oracle, MySQL, Firebird, PostgreSQL and others.
+![Report Connection Info](images/fyi-0001-new-report-connection.png)
