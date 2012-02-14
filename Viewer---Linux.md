@@ -46,4 +46,4 @@ Make sure to include RdlEngineConfig.xml and setup the path to the database prov
 You will need a reference to poppler-sharp.dll.  On ubuntu install the package libpopplier-cil. There is one problem with this package; it does not show up in the reference list in MonoDevelop. So you will need to browse to the dll. On my system it was in\usr\lib\poppler-sharp\poppler-sharp.dll.
 
 ## Monodevelop Gtk-Sharp RdlViewer Widget
-![MonoDevelop Gtk Rdl Widget](images-gtk)
+![MonoDevelop Gtk Rdl Widget](images-gtk/monodevelopRdlViewerWidget.png)
