@@ -1,5 +1,7 @@
 The RdlGtkViewer project is a gtk# (gtk-sharp) rdl viewer and widget.  Add a reference to the RdlGtkViewer assembly in your project and then add the RdlGtkViewer widget to one of your forms.
 
+![Gtk Rdl Viewer in Action](images-gtk/gtkRldViewer.png)
+
 Lets say I added a new instance of the RdlGtkViewer class called viewer to my project. I can load a report with parameters with the following line of code.  
 
 ```C#
@@ -42,3 +44,6 @@ The example below is a full working example.
 Make sure to include RdlEngineConfig.xml and setup the path to the database provider assembly (see https://github.com/majorsilence/My-FyiReporting/wiki/Database-Providers-Howto)
 
 You will need a reference to poppler-sharp.dll.  On ubuntu install the package libpopplier-cil. There is one problem with this package; it does not show up in the reference list in MonoDevelop. So you will need to browse to the dll. On my system it was in\usr\lib\poppler-sharp\poppler-sharp.dll.
+
+## Monodevelop Gtk-Sharp RdlViewer Widget
+![MonoDevelop Gtk Rdl Widget](images-gtk)
