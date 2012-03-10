@@ -5,7 +5,7 @@ using fyiReporting.RDL;
 using fyiReporting.RdlViewer;
 using fyiReporting.Data;
 
-fyiReporting.RdlViewer rdlView = new fyiReporting.RdlViewer.RdlViewer();
+fyiReporting.RdlViewer.RdlViewer rdlView = new fyiReporting.RdlViewer.RdlViewer();
 rdlView.SourceFile = "\\path\to\your\report.rdl";
 rdlView.Parameters += string.Format("&parameter_name={0}", "What ever you want to pass in");
 
