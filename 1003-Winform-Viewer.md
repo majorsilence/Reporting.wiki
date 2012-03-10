@@ -16,7 +16,7 @@ using fyiReporting.RdlViewer;
             frm.Width = 800;
 
             fyiReporting.RdlViewer.RdlViewer rdlView = new fyiReporting.RdlViewer.RdlViewer();
-            rdlView.SourceFile = @"\path\to\your\report.rdl";
+            rdlView.SourceFile = new Uri(@"\path\to\your\report.rdl");
 
             rdlView.Dock = DockStyle.Fill;
             frm.Controls.Add(rdlView);
