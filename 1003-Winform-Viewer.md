@@ -4,7 +4,7 @@ If you are using something other then microsoft sql as a database you may need t
 
 # Embed Report Viewer
 This is the most simple example of using the RdlViewer control.  It loads a report with no parameters.  It creates an instance of RdlViewer, set the SourceFile location.  
-'''C#
+```C#
 using System.Windows.Forms;
 using fyiReporting;
 using fyiReporting.RDL;
