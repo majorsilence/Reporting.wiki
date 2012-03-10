@@ -54,8 +54,8 @@ class Program
 
 		fyiReporting.RdlViewer.RdlViewer rdlView = new fyiReporting.RdlViewer.RdlViewer();
 		rdlView.SourceFile = new Uri(@"\path\to\your\report_with_parameters.rdl");
-                rdlView.Parameters += string.Format("&TestParam1={0}&TestParam2={1}", "Value 1", "Value 2");
-                rdlView.Rebuild();
+		rdlView.Parameters += string.Format("&TestParam1={0}&TestParam2={1}", "Value 1", "Value 2");
+		rdlView.Rebuild();
 
 		rdlView.Dock = DockStyle.Fill;
 		frm.Controls.Add(rdlView);
