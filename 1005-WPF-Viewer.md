@@ -13,7 +13,7 @@ class Program
 		frm.Width = 800;
 
 		LibRdlWpfViewer.RdlWpfViewer rdlView = new LibRdlWpfViewer.RdlWpfViewer();
-		rdlView.SourceFile = new Uri(@"C:\Users\Peter\Projects\My-FyiReporting\Examples\SqliteExamples\SimpleTest2.rdl");
+		rdlView.SourceFile = new Uri(@"Path\to\your\report.rdl");
 		rdlView.Rebuild();
 
 		frm.Content = rdlView;
