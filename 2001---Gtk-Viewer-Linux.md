@@ -50,3 +50,29 @@ You will need a reference to poppler-sharp.dll.  On ubuntu install the package l
 
 # Cairo Render Backend
 The cairo render code has been merged from the [NReport](http://nreports.codeplex.com/) project.
+```C#
+using System;
+using Gtk;
+
+class MainClass
+{
+	public static void Main (string[] args)
+	{
+		Application.Init();
+		
+		Window myWin = new Window("Gtk Sharp RDL Viewer Example ");
+		myWin.Resize(800,800);
+		
+		fyiReporting.RdlGtkViewer.ReportViewer viewer = new fyiReporting.RdlGtkViewer.ReportViewer();
+		viewer.LoadReport(new Uri(@"/home/peter/Projects/My-FyiReporting/Examples/SqliteExamples/SimpleTest2.rdl"));
+
+		// Add the gtk sharp viewer to the form  
+		myWin.Add(viewer);
+		
+		myWin.ShowAll();
+		
+		Application.Run();   	
+	}
+}
+
+```
