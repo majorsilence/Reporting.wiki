@@ -47,3 +47,6 @@ You will need a reference to poppler-sharp.dll.  On ubuntu install the package l
 
 ## Monodevelop Gtk-Sharp RdlViewer Widget
 ![MonoDevelop Gtk Rdl Widget](images-gtk/monodevelopRdlViewerWidget.png)
+
+# Cairo Render Backend
+The cairo render code has been merged from the [NReport](http://nreports.codeplex.com/) project.
