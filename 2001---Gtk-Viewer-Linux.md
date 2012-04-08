@@ -51,6 +51,8 @@ You will need a reference to poppler-sharp.dll.  On ubuntu install the package l
 # Cairo Render Backend
 The cairo render code has been merged from the [NReport](http://nreports.codeplex.com/) project.
 
+The nice thing about this viewer is it is a natively rendered with cairo.  The downside at the moment is that it does not appear to support parameters.
+
 ```C#
 using System;
 using Gtk;
