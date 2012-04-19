@@ -4,7 +4,9 @@ In the report you need an image.  Once the image is on the report right click it
 
 Image field on the report:
 ```C#
+
 =Convert.FromBase64String(Parameters!image_parameter_name.Value)
+
 ```
 
 
