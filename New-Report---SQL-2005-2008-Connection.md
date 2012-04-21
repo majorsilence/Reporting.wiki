@@ -7,8 +7,8 @@ ON the new report from database form under the connection table if the connectio
 # Server Authentication Error
 You may receive a server authentication error.  If it looks like:
 
-![Server authentication error](ServerAuthenticatonError.png)
+![Server authentication error](images/ServerAuthenticatonError.png)
 
 You can fix this by setting your server authentication to "SQL Server and Windows Authentication mode".
 
-![SQL Server and Windows Authentication mode](Sql2008ServerAuthentication.png)
+![SQL Server and Windows Authentication mode](images/Sql2008ServerAuthentication.png)
