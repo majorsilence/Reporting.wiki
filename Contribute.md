@@ -4,8 +4,8 @@ days at the most.
 * Install visual studio 2008/2010 (express should work)
     * Install .net 3.5sp1 sdk http://www.microsoft.com/download/en/details.aspx?displaylang=en&id=11310
     * Install .net 4.0 sdk http://www.microsoft.com/download/en/details.aspx?id=8279
-    * ----This is to use the release build script in the Release-Builds\ folder
-    * ----Only required if you want to use the release script
+        * This is to use the release build script in the Release-Builds\ folder
+        * Only required if you want to use the release script
 * Install database references for the databases you want to work with
     * SQLite http://sqlite.phxsoftware.com/
     * MySQL ADO.NET Driver http://www.mysql.com/downloads/connector/net/
