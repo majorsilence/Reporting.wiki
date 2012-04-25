@@ -1,5 +1,12 @@
 Welcome to the My-FyiReporting wiki.  Hopefully this wiki will be using in helping you take advantage of all that My-FyiReporting has to offer.
 
+# Configuration and Setup
+* [Database Providers](https://github.com/majorsilence/My-FyiReporting/wiki/Database-Providers-Howto)
+* [Downloads](https://github.com/majorsilence/My-FyiReporting/wiki/Downloads)
+* [Tutorial](https://github.com/majorsilence/My-FyiReporting/wiki/Tutorial)
+* [Video Tutorials](https://github.com/majorsilence/My-FyiReporting/wiki/Video-Tutorials)
+* [SQL 2005/2008 Connection](https://github.com/majorsilence/My-FyiReporting/wiki/New-Report---SQL-2005-2008-Connection)
+
 # Designer
 * [Create a New Report](https://github.com/majorsilence/My-FyiReporting/wiki/0001---Create-New-Report
 )
@@ -12,5 +19,7 @@ Welcome to the My-FyiReporting wiki.  Hopefully this wiki will be using in helpi
 * [Embed the designer in your own application (c# and vb)](https://github.com/majorsilence/My-FyiReporting/wiki/1003---Embed-the-Designer)
 * [Winform My-FyiReporting Viewer(c#)](https://github.com/majorsilence/My-FyiReporting/wiki/1004---Winform-Viewer)
 * [WPF My-FyiReporting Viewer (c#)](https://github.com/majorsilence/My-FyiReporting/wiki/1005-WPF-Viewer)
+* [GTK# My-FyiReporting Viewer (c#)](https://github.com/majorsilence/My-FyiReporting/wiki/2001---Gtk-Viewer-Linux)
+
 
 Go to the [contents page](https://github.com/majorsilence/My-FyiReporting/wiki/_pages).
