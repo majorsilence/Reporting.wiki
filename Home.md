@@ -1,5 +1,7 @@
 Welcome to the My-FyiReporting wiki.  Hopefully this wiki will be using in helping you take advantage of all that My-FyiReporting has to offer.
 
+
+
 # Configuration and Setup
 * [Database Providers](https://github.com/majorsilence/My-FyiReporting/wiki/Database-Providers-Howto)
 * [Downloads](https://github.com/majorsilence/My-FyiReporting/wiki/Downloads)
@@ -21,5 +23,7 @@ Welcome to the My-FyiReporting wiki.  Hopefully this wiki will be using in helpi
 * [WPF My-FyiReporting Viewer (c#)](https://github.com/majorsilence/My-FyiReporting/wiki/1005-WPF-Viewer)
 * [GTK# My-FyiReporting Viewer (c#)](https://github.com/majorsilence/My-FyiReporting/wiki/2001---Gtk-Viewer-Linux)
 
+# Screenshots
+* [Screenshots 1](https://github.com/majorsilence/My-FyiReporting/wiki/Screenshots)
 
 Go to the [contents page](https://github.com/majorsilence/My-FyiReporting/wiki/_pages).
