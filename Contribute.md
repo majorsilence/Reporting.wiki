@@ -10,7 +10,7 @@ days at the most.
     * SQLite http://system.data.sqlite.org
     * MySQL ADO.NET Driver http://www.mysql.com/downloads/connector/net/
     * Firebird http://www.firebirdsql.org/en/net-provider/
-    * Oracel http://www.oracle.com/technetwork/topics/dotnet/index-085163.html
+    * Oracle http://www.oracle.com/technetwork/topics/dotnet/index-085163.html
 * Create github account if you already do not have one
 * Create a fork of My-FyiReporting master branch
 * Do your changes
