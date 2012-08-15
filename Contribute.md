@@ -1,7 +1,7 @@
 All contributions welcome. I'll try to respond the same day to any emails or pull requests. Or within a few
 days at the most.
 
-* Install visual studio 2008/2010 (express should work)
+* Install visual studio 2010 (express should work)
     * Install .net 3.5sp1 sdk http://www.microsoft.com/download/en/details.aspx?displaylang=en&id=11310
     * Install .net 4.0 sdk http://www.microsoft.com/download/en/details.aspx?id=8279
         * This is to use the release build script in the Release-Builds\ folder
