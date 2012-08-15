@@ -14,5 +14,5 @@ days at the most.
 * Create github account if you already do not have one
 * Create a fork of My-FyiReporting master branch
 * Do your changes
-* Commit your changes to your for
+* Commit your changes to your fork
 * Send a pull request and I'll commit the changes or send feed back
