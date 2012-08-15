@@ -18,7 +18,7 @@ Welcome to the My-FyiReporting wiki.  Hopefully this wiki will be using in helpi
 # Code
 * [Pass a Datatable to Report (from c#)](https://github.com/majorsilence/My-FyiReporting/wiki/1001---Pass-DataTable-from-.NET-to-Report)
 * [Pass an Image to report (from c#)](https://github.com/majorsilence/My-FyiReporting/wiki/1002---Pass-an-Image-to-a-Report)
-* [Embed the designer in your own application (c# and vb)](https://github.com/majorsilence/My-FyiReporting/wiki/1003---Embed-the-Designer)
+* [Embed the designer in your own application (c# and vb)](https://github.com/majorsilence/My-FyiReporting/wiki/Embed-the-Designer)
 * [Winform My-FyiReporting Viewer(c#)](https://github.com/majorsilence/My-FyiReporting/wiki/1004---Winform-Viewer)
 * [WPF My-FyiReporting Viewer (c#)](https://github.com/majorsilence/My-FyiReporting/wiki/1005-WPF-Viewer)
 * [GTK# My-FyiReporting Viewer (c#)](https://github.com/majorsilence/My-FyiReporting/wiki/2001---Gtk-Viewer-Linux)
