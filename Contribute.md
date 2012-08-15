@@ -7,7 +7,7 @@ days at the most.
         * This is to use the release build script in the Release-Builds\ folder
         * Only required if you want to use the release script
 * Install database references for the databases you want to work with
-    * SQLite http://sqlite.phxsoftware.com/
+    * SQLite http://system.data.sqlite.org
     * MySQL ADO.NET Driver http://www.mysql.com/downloads/connector/net/
     * Firebird http://www.firebirdsql.org/en/net-provider/
     * Oracel http://www.oracle.com/technetwork/topics/dotnet/index-085163.html
