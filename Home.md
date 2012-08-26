@@ -14,6 +14,8 @@ Welcome to the My-FyiReporting wiki.  Hopefully this wiki will be using in helpi
 )
 * [Designer Basics](https://github.com/majorsilence/My-FyiReporting/wiki/0002---Report-Designer-Basics)
 
+# Reporting Server
+* [Reporting Server Overview](https://github.com/majorsilence/My-FyiReporting/wiki/Reporting-Server)
 
 # Code
 * [Pass a Datatable to Report (from c#)](https://github.com/majorsilence/My-FyiReporting/wiki/1001---Pass-DataTable-from-.NET-to-Report)
