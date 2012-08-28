@@ -1,6 +1,10 @@
 The latest binary downloads are always available from [https://github.com/majorsilence/My-FyiReporting/downloads/](https://github.com/majorsilence/My-FyiReporting/downloads)
 
-All downloads are available for .net 3.5 and 4.0.  Both builds are available for 32bit and 64bit.
+My-FyiReporting 4.5.2 that will include .NET 3.5 builds.  The build scripts will remain for anyone that wishes to build or support 3.5 compatibility. Builds are available for 32bit and 64bit.
+
+* setup-my-fyiReporting-dot-net4 - these files are the installers and will install the designer and readers and add start menus.
+* my-fyi-build-dot-net-4-viewer - these packages only include the viewer and by default only support microsoft sql server and anything in the DataProviders.dll file.  To add support for other databases such as mysql or sqlite their dlls in the same folder or edit the RdlEngineConfig.xml file.
+* my-fyi-build-dot-net-4-x64/x86 are zipped binary packages of particular releases
 
 # AnyCPU
 The AnyCPU build mode is not supported.
