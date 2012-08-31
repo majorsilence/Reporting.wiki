@@ -27,3 +27,9 @@ Example of calling a report and retrieving XML.
 ```
 http://localhost:60365/ShowReport.aspx?rs:url=PathToReport.rdl&rs:Format=xml&ParameterName=ParameterValue
 ```
+
+## XML
+Example of calling a report and retrieving XML.
+```
+http://localhost:60365/ShowReport.aspx?rs:url=PathToReport.rdl&rs:Format=html&ParameterName=ParameterValue
+```
