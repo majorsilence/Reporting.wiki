@@ -12,7 +12,7 @@ Once the bar code has been inserted select it, right click and select properties
 =Fields!FirstName.Value
 ```
 
-you must manually edit the XML by select the RDL Text tab and finding the barcodes CustomReportItem.  Once found you need to move it into either the <List> or <Table> </ReportItems> that is in the report.
+you must manually edit the XML by select the RDL Text tab and finding the barcodes CustomReportItem.  Once found you need to move it into either the &lt;List&gt; or <Table> </ReportItems> that is in the report.
 
 
 See the screenshots below for a visual walk through.
