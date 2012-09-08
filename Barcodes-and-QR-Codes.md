@@ -6,7 +6,18 @@ To insert a barcode or QR code in a report open a report in the report designer,
 * BarCode39...
 * BarCodeEAN8...
 
-Insert barcode menu option
+Once the bar code has been inserted select it, right click and select properties.  Now set the bar codes value.  If you wish to use a field value such as 
+
+```
+=Fields!FirstName.Value
+```
+
+you must manually edit the XML by select the RDL Text tab and finding the barcodes CustomReportItem.  Once found you need to move it into either the <List> or <Table> </ReportItems> that is in the report.
+
+
+See the screenshots below for a visual walk through.
+
+Insert bar code menu option
 ![Insert Barcode Menu Option](images/barcodes/InsertQrCode.png)
 
 Set barcode value
