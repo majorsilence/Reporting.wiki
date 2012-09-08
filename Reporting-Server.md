@@ -36,13 +36,17 @@ http://localhost:60365/ShowReport.aspx?rs:url=PathToReport.rdl&rs:Format=html&Pa
 
 # Report Server Screenshots
 
+### Report Server Setup Page
 ![Report Server Setup Page](images/reporting-server/Server-SetupPage.png)
 
+### Report Server Anonymous Reports View
 ![Report Server Anonymous Reports View](images/reporting-server/ReportsAnonymouseView.png)
 
+### Report Server Login Page
 ![Report Server Login Page](images/reporting-server/LoginPage.png)
 
+### Report Server Admin Settings Page
 ![Report Server Admin Settings Page](images/reporting-server/AdminSettingsPage.png)
 
+### Report Server Default Report Viewer
 ![Report Server Default Report Viewer](images/reporting-server/DefaultReportViewer.png)
-
