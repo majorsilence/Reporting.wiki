@@ -13,6 +13,7 @@ Welcome to the My-FyiReporting wiki.  Hopefully this wiki will be using in helpi
 * [Create a New Report](https://github.com/majorsilence/My-FyiReporting/wiki/0001---Create-New-Report
 )
 * [Designer Basics](https://github.com/majorsilence/My-FyiReporting/wiki/0002---Report-Designer-Basics)
+* [Barcodes and QR Codes](https://github.com/majorsilence/My-FyiReporting/wiki/Barcodes-and-QR-Codes)
 
 # Reporting Server
 * [Reporting Server Overview](https://github.com/majorsilence/My-FyiReporting/wiki/Reporting-Server)
