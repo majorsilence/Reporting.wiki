@@ -14,6 +14,7 @@ Welcome to the My-FyiReporting wiki.  Hopefully this wiki will be using in helpi
 )
 * [Designer Basics](https://github.com/majorsilence/My-FyiReporting/wiki/0002---Report-Designer-Basics)
 * [Barcodes and QR Codes](https://github.com/majorsilence/My-FyiReporting/wiki/Barcodes-and-QR-Codes)
+* [Adding a New Column to a Report](https://github.com/majorsilence/My-FyiReporting/wiki/Adding-Another-Column-to-a-Report)
 
 # Reporting Server
 * [Reporting Server Overview](https://github.com/majorsilence/My-FyiReporting/wiki/Reporting-Server)
