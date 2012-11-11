@@ -13,6 +13,9 @@ days at the most.
     * Oracle http://www.oracle.com/technetwork/topics/dotnet/index-085163.html
 * Create github account if you already do not have one
 * Create a fork of My-FyiReporting master branch
+* Open the solution
+    * In visual studio right click the solution and click **Enable Package Restore**
+    * On build nuget should retrieve any required references
 * Do your changes
 * Commit your changes to your fork
 * Send a pull request and I'll commit the changes or send feed back
