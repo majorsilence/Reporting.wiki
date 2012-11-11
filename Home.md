@@ -1,5 +1,7 @@
 Welcome to the My-FyiReporting wiki.  Hopefully this wiki will be using in helping you take advantage of all that My-FyiReporting has to offer.
 
+# Source Code
+[Building from Source and Contributions](https://github.com/majorsilence/My-FyiReporting/wiki/Contribute)
 
 
 # Configuration and Setup
@@ -8,6 +10,7 @@ Welcome to the My-FyiReporting wiki.  Hopefully this wiki will be using in helpi
 * [Tutorial](https://github.com/majorsilence/My-FyiReporting/wiki/Tutorial)
 * [Video Tutorials](https://github.com/majorsilence/My-FyiReporting/wiki/Video-Tutorials)
 * [SQL 2005/2008 Connection](https://github.com/majorsilence/My-FyiReporting/wiki/New-Report---SQL-2005-2008-Connection)
+
 
 # Designer
 * [Create a New Report](https://github.com/majorsilence/My-FyiReporting/wiki/0001---Create-New-Report
