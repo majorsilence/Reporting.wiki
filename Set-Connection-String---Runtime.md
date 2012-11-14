@@ -84,7 +84,13 @@ If satisfied with the connection string click OK.
 ![My-FyiReporting Connection String Runtime Image 6](images/connection-string-runtime/ConnectionStringRuntime006.png)
 
 
+The next two screenshot shows a (sample application)[https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleApp] that lets the user enter the connection string.
+
+The first screenshot shows connecting to the sqlitetestdb2.db database and its data.
+
 ![My-FyiReporting Connection String Runtime Image 7](images/connection-string-runtime/ConnectionStringRuntime007.png)
 
+
+The second screenshot shows the same report connecting to the northwindEF.db and shows that it has different data.
 
 ![My-FyiReporting Connection String Runtime Image 8](images/connection-string-runtime/ConnectionStringRuntime008.png)
