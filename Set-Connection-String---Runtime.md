@@ -22,18 +22,27 @@ The following will describe the steps necessary to dynamically set the connectio
 
 
 The first thing that needs to be done is open the report in the designer.  In the properties panel make sure "Report" is selected.  Find the "Parameters" and click the "..." load button
+
 ![My-FyiReporting Connection String Runtime Image 1](images/connection-string-runtime/ConnectionStringRuntime001.png)
 
+
 In the parameter window that opens click "Add".  Enter a name.   If you want to prompt the user with the builtin prompt enter a prompt.   Set the datatype to "String".  Click OK.
+
 ![My-FyiReporting Connection String Runtime Image 2](images/connection-string-runtime/ConnectionStringRuntime002.png)
 
+
 Back in the main designer go to the menu Data -> Data Sources
+
 ![My-FyiReporting Connection String Runtime Image 3](images/connection-string-runtime/ConnectionStringRuntime003.png)
 
+
 Select the data source whose connection should be set by the parameter.  Either clear out the connection string and type in the parameter.  Or you can Click the "fx" button, clear the connection string, and find the Parameter under the available parameter and add it by selecting it and clicking the ">>" button.  Click OK.
+
 ![My-FyiReporting Connection String Runtime Image 4](images/connection-string-runtime/ConnectionStringRuntime004.png)
 
+
 If satisfied with the connection string click OK
+
 ![My-FyiReporting Connection String Runtime Image 5](images/connection-string-runtime/ConnectionStringRuntime005.png)
 
 
