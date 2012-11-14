@@ -42,7 +42,7 @@ class Program
 
         fyiReporting.RdlViewer.RdlViewer rdlView = new fyiReporting.RdlViewer.RdlViewer();
         rdlView.SourceFile = new Uri(@"\path\to\your\report_with_dynamic_connection_string.rdl");
-        rdlView.Parameters += string.Format("ConnectionString={0}", "The Connection String Goes Here);
+        rdlView.Parameters += string.Format("ConnectionString={0}", "The Connection String Goes Here");
         rdlView.Rebuild();
 
         rdlView.Dock = DockStyle.Fill;
