@@ -30,6 +30,7 @@ Welcome to the My-FyiReporting wiki.  Hopefully this wiki will be using in helpi
 * [Winform My-FyiReporting Viewer(c#)](https://github.com/majorsilence/My-FyiReporting/wiki/1004---Winform-Viewer)
 * [WPF My-FyiReporting Viewer (c#)](https://github.com/majorsilence/My-FyiReporting/wiki/1005-WPF-Viewer)
 * [GTK# My-FyiReporting Viewer (c#)](https://github.com/majorsilence/My-FyiReporting/wiki/2001---Gtk-Viewer-Linux)
+* [Set Connection String - Runtime](https://github.com/majorsilence/My-FyiReporting/wiki/Set-Connection-String---Runtime)
 
 # Screenshots
 * [Screenshots 1](https://github.com/majorsilence/My-FyiReporting/wiki/Screenshots)
