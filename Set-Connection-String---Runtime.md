@@ -36,15 +36,15 @@ Back in the main designer go to the menu Data -> Data Sources
 ![My-FyiReporting Connection String Runtime Image 3](images/connection-string-runtime/ConnectionStringRuntime003.png)
 
 
-Select the data source whose connection should be set by the parameter.  Either clear out the connection string and type in the parameter.  Or you can Click the "fx" button, clear the connection string, and find the Parameter under the available parameter and add it by selecting it and clicking the ">>" button.  Click OK.
-
+Select the data source whose connection should be set by the parameter.  Either clear out the connection string and type in the parameter.  Or you can Click the "fx" button.  
 ![My-FyiReporting Connection String Runtime Image 4](images/connection-string-runtime/ConnectionStringRuntime004.png)
 
-
-If satisfied with the connection string click OK
+If you clicked the "fx" button clear the connection string, and find the Parameter under the available parameter and add it by selecting it and clicking the ">>" button.  Click OK.
 
 ![My-FyiReporting Connection String Runtime Image 5](images/connection-string-runtime/ConnectionStringRuntime005.png)
 
+
+If satisfied with the connection string click OK.
 
 ![My-FyiReporting Connection String Runtime Image 6](images/connection-string-runtime/ConnectionStringRuntime006.png)
 
