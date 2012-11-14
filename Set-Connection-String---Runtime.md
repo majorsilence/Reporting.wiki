@@ -3,6 +3,9 @@ Using a dynamic connection string in My-FyiReporting is easy and simple but it d
 The following will describe the steps necessary to dynamically set the connection strings.  Examine the screenshots below for more details.
 
 # Basic Instructions
+
+These instructions will add a new report parameter called ConnectionString that will be set in c# or vb.net code.
+
 * Open the report in the designer
 * In the properties panel make sure "Report" is selected
 * Find the "Parameters" and click the "..." load button
@@ -21,7 +24,7 @@ The following will describe the steps necessary to dynamically set the connectio
     * If satisfied with the connection string click OK
 
 
-# C-sharp app setting connection parameter
+# C-sharp app Connection String
 ```c#
 using System.Windows.Forms;
 using fyiReporting;
