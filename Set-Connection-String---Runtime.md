@@ -2,7 +2,7 @@ Using a dynamic connection string in My-FyiReporting is easy and simple but it d
 
 The following will describe the steps necessary to dynamically set the connection strings.  Examine the screenshots below for more details.
 
-
+# Basic Instructions
 * Open the report in the designer
 * In the properties panel make sure "Report" is selected
 * Find the "Parameters" and click the "..." load button
@@ -20,6 +20,38 @@ The following will describe the steps necessary to dynamically set the connectio
       * Click OK
     * If satisfied with the connection string click OK
 
+
+# C-sharp app setting connection parameter
+```c#
+using System.Windows.Forms;
+using fyiReporting;
+using fyiReporting.RDL;
+using fyiReporting.RdlViewer;
+
+class Program
+{
+    [STAThread]
+    static void Main()
+    {
+        System.Windows.Forms.Form frm = new System.Windows.Forms.Form();
+        frm.Height = 600;
+        frm.Width = 800;
+
+        fyiReporting.RdlViewer.RdlViewer rdlView = new fyiReporting.RdlViewer.RdlViewer();
+        rdlView.SourceFile = new Uri(@"\path\to\your\report_with_dynamic_connection_string.rdl");
+        rdlView.Parameters += string.Format("&ConnectionString={0}", "The Connection String Goes Here);
+        rdlView.Rebuild();
+
+        rdlView.Dock = DockStyle.Fill;
+        frm.Controls.Add(rdlView);
+
+        Application.Run(frm);
+    }
+}
+
+```
+
+# Visual Instructions
 
 The first thing that needs to be done is open the report in the designer.  In the properties panel make sure "Report" is selected.  Find the "Parameters" and click the "..." load button
 
