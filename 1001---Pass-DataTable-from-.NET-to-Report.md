@@ -15,6 +15,8 @@ rdlView.Report.DataSets["DataSetNameInYourReport"].SetData(YourDataTable);
 rdlView.Rebuild();
 ```
 
+See the [sample project](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleApp2-SetData).
+
 #  Find the dataset name in the designer
 
 ![The Data Set Name](images/SetReportDataInCode.png)
