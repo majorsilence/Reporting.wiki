@@ -14,3 +14,7 @@ rdlView.Report.DataSets["DataSetNameInYourReport"].SetData(YourDataTable);
 
 rdlView.Rebuild();
 ```
+
+#  Find the dataset name in the designer
+
+![The Data Set Name](images/SetReportDataInCode.png)
