@@ -1,6 +1,6 @@
 The latest binary downloads are always available from [https://github.com/majorsilence/My-FyiReporting/downloads/](https://github.com/majorsilence/My-FyiReporting/downloads)
 
-My-FyiReporting 4.5.2 that will include .NET 3.5 builds.  The build scripts will remain for anyone that wishes to build or support 3.5 compatibility. Builds are available for 32bit and 64bit.
+Builds are available for 32bit and 64bit.
 
 * setup-my-fyiReporting-dot-net4 - these files are the installers and will install the designer and readers and add start menus
 * my-fyi-build-dot-net-4-viewer - these packages only include the viewer and by default only support microsoft sql server and anything in the DataProviders.dll file
