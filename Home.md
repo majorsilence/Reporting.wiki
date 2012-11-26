@@ -1,7 +1,7 @@
 Welcome to the My-FyiReporting wiki.  Hopefully this wiki will be using in helping you take advantage of all that My-FyiReporting has to offer.
 
 # Source Code
-[Building from Source and Contributions](https://github.com/majorsilence/My-FyiReporting/wiki/Contribute)
+* [Building from Source and Contributions](https://github.com/majorsilence/My-FyiReporting/wiki/Contribute)
 
 
 # Configuration and Setup
