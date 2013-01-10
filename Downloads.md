@@ -1,4 +1,4 @@
-The latest binary downloads are always available from [https://github.com/majorsilence/My-FyiReporting/downloads/](https://github.com/majorsilence/My-FyiReporting/downloads)
+The latest binary downloads are always available from [http://files.majorsilence.com/myfyireporting/](http://files.majorsilence.com/myfyireporting/)
 
 Builds are available for 32bit and 64bit.
 
