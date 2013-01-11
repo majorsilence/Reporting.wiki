@@ -1,6 +1,6 @@
 This will be a brief overview of how to display a myfyireporting report on an asp.net page.
 
-See the [sample project asp.net example](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleAspDotNet).  Remember to update the example included report path to the sqlite database file to the path on your computer.
+See the [sample project asp.net example](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleAspDotNet).  Remember to update the file path of sqlite database that the included report is using.
 
 First step is to add these references to your web project
 * DataProviders
