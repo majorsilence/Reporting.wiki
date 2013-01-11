@@ -20,3 +20,9 @@ Once this is done you can display a report by calling page like this.
 ```
 ShowReport.aspx?rs:url=SimpleTest1.rdl&rs:Format=html
 ```
+
+Available formats are
+* html
+* csv
+* xml
+* pdf
