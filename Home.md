@@ -1,6 +1,7 @@
 Welcome to the My-FyiReporting wiki.  Hopefully this resource will help you to take advantage of all that My-FyiReporting has to offer.
 
 # Introduction
+* [Licence - is it totally free?](https://github.com/majorsilence/My-FyiReporting/wiki/Licence-details)
 * [Tutorial](https://github.com/majorsilence/My-FyiReporting/wiki/Tutorial)
 * [Video Tutorials](https://github.com/majorsilence/My-FyiReporting/wiki/Video-Tutorials)
 
@@ -18,6 +19,7 @@ Welcome to the My-FyiReporting wiki.  Hopefully this resource will help you to t
 * [Create a New Report](https://github.com/majorsilence/My-FyiReporting/wiki/0001---Create-New-Report
 )
 * [Designer Basics](https://github.com/majorsilence/My-FyiReporting/wiki/0002---Report-Designer-Basics)
+* [Formulas](https://github.com/majorsilence/My-FyiReporting/wiki/Formulas)
 * [Barcodes and QR Codes](https://github.com/majorsilence/My-FyiReporting/wiki/Barcodes-and-QR-Codes)
 * [Adding a New Column to a Report](https://github.com/majorsilence/My-FyiReporting/wiki/Adding-Another-Column-to-a-Report)
 
