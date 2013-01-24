@@ -1,6 +1,11 @@
 # New Report - SQL 2005/2008 Connection
 
-ON the new report from database form under the connection table if the connection type is set to SQL a new group box will a appear.  I lets you search for sql 2005/2008 servers and select any that comes back in a combo box.  You can then enter your username and password on the server and click "Search for Databases" and a list of all databases on the server will be returned.
+### How to connect to MS SQL Server in the "New Report from Database" wizard, on the Connection tab.
+
+I have found my quickest way is to keep a line like the following in a notes text file I can quickly access, and I cut-n-paste it straight into the Connection field - this uses Windows Authentication so that no username and password needs to be specified :  
+`server=OURSERVER; database=TESTDB; Integrated Security=SSPI`
+
+Otherwise, if you'd rather let the wizard detect the server for you, try the following. With the "Connection Type" set to SQL a new group box will appear.  It lets you search for SQL 2005/2008 servers and select any that come back, in a combo box.  You can then enter your username and password on the server and click "Search for Databases" and a list of all databases on the server will be returned.
 
 ![Search for SQL 2005/2008 servers](images/SearchForServers.png)
 
