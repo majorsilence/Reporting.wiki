@@ -19,7 +19,7 @@ If you want parameter the next thing to do is go to the parameters tab and add s
 ![Report Parameters](images/fyi-0001-new-report-report-parameters.png)
 
 # SQL Select
-Now for the most important step, open the SQL tab to enter the SQL statement that will pull back the data.  On the left side you will see a list of tables that you can select the data from.  You can select a table and click the &gt;&gt; button to add all the columns from a table to the report.  You can also write your own SQL to do a custom select.
+Now for the most important step, open the SQL tab to enter the SQL statement that will pull back the data.  On the left side you will see a list of tables that you can select the data from.  You can select a table and click the &gt;&gt; button to add all the columns from a table to the report.  You can also write your own SQL to do a custom select, including calling a stored procedure with "EXEC my_sp_test1" for example.
 
 ![Report SQL Statement](images/fyi-0001-new-report-report-sql.png)
 
