@@ -1,14 +1,16 @@
 Welcome to the My-FyiReporting wiki.  Hopefully this wiki will be using in helping you take advantage of all that My-FyiReporting has to offer.
 
-# Source Code
-* [Building from Source and Contributions](https://github.com/majorsilence/My-FyiReporting/wiki/Contribute)
+# Introduction
+* [Tutorial](https://github.com/majorsilence/My-FyiReporting/wiki/Tutorial)
+* [Video Tutorials](https://github.com/majorsilence/My-FyiReporting/wiki/Video-Tutorials)
+
+# Screenshots
+* [Screenshots](https://github.com/majorsilence/My-FyiReporting/wiki/Screenshots)
 
 
 # Configuration and Setup
 * [Database Providers](https://github.com/majorsilence/My-FyiReporting/wiki/Database-Providers-Howto)
 * [Downloads](https://github.com/majorsilence/My-FyiReporting/wiki/Downloads)
-* [Tutorial](https://github.com/majorsilence/My-FyiReporting/wiki/Tutorial)
-* [Video Tutorials](https://github.com/majorsilence/My-FyiReporting/wiki/Video-Tutorials)
 * [SQL 2005/2008 Connection](https://github.com/majorsilence/My-FyiReporting/wiki/New-Report---SQL-2005-2008-Connection)
 
 
@@ -32,7 +34,7 @@ Welcome to the My-FyiReporting wiki.  Hopefully this wiki will be using in helpi
 * [GTK# My-FyiReporting Viewer (c#)](https://github.com/majorsilence/My-FyiReporting/wiki/2001---Gtk-Viewer-Linux)
 * [Set Connection String - Runtime](https://github.com/majorsilence/My-FyiReporting/wiki/Set-Connection-String---Runtime)
 
-# Screenshots
-* [Screenshots 1](https://github.com/majorsilence/My-FyiReporting/wiki/Screenshots)
+# Source Code
+* [Building from Source and Contributions](https://github.com/majorsilence/My-FyiReporting/wiki/Contribute)
 
 Go to the [contents page](https://github.com/majorsilence/My-FyiReporting/wiki/_pages).
