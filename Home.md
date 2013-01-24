@@ -1,4 +1,4 @@
-Welcome to the My-FyiReporting wiki.  Hopefully this wiki will be using in helping you take advantage of all that My-FyiReporting has to offer.
+Welcome to the My-FyiReporting wiki.  Hopefully this resource will help you to take advantage of all that My-FyiReporting has to offer.
 
 # Introduction
 * [Tutorial](https://github.com/majorsilence/My-FyiReporting/wiki/Tutorial)
