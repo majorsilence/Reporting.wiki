@@ -25,4 +25,50 @@ At present you cannot pass parameters to the specified report on the command lin
 If you require the use of selection criteria, or the application is showing temporary data that isn't in the database, you will need a way to communicate your wishes to the report. You may investigate full integration of the viewer into your application, or use a work-around that queues reports for each user via a new table in the database, along with any required parameters. Temporary data could be saved to a new SQL table and retrieved via a Stored Procedure called by the report.
 
 ### A Simple Report Queue
-(to be completed)
+Your application calls a "Push" Stored Procedure, passing it a codename for the required report along with any parameters, and then calls the report which you designed earlier with the required layout and which uses a "Pop" SP to retrieve the data. The Push and Pop SPs store the SQL per user in a new table called ReportQueue :
+
+```SQL
+CREATE TABLE [dbo].[ReportQueue](
+	[RQ_User] [nchar](30),
+	[RQ_SQL] [nvarchar](max),
+)
+```
+
+The following is an example of a Push SP that you would call from your application before launching the report :
+
+```
+CREATE PROCEDURE [dbo].[usp_ReportQueue_Push]
+    @ReportCode varchar(30) = null,
+    @P1 varchar(30) = null
+    -- add as many P2, P3 etc. as you will need, they are optional in any EXEC calls (will be null)
+AS
+BEGIN
+	-- SET NOCOUNT ON added to prevent extra result sets from
+	-- interfering with SELECT statements.
+	SET NOCOUNT ON;
+
+-- Intended for use with param-ed reports.
+-- To be called from VB app :  EXEC tp_ReportQueue_Push 'test rpt','1','','','' etc
+-- and this will create the required cSQL in a case statement depending upon required report
+-- and store the cSQL in table ReportQueue
+
+-- First, build SQL query - to be executed later in tp_ReportQueue_Pop
+DECLARE @cSQL NVarchar(MAX);
+SET @cSQL = CASE @ReportCode
+  WHEN 'table1report' THEN
+   'SELECT * FROM table1'
+  WHEN 'example with param' THEN
+   'SELECT * FROM mytable WHERE '+ CASE WHEN @P1 IS NULL THEN '1=1' ELSE 'myfield='+@P1 END
+  WHEN 'example with string param' THEN
+   'SELECT * FROM table3 WHERE textfield='+Coalesce(''''+@P1+'''','textfield')
+  WHEN 'example with number param' THEN
+   'SELECT * FROM table3 WHERE numfield='+Coalesce(@P1,'numfield')
+  ELSE '' END;
+
+-- Store cSQL in ReportQueue for user
+DELETE FROM ReportQueue WHERE RQ_User=System_User; -- remove any queued rpts for this user
+INSERT INTO ReportQueue(RQ_User,RQ_SQL) VALUES (System_User,@cSQL);
+
+SELECT System_User+': '+@cSQL;  -- System_User is standard SQL, calls MS's : Suser_SName()
+END
+```
