@@ -15,13 +15,16 @@ Welcome to the My-FyiReporting wiki.  Hopefully this resource will help you to t
 * [SQL 2005/2008 Connection](https://github.com/majorsilence/My-FyiReporting/wiki/New-Report---SQL-2005-2008-Connection)
 
 
-# Designer
+# Report Designer
 * [Create a New Report](https://github.com/majorsilence/My-FyiReporting/wiki/0001---Create-New-Report
 )
 * [Designer Basics](https://github.com/majorsilence/My-FyiReporting/wiki/0002---Report-Designer-Basics)
 * [Formulas](https://github.com/majorsilence/My-FyiReporting/wiki/Formulas)
 * [Barcodes and QR Codes](https://github.com/majorsilence/My-FyiReporting/wiki/Barcodes-and-QR-Codes)
 * [Adding a New Column to a Report](https://github.com/majorsilence/My-FyiReporting/wiki/Adding-Another-Column-to-a-Report)
+
+# Report Viewer
+* [Calling the Viewer exe as a system command](https://github.com/majorsilence/My-FyiReporting/wiki/Calling-the-Viewer-exe-as-a-system-command)
 
 # Reporting Server
 * [Reporting Server Overview](https://github.com/majorsilence/My-FyiReporting/wiki/Reporting-Server)
