@@ -99,3 +99,5 @@ ELSE
 
 END
 ```
+
+**IMPORTANT NOTE** The above SP's use dynamically constructed SQL which, as always, could be vulnerable to SQL injection attacks if passed parameters directly from user input without sanitisation. Even _with_ sanitised parameters, some would argue that you probably still haven't thought of everything! A better approach would be to amend the Push SP to store the parameters in the ReportQueue table along with SQL constructed with placeholders. Then, in the Pop SP, pass those parameters into sp_executesql after @cSQL. I will try this out soon and amend the above.
