@@ -9,4 +9,4 @@ as you credit fyiReporting Software, LLC.
 My-FyiReporting maintains the same Apache v2 licence, the full details can be read [here : Licence](https://github.com/majorsilence/My-FyiReporting/blob/master/LICENSE-2_0.txt)
 
 ### So I can safely and freely use it in a commercial application?
-Yes! Just credit fyiReporting Software, LLC.
+Yes! Just credit the original authors fyiReporting Software, LLC. Peter requires no extra credit to be given to himself or 'My-FyiReporting', although you are free to if you wish.
