@@ -26,7 +26,7 @@ At present you cannot pass parameters to the specified report on the command lin
 
 If you require the use of selection criteria, or the application is showing temporary data that isn't in the database, you will need a way to communicate your wishes to the report. You may investigate full integration of the viewer into your application, or use a work-around that queues reports for each user via a new table in the database, along with any required parameters. Temporary data could be saved to a new SQL table and retrieved via a Stored Procedure called by the report.
 
-### A Simple Report Queue
+### A Simple Report Queue (MS SQL example)
 Your application calls a "Push" Stored Procedure, passing it a codename for the required report along with any parameters, and then calls the report which you designed earlier with the required layout and which uses a "Pop" SP to retrieve the data. The Push and Pop SPs store the SQL per user in a new table called ReportQueue :
 
 ```SQL
