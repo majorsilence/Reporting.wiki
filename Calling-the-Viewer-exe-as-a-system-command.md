@@ -73,7 +73,7 @@ SELECT System_User+': '+@cSQL;  -- System_User is standard SQL, calls MS's : Sus
 END
 ```
 
-The Push SP above is where you will maintain your SQL queries. To retrieve them, you RDL reports will call a Pop SP :
+The Push SP above is where you will maintain your SQL queries. To execute the queries and retrieve the data, your RDL reports will call a Pop SP - with `EXEC usp_ReportQueue_Pop` as the 'SQL Select' stored in the report. Here is the SP :
 
 ```
 CREATE PROCEDURE [dbo].[usp_ReportQueue_Pop]
