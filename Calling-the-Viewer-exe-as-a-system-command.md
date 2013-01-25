@@ -72,3 +72,28 @@ INSERT INTO ReportQueue(RQ_User,RQ_SQL) VALUES (System_User,@cSQL);
 SELECT System_User+': '+@cSQL;  -- System_User is standard SQL, calls MS's : Suser_SName()
 END
 ```
+
+The Push SP above is where you will maintain your SQL queries. To retrieve them, you RDL reports will call a Pop SP :
+
+```
+CREATE PROCEDURE [dbo].[usp_ReportQueue_Pop]
+AS
+BEGIN
+	-- SET NOCOUNT ON added to prevent extra result sets from
+	-- interfering with SELECT statements.
+	SET NOCOUNT ON;
+
+-- Intended for use with param-ed reports.
+-- To be called from various My-FyiReporting reports
+--   - Various reports with their own layouts are called from VB app after setting Queue with usp_ReportQueue_Push()
+--     each report then just contains : EXEC tp_ReportQueue_Pop
+
+DECLARE @cSQL nvarchar(MAX);
+SET @cSQL = (SELECT Top 1 RQ_SQL FROM ReportQueue WHERE RQ_User=System_User); -- get user's last SQL
+IF @cSQL IS NULL 
+  SELECT 'No reports are queued for user: '+System_User
+ELSE
+  EXECUTE sp_executesql @cSQL;
+
+END
+```
