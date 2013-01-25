@@ -32,7 +32,7 @@ My-FyiReporting is a Free Open Source reporting solution for SQL data (most data
 * [ASP.NET Report Control](https://github.com/majorsilence/My-FyiReporting/wiki/ASP.NET-Report-Control)
 
 # Code
-* [Pass a Datatable to Report (from c#)](https://github.com/majorsilence/My-FyiReporting/wiki/1001---Pass-DataTable-from-.NET-to-Report)
+* [Pass a Datatable to Report (from c#)](https://github.com/majorsilence/My-FyiReporting/wiki/Pass-DataTable-from-.NET-to-Report)
 * [Pass an Image to report (from c#)](https://github.com/majorsilence/My-FyiReporting/wiki/1002---Pass-an-Image-to-a-Report)
 * [Embed the designer in your own application (c# and vb)](https://github.com/majorsilence/My-FyiReporting/wiki/Embed-the-Designer)
 * [Winform My-FyiReporting Viewer(c#)](https://github.com/majorsilence/My-FyiReporting/wiki/1004---Winform-Viewer)
