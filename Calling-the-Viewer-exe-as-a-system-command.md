@@ -48,11 +48,11 @@ BEGIN
 	SET NOCOUNT ON;
 
 -- Intended for use with param-ed reports.
--- To be called from VB app :  EXEC tp_ReportQueue_Push 'test rpt','1','','','' etc
+-- To be called from VB app :  EXEC usp_ReportQueue_Push 'test rpt','1','','','' etc
 -- and this will create the required cSQL in a case statement depending upon required report
 -- and store the cSQL in table ReportQueue
 
--- First, build SQL query - to be executed later in tp_ReportQueue_Pop
+-- First, build SQL query - to be executed later in usp_ReportQueue_Pop
 DECLARE @cSQL NVarchar(MAX);
 SET @cSQL = CASE @ReportCode
   WHEN 'table1report' THEN
@@ -86,7 +86,7 @@ BEGIN
 -- Intended for use with param-ed reports.
 -- To be called from various My-FyiReporting reports
 --   - Various reports with their own layouts are called from VB app after setting Queue with usp_ReportQueue_Push()
---     each report then just contains : EXEC tp_ReportQueue_Pop
+--     each report then just contains : EXEC usp_ReportQueue_Pop
 
 DECLARE @cSQL nvarchar(MAX);
 SET @cSQL = (SELECT Top 1 RQ_SQL FROM ReportQueue WHERE RQ_User=System_User); -- get user's last SQL
