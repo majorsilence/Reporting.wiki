@@ -19,6 +19,8 @@ This gives you the power of RDL based reports in just a line or two of code, wit
 
 This works well if the data shown to the user of your application is the result of a simple SQL query. By calling the same Stored Procedure both your application and your report can be sure to show the user exactly the same results. Simply call `EXEC usp_MyStoredProc` from your application for displaying the data, and call a report from the Print button where the report also contains `EXEC usp_MyStoredProc` as the SQL Select.
 
+The advantage of maintaining the SQL in the database is that you don't have to edit the report for simple changes to the query.
+
 ### Queries with parameters
 At present you cannot pass parameters to the specified report on the command line.
 
