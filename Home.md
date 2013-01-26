@@ -2,6 +2,9 @@ Welcome to the My-FyiReporting wiki.  Hopefully this resource will help you to t
 
 # Introduction
 My-FyiReporting is a Free Open Source reporting solution for SQL data (most databases), where reports are defined in XML text files to the open RDL standard (as used by Microsoft SQL Server Reporting Services). It requires the MS .Net framework (version 4 or above) to run the supplied executables. A report designer allows you to generate reports and save them in .RDL format, and a report viewer can be called or embedded into your own application.
+
+For a more technical introduction please see the [main project page](https://github.com/majorsilence/My-FyiReporting/#readme).
+* Active project? Yes it's still maintained and developed (as at 2013) by the team - see the [main project page](https://github.com/majorsilence/My-FyiReporting).
 * [Licence - is it totally free?](https://github.com/majorsilence/My-FyiReporting/wiki/Licence-details)
 * [Tutorial](https://github.com/majorsilence/My-FyiReporting/wiki/Tutorial)
 * [Video Tutorials](https://github.com/majorsilence/My-FyiReporting/wiki/Video-Tutorials)
@@ -13,6 +16,7 @@ My-FyiReporting is a Free Open Source reporting solution for SQL data (most data
 # Configuration and Setup
 * [Database Providers](https://github.com/majorsilence/My-FyiReporting/wiki/Database-Providers-Howto)
 * [Downloads](https://github.com/majorsilence/My-FyiReporting/wiki/Downloads)
+* Source code - see the ZIP button on the [main project page](https://github.com/majorsilence/My-FyiReporting)
 * [SQL 2005/2008 Connection](https://github.com/majorsilence/My-FyiReporting/wiki/New-Report---SQL-2005-2008-Connection)
 
 
