@@ -104,3 +104,18 @@ END
 ```
 
 **IMPORTANT NOTE** The above SP's use dynamically constructed SQL which, as always, could be vulnerable to SQL injection attacks if passed parameters directly from user input without sanitisation. Even _with_ sanitised parameters, some would argue that you probably still haven't thought of everything! A better approach would be to amend the Push SP to store the parameters in the ReportQueue table along with SQL constructed with placeholders. Then, in the Pop SP, pass those parameters into sp_executesql after @cSQL. I will try this out soon and amend the above.
+
+
+### Queries with parameters - Command Line
+
+Recently the ability to execute reports with parameters passed on the command line has been added.
+
+C# example
+```c#
+System.Diagnostics.Process.Start("C:\Fyi\RdlReader.exe", '-r "C:\Fyi\myreport.rdl" -p "param1=The parameter value&param2=The second parameter value"');
+```
+
+VB.NET example
+```vb.net
+System.Diagnostics.Process.Start("C:\Fyi\RdlReader.exe", "-r "C:\Fyi\myreport.rdl" -p """param1=The parameter value&param2=The second parameter value""")
+```
