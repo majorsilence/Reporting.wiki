@@ -15,6 +15,9 @@ The Viewer starts up in its own maximised window, with a progress indicator whil
 
 This gives you the power of RDL based reports in just a line or two of code, with both the report designing stage and the viewing/printing of reports taking place outside of the programming environment or application. This is ideal as an introduction to RDL reporting, and as a bonus the knowledge gained in the process may one day be useful if you progress to the full blown MS Server based reports system.
 
+### What do I need to install on my users' machines?
+There are only a few files in the provided full ZIP file download of executables, not many are needed for report viewing. You could just distribute a MyFyiRpt folder containing everything, but remove all the .exe files except the RdlViewer.exe - leaving the viewer, the .dll and .xml config files. Or - on the downloads page you will also find a simpler package just for report viewing _(e.g. 4.5.3-my-fyi-build-dot-net-4-viewer-x86.zip)_ which simply contains RdlViewerSC.exe and two XML files.
+
 ### Simple (fixed) Queries
 
 This works well if the data shown to the user of your application is the result of a simple SQL query. By calling the same Stored Procedure both your application and your report can be sure to show the user exactly the same results. Simply call `EXEC usp_MyStoredProc` from your application for displaying the data, and call a report from the Print button where the report also contains `EXEC usp_MyStoredProc` as the SQL Select.
@@ -22,7 +25,7 @@ This works well if the data shown to the user of your application is the result 
 The advantage of maintaining the SQL in the database is that you don't have to edit the report for simple changes to the query.
 
 ### Queries with parameters
-At present you cannot pass parameters to the specified report on the command line.
+At present you cannot pass parameters to the specified report on the command line _(this has been raised as an issue and may be provided soon)_.
 
 If you require the use of selection criteria, or the application is showing temporary data that isn't in the database, you will need a way to communicate your wishes to the report. You may investigate full integration of the viewer into your application, or use a work-around that queues reports for each user via a new table in the database, along with any required parameters. Temporary data could be saved to a new SQL table and retrieved via a Stored Procedure called by the report.
 
