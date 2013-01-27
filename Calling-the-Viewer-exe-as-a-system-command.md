@@ -25,11 +25,23 @@ This works well if the data shown to the user of your application is the result 
 The advantage of maintaining the SQL in the database is that you don't have to edit the report for simple changes to the query.  You may regard this as more professional considering such issues as centralisation and non-duplication of code, backups and version control.
 
 ### Queries with parameters
-At present you cannot pass parameters to the specified report on the command line _(this has been raised as an issue and may be provided soon)_.
+Recently _(Jan 2013)_ the ability has been added to execute reports with parameters passed on the command line.
 
-If you require the use of selection criteria, or the application is showing temporary data that isn't in the database, you will need a way to communicate your wishes to the report. You may investigate full integration of the viewer into your application, or use a work-around that queues reports for each user via a new table in the database, along with any required parameters. Temporary data could be saved to a new SQL table and retrieved via a Stored Procedure called by the report.
+C# example
+```c#
+System.Diagnostics.Process.Start("C:\Fyi\RdlReader.exe", '-r "C:\Fyi\myreport.rdl" -p "param1=The parameter value&param2=The second parameter value"');
+```
+
+VB.NET example
+```vb.net
+System.Diagnostics.Process.Start("C:\Fyi\RdlReader.exe", "-r "C:\Fyi\myreport.rdl" -p """param1=The parameter value&param2=The second parameter value""")
+```
+
+This is useful if you require the use of selection criteria. Prior to this enhancement you would have had to investigate full integration of the viewer into your application, or use a work-around that queues reports for each user via a new table in the database, along with any required parameters. It is now very versatile to be able to present any report on screen and pass it any information required. And if you need to provide a report based upon temporary data that isn't in the database, you can even store it in a temporary table for the user and then call a report that accesses it.
 
 ### A Simple Report Queue (MS SQL example)
+Prior to being able to pass parameters to a report this way, we needed a way to communicate our wishes to the report.  A work-around was to queue reports for each user via a new table in the database, along with any required parameters. The following is kept as an example of how this was done, in case it is still useful.
+
 Your application calls a "Push" Stored Procedure, passing it a codename for the required report along with any parameters, and then calls the report which you designed earlier with the required layout and which uses a "Pop" SP to retrieve the data. The Push and Pop SPs store the SQL per user in a new table called ReportQueue :
 
 ```SQL
@@ -105,17 +117,3 @@ END
 
 **IMPORTANT NOTE** The above SP's use dynamically constructed SQL which, as always, could be vulnerable to SQL injection attacks if passed parameters directly from user input without sanitisation. Even _with_ sanitised parameters, some would argue that you probably still haven't thought of everything! A better approach would be to amend the Push SP to store the parameters in the ReportQueue table along with SQL constructed with placeholders. Then, in the Pop SP, pass those parameters into sp_executesql after @cSQL. I will try this out soon and amend the above.
 
-
-### Queries with parameters - Command Line
-
-Recently the ability to execute reports with parameters passed on the command line has been added.
-
-C# example
-```c#
-System.Diagnostics.Process.Start("C:\Fyi\RdlReader.exe", '-r "C:\Fyi\myreport.rdl" -p "param1=The parameter value&param2=The second parameter value"');
-```
-
-VB.NET example
-```vb.net
-System.Diagnostics.Process.Start("C:\Fyi\RdlReader.exe", "-r "C:\Fyi\myreport.rdl" -p """param1=The parameter value&param2=The second parameter value""")
-```
