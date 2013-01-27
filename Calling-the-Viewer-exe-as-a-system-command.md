@@ -11,6 +11,12 @@ Dim ID As Integer
 ID = Shell("""C:\Fyi\RdlReader.exe"" C:\Fyi\myreport.rdl", , True, 100000)
 ```
 
+Lazarus (Free Pascal) example
+```
+// uses : ShellApi
+if ShellExecute(0,nil, PChar('"C:\Fyi\RdlReader.exe"'),PChar('"C:\Fyi\myreport.rdl"'),nil,1) =0 then;
+```
+
 The Viewer starts up in its own maximised window, with a progress indicator while it generates the report. It then displays the results, with the option of printing or exporting to a file in a number of formats (PDF, XML, HTML, CSV, RTF, TIF, Excel xlsx, MHT).
 
 This gives you the power of RDL based reports in just a line or two of code, with both the report designing stage and the viewing/printing of reports taking place outside of the programming environment or application. This is ideal as an introduction to RDL reporting, and as a bonus the knowledge gained in the process may one day be useful if you progress to the full blown MS Server based reports system.
