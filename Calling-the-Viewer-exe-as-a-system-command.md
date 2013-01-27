@@ -32,6 +32,7 @@ The advantage of maintaining the SQL in the database is that you don't have to e
 
 ### Queries with parameters
 Recently _(Jan 2013 - to be included in versions later than 4.5.3)_ the ability has been added to execute reports with parameters passed on the command line. The format is as follows, with the report parameters in one quoted string to allow spaces in individual text parameters (without Windows getting confused) :  
+(NOTE : As this involves the characters **" = &**, it may be worth experimenting to see what needs to be sanitised if user input is passed as a parameter to a report)  
 
 DOS command line example    
 `C:\Fyi> RdlReader.exe -r "path\report.rdl" -p "param1=100&param2=The second parameter value"`
