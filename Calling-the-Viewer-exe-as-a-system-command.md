@@ -31,7 +31,10 @@ This works well if the data shown to the user of your application is the result 
 The advantage of maintaining the SQL in the database is that you don't have to edit the report for simple changes to the query.  You may regard this as more professional considering such issues as centralisation and non-duplication of code, backups and version control.
 
 ### Queries with parameters
-Recently _(Jan 2013 - to be included in versions after 4.5.3)_ the ability has been added to execute reports with parameters passed on the command line.
+Recently _(Jan 2013 - to be included in versions later than 4.5.3)_ the ability has been added to execute reports with parameters passed on the command line. The format is as follows, with the report parameters in one quoted string to allow spaces in individual text parameters (without Windows getting confused) :  
+
+DOS command line example    
+`C:\Fyi> RdlReader.exe -r "path\report.rdl" -p "param1=100&param2=The second parameter value"`
 
 C# example
 ```c#
