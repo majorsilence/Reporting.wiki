@@ -67,7 +67,7 @@ The following is an example of a Push SP that you would call from your applicati
 `EXEC usp_ReportQueue_Push @ReportCode='example with param', @P1='42'`
 
 NOTE : numeric values can be matched in your SQL even if passed in quotes; field=2 and field='2' both work. By wrapping safely in quotes, even if @P1 contains `'42; some rogue SQL command'` then the EXEC won't fail or respond to the hack attempt, the full extended value of P1 gets through to the SP usp_ReportQueue_Push with its risky payload. You must deal with it there, by using parameter passing there too, instead of dynamically constructed SQL containing vulnerable content!  
-The worst that can happen then is a SQL error as it tries to convert a hack-attempt string into a numeric value. So if you provide a text box for entering a value along the lines "Select items with value more than" then it's best to attempt to convert to a proper numeric value (within an error-trapped try..catch block) rather than blindly passing the entered text to a report assuming it's a valid number.
+The worst that can happen then is a SQL error as it tries to convert a hack-attempt string into a numeric value. So if you provide a text box for entering a value along the lines of "Select items with value more than : " then it's best to attempt to convert to a proper numeric value in your app code (within an error-trapped try..catch block) rather than blindly passing the entered text to a report and assuming it's a valid number.
 
 ```
 CREATE PROCEDURE [dbo].[usp_ReportQueue_Push]
