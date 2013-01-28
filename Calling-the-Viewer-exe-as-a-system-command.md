@@ -81,6 +81,7 @@ BEGIN
 
 -- Intended for use with param-ed reports.
 -- To be called from VB app :  EXEC usp_ReportQueue_Push 'test rpt','1','','','' etc
+--   !!! USE THE INJECTION-SAFE FORMAT : EXEC usp_ReportQueue_Push @ReportCode='test', @P1=42
 -- and this will create the required cSQL in a case statement depending upon required report
 -- and store the cSQL in table ReportQueue
 
