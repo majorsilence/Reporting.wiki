@@ -56,8 +56,10 @@ Your application calls a "Push" Stored Procedure, passing it a codename for the 
 
 ```SQL
 CREATE TABLE [dbo].[ReportQueue](
-	[RQ_User] [nchar](30),
-	[RQ_SQL] [nvarchar](max),
+	[RQ_User] [nvarchar](30) NOT NULL,
+	[RQ_SQL] [nvarchar](max) NULL,
+	[RQ_P1] [nvarchar](30) NULL,
+	[RQ_P2] [nvarchar](30) NULL
 )
 ```
 
@@ -65,8 +67,9 @@ The following is an example of a Push SP that you would call from your applicati
 
 ```
 CREATE PROCEDURE [dbo].[usp_ReportQueue_Push]
-    @ReportCode varchar(30) = null,
-    @P1 varchar(30) = null
+    @ReportCode nvarchar(30) = null,
+    @P1 nvarchar(30) = null,
+    @P2 nvarchar(30) = null
     -- add as many P2, P3 etc. as you will need, they are optional in any EXEC calls (will be null)
 AS
 BEGIN
@@ -92,11 +95,11 @@ SET @cSQL = CASE @ReportCode
    'SELECT * FROM table3 WHERE numfield='+Coalesce(@P1,'numfield')
   ELSE '' END;
 
--- Store cSQL in ReportQueue for user
+-- Store cSQL in ReportQueue for user  -- System_User = Suser_SName()
 DELETE FROM ReportQueue WHERE RQ_User=System_User; -- remove any queued rpts for this user
-INSERT INTO ReportQueue(RQ_User,RQ_SQL) VALUES (System_User,@cSQL);
+INSERT INTO ReportQueue(RQ_User,RQ_SQL,RQ_P1,RQ_P2) VALUES (System_User,@cSQL,@P1,@P2);
 
-SELECT System_User+': '+@cSQL;  -- System_User is standard SQL, calls MS's : Suser_SName()
+SELECT System_User+': '+@cSQL+' (Params) 1='+@P1+' 2='+@P2; 
 END
 ```
 
@@ -116,11 +119,14 @@ BEGIN
 --     each report then just contains : EXEC usp_ReportQueue_Pop
 
 DECLARE @cSQL nvarchar(MAX);
-SET @cSQL = (SELECT Top 1 RQ_SQL FROM ReportQueue WHERE RQ_User=System_User); -- get user's last SQL
+DECLARE @P1 nvarchar(30);
+DECLARE @P2 nvarchar(30);
+SELECT Top 1 @cSQL=RQ_SQL, @P1=RQ_P1, @P1=RQ_P2 FROM ReportQueue WHERE RQ_User=System_User; -- get user's last SQL
+
 IF @cSQL IS NULL 
   SELECT 'No reports are queued for user: '+System_User
 ELSE
-  EXECUTE sp_executesql @cSQL;
+  EXECUTE sp_executesql @cSQL;  -- need to figure out param passing next
 
 END
 ```
