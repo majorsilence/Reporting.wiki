@@ -63,7 +63,8 @@ CREATE TABLE [dbo].[ReportQueue](
 )
 ```
 
-The following is an example of a Push SP that you would call from your application before launching the report :
+The following is an example of a Push SP that you would call from your application before launching the report, using the injection-safe format :  
+`EXEC usp_ReportQueue_Push @ReportCode='example with param', @P1=42`
 
 ```
 CREATE PROCEDURE [dbo].[usp_ReportQueue_Push]
