@@ -64,8 +64,8 @@ CREATE TABLE [dbo].[ReportQueue](
 ```
 
 The following is an example of a Push SP that you would call from your application before launching the report, using the injection-safe format :  
-`EXEC usp_ReportQueue_Push @ReportCode='example with param', @P1=42`  
-(if P1 contains `'42; some rogue SQL command'` then the EXEC won't fail or respond to the hack attempt, the full value of P1 gets through to the SP usp_ReportQueue_Push. You must deal with it there!)
+`EXEC usp_ReportQueue_Push @ReportCode='example with param', @P1='42'`  
+(Numeric values can be matched in your SQL if even passed in quotes. By wrapping safely in quotes, even if P1 contains `'42; some rogue SQL command'` then the EXEC won't fail or respond to the hack attempt, the full value of P1 gets through to the SP usp_ReportQueue_Push. You must deal with it there!)
 
 ```
 CREATE PROCEDURE [dbo].[usp_ReportQueue_Push]
