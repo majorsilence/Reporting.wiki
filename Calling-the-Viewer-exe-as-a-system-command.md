@@ -137,10 +137,10 @@ FROM ReportQueue WHERE RQ_User=System_User; -- get user's last SQL
 IF @cSQL IS NULL 
   SELECT 'No reports are queued for user: '+System_User
 ELSE
-  EXECUTE sp_executesql @cSQL;  -- need to figure out param passing next
+  EXECUTE sp_executesql @cSQL, N'@P1 nvarchar(30), @P2 nvarchar(30)', @P1, @P2
 
 END
 ```
 
-**IMPORTANT NOTE** The above SP's use dynamically constructed SQL which, as always, could be vulnerable to SQL injection attacks if passed parameters directly from user input without sanitisation. Even _with_ sanitised parameters, some would argue that you probably still haven't thought of everything! A better approach would be to amend the Push SP to store the parameters in the ReportQueue table along with SQL constructed with placeholders. Then, in the Pop SP, pass those parameters into sp_executesql after @cSQL. I will try this out soon and amend the above.
+**IMPORTANT NOTE** The above SP's may use dynamically constructed SQL which, as always, could be vulnerable to SQL injection attacks if passed parameters directly from user input without sanitisation. Even _with_ sanitised parameters, some would argue that you probably still haven't thought of everything! Build your SQL to contain @P1, @P2 (e.g. `'and myfield=@P1 and my2nd=@P2'`. The Pop SP will pass those parameters value safely into sp_executesql after @cSQL.
 
