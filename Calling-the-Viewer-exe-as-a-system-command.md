@@ -64,8 +64,10 @@ CREATE TABLE [dbo].[ReportQueue](
 ```
 
 The following is an example of a Push SP that you would call from your application before launching the report, using the injection-safe format :  
-`EXEC usp_ReportQueue_Push @ReportCode='example with param', @P1='42'`  
-(numeric values can be matched in your SQL even if passed in quotes; field=2 and field='2' both work. By wrapping safely in quotes, even if P1 contains `'42; some rogue SQL command'` then the EXEC won't fail or respond to the hack attempt, the full extended value of P1 gets through to the SP usp_ReportQueue_Push with its risky payload. You must deal with it there, by using parameter passing there too, instead of dynamically constructed SQL containing vulnerable content!)
+`EXEC usp_ReportQueue_Push @ReportCode='example with param', @P1='42'`
+
+NOTE : numeric values can be matched in your SQL even if passed in quotes; field=2 and field='2' both work. By wrapping safely in quotes, even if @P1 contains `'42; some rogue SQL command'` then the EXEC won't fail or respond to the hack attempt, the full extended value of P1 gets through to the SP usp_ReportQueue_Push with its risky payload. You must deal with it there, by using parameter passing there too, instead of dynamically constructed SQL containing vulnerable content!  
+The worst that can happen then is a SQL error as it tries to convert a hack-attempt string into a numeric value. So if you provide a text box for entering a value along the lines "Select items with value more than" then it's best to attempt to convert to a proper numeric value (within an error-trapped try..catch block) rather than blindly passing the entered text to a report assuming it's a valid number.
 
 ```
 CREATE PROCEDURE [dbo].[usp_ReportQueue_Push]
@@ -138,4 +140,4 @@ ELSE
 END
 ```
 
-**IMPORTANT NOTE** The above SP's could be insecurely used to contain dynamically constructed SQL which, as always, could be vulnerable to SQL injection attacks if passed parameters directly from user input without sanitisation. Even _with_ sanitised parameters, some would argue that you probably still haven't thought of everything! It is more secure to build your SQL to contain @P1, @P2 directly within the SQL (e.g. `'... and myfield=@P1 and my2nd=@P2'` rather than adding the string contents to the SQL string like `'... and myfield='+@P1+' and...'`. The Pop SP will pass those parameters value safely into sp_executesql after @cSQL.
+**IMPORTANT NOTE** The above SP's could be insecurely used to contain dynamically constructed SQL which, as always, could be vulnerable to SQL injection attacks if passed parameters directly from user input without sanitisation. Even _with_ sanitised parameters, some would argue that you probably still haven't thought of everything! It is more secure to build your SQL to contain @P1, @P2 directly within the SQL (e.g. `'... and myfield=@P1 and my2nd=@P2'` rather than adding the string contents to the SQL string like `'... and myfield='+@P1+' and...'`. The Pop SP will pass those parameter values safely into sp_executesql after @cSQL.
