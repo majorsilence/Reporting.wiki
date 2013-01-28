@@ -124,7 +124,12 @@ BEGIN
 DECLARE @cSQL nvarchar(MAX);
 DECLARE @P1 nvarchar(30);
 DECLARE @P2 nvarchar(30);
-SELECT Top 1 @cSQL=RQ_SQL, @P1=RQ_P1, @P1=RQ_P2 FROM ReportQueue WHERE RQ_User=System_User; -- get user's last SQL
+
+SELECT Top 1 
+  @cSQL=RQ_SQL, 
+  @P1=RQ_P1, 
+  @P1=RQ_P2
+FROM ReportQueue WHERE RQ_User=System_User; -- get user's last SQL
 
 IF @cSQL IS NULL 
   SELECT 'No reports are queued for user: '+System_User
