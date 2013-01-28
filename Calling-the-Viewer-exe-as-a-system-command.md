@@ -90,12 +90,8 @@ DECLARE @cSQL NVarchar(MAX);
 SET @cSQL = CASE @ReportCode
   WHEN 'table1report' THEN
    'SELECT * FROM table1'
-  WHEN 'example with param' THEN
-   'SELECT * FROM mytable WHERE '+ CASE WHEN @P1 IS NULL THEN '1=1' ELSE 'myfield='+@P1 END
-  WHEN 'example with string param' THEN
-   'SELECT * FROM table3 WHERE textfield='+Coalesce(''''+@P1+'''','textfield')
-  WHEN 'example with number param' THEN
-   'SELECT * FROM table3 WHERE numfield='+Coalesce(@P1,'numfield')
+  WHEN 'example with param' THEN --  Always embed the @P params inside the SQL, don't concatenate!
+   'SELECT * FROM mytable WHERE '+ CASE WHEN @P1 IS NULL THEN '1=1' ELSE 'myfield=@P1' END
   ELSE '' END;
 
 -- Store cSQL in ReportQueue for user  -- System_User = Suser_SName()
