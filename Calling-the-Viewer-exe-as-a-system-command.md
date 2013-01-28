@@ -142,5 +142,4 @@ ELSE
 END
 ```
 
-**IMPORTANT NOTE** The above SP's may use dynamically constructed SQL which, as always, could be vulnerable to SQL injection attacks if passed parameters directly from user input without sanitisation. Even _with_ sanitised parameters, some would argue that you probably still haven't thought of everything! Build your SQL to contain @P1, @P2 (e.g. `'and myfield=@P1 and my2nd=@P2'`. The Pop SP will pass those parameters value safely into sp_executesql after @cSQL.
-
+**IMPORTANT NOTE** The above SP's could be insecurely used to contain dynamically constructed SQL which, as always, could be vulnerable to SQL injection attacks if passed parameters directly from user input without sanitisation. Even _with_ sanitised parameters, some would argue that you probably still haven't thought of everything! It is more secure to build your SQL to contain @P1, @P2 directly within the SQL (e.g. `'... and myfield=@P1 and my2nd=@P2'` rather than adding the string contents to the SQL string like `'... and myfield='+@P1+' and...'`. The Pop SP will pass those parameters value safely into sp_executesql after @cSQL.
