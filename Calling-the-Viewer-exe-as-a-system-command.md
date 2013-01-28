@@ -99,7 +99,10 @@ SET @cSQL = CASE @ReportCode
 DELETE FROM ReportQueue WHERE RQ_User=System_User; -- remove any queued rpts for this user
 INSERT INTO ReportQueue(RQ_User,RQ_SQL,RQ_P1,RQ_P2) VALUES (System_User,@cSQL,@P1,@P2);
 
-SELECT System_User+': '+@cSQL+' (Params) 1='+@P1+' 2='+@P2; 
+-- Return one description of what has been stored, for info
+SELECT System_User+': '+@cSQL+' (Params) 1='
+  +Coalesce(@P1,'')
+  +' 2='+Coalesce(@P2,'');
 END
 ```
 
