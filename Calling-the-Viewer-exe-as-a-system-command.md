@@ -37,6 +37,9 @@ Recently _(Jan 2013 - to be included in versions later than 4.5.3)_ the ability 
 DOS command line example    
 `C:\Fyi> RdlReader.exe -r "path\report.rdl" -p "RowId=100&Match=The second parameter value"`
 
+Python (untested)   
+`new_process_obj = subprocess.Popen(['RdlReader.exe', '-r','path with spaces\report.rdl','-p','RowId=43&Name=Mr Big'])`
+
 C# example
 ```c#
 System.Diagnostics.Process.Start("C:\Fyi\RdlReader.exe", '-r "C:\Fyi\myreport.rdl" -p "param1=The parameter value&param2=The second parameter value"');
