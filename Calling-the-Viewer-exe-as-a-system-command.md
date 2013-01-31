@@ -49,7 +49,7 @@ new_process_obj = Popen(['RdlReader.exe', '-r', r'path with spaces\report.rdl', 
 # You can use / instead of \ as Windows works with either, or
 # import os    # and convert with normpath :
 # filename = os.path.normpath('C:/Program Files/test.txt')  # if you must have \
-# ... or you could try : filename = filename.replace('/','\\') 
+# ... or you could try : filename = filename.replace('/','\\\\') 
 
 # Or use r'rawstrings'
 # filename = r'C:\Program Files\test.txt'
