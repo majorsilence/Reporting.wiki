@@ -37,8 +37,32 @@ Recently _(Jan 2013 - to be included in versions later than 4.5.3)_ the ability 
 DOS command line example    
 `C:\Fyi> RdlReader.exe -r "path\report.rdl" -p "RowId=100&Match=The second parameter value"`
 
-Python (untested)   
-`new_process_obj = subprocess.Popen(['RdlReader.exe', '-r','path with spaces\report.rdl','-p','RowId=43&Name=Mr Big'])`
+Python
+```python
+from subprocess import Popen
+new_process_obj = Popen(['RdlReader.exe', '-r', r'path with spaces\report.rdl', '-p', r'RowId=43&Name=Mr Big'])
+```
+```python
+# NOTES
+# Windows paths with \ can be troublesome because 
+# \ is an escape character which may do odd things to your strings.
+# You can use / instead of \ as Windows works with either, or
+# import os    # and convert with normpath :
+# filename = os.path.normpath('C:/Program Files/test.txt')  # if you must have \
+# ... or you could try : filename = filename.replace('/','\\') 
+
+# Or use r'rawstrings'
+# filename = r'C:\Program Files\test.txt'
+# BUT you can't have a \ at the end of one of those! 
+
+# Anyway, once you have the path sorted...
+
+# Notepad test - to show we don't need " quotes in paths with spaces
+# as every string within ['','','',''...] is passed whole as one param regardless of spaces
+import subprocess  # now we can reference subprocess.whatever
+filename = 'C:/Program Files/test.txt'
+new_process_obj = subprocess.Popen(['notepad', filename])
+```
 
 C# example
 ```c#
