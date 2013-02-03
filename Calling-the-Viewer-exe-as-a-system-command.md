@@ -2,24 +2,33 @@
 
 For the simplest way to present a report to the user, it is also possible to call the viewer (RDLReader.exe) via a system/Shell call, passing it the filename of the required report - like any other command that can be issued from the command line _(or batch file, Powershell, any other language etc)_ : 
 
-DOS command line example  
+The Viewer starts up in its own maximised window, with a progress indicator while it generates the report. It then displays the results, with the option of printing or exporting to a file in a number of formats (PDF, XML, HTML, CSV, RTF, TIF, Excel xlsx, MHT).
+
+This gives you the power of RDL based reports in just a line or two of code, with both the report designing stage and the viewing/printing of reports taking place outside of the programming environment or application. This is ideal as an introduction to RDL reporting, and as a bonus the knowledge gained in the process may one day be useful if you progress to the full blown MS Server based reports system.
+
+### Examples
+
+DOS command line  
 `C:\Fyi> RdlReader.exe C:\Fyi\myreport.rdl`
 
-vb.net example
+VB.net
 ```vb.net 
 Dim ID As Integer  
 ID = Shell("""C:\Fyi\RdlReader.exe"" C:\Fyi\myreport.rdl", , True, 100000)
 ```
 
-Lazarus (Free Pascal) example
+Lazarus (Free Pascal)   
+(wiki documentation for [Executing External Programs](http://wiki.lazarus.freepascal.org/Executing_External_Programs#MS_Windows_:_CreateProcess.2C_ShellExecute_and_WinExec))
 ```
 // uses : ShellApi
 if ShellExecute(0,nil, PChar('"C:\Fyi\RdlReader.exe"'),PChar('"C:\Fyi\myreport.rdl"'),nil,1) =0 then;
 ```
 
-The Viewer starts up in its own maximised window, with a progress indicator while it generates the report. It then displays the results, with the option of printing or exporting to a file in a number of formats (PDF, XML, HTML, CSV, RTF, TIF, Excel xlsx, MHT).
-
-This gives you the power of RDL based reports in just a line or two of code, with both the report designing stage and the viewing/printing of reports taking place outside of the programming environment or application. This is ideal as an introduction to RDL reporting, and as a bonus the knowledge gained in the process may one day be useful if you progress to the full blown MS Server based reports system.
+Python
+```python
+from subprocess import Popen
+new_process_obj = Popen([r'path\RdlReader.exe', r'path with spaces ok\report.rdl'])
+```
 
 ### What do I need to install on my users' machines?
 There are only a few files in the provided full ZIP file download of executables, not many are needed for report viewing. You could just distribute a MyFyiRpt folder containing everything, but remove all the .exe files except the RdlViewer.exe - leaving the viewer, the .dll and .xml config files. Or - on the downloads page you will also find a simpler package just for report viewing _(e.g. 4.5.3-my-fyi-build-dot-net-4-viewer-x86.zip)_ which simply contains RdlViewerSC.exe and two XML files.
@@ -39,7 +48,7 @@ DOS command line example
 
 Python
 ```python
-from subprocess import Popen
+from subprocess import Popen    # now we can reference Popen
 new_process_obj = Popen(['RdlReader.exe', '-r', r'path with spaces\report.rdl', '-p', r'RowId=43&Name=Mr Big'])
 ```
 ```python
