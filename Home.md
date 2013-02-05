@@ -18,6 +18,7 @@ For a more technical introduction please see the [main project page](https://git
 # Configuration and Setup
 * [Database Providers](https://github.com/majorsilence/My-FyiReporting/wiki/Database-Providers-Howto)
 * [Downloads](https://github.com/majorsilence/My-FyiReporting/wiki/Downloads)
+* [PostgreSQL Connection](https://github.com/majorsilence/My-FyiReporting/wiki/PostgreSQL-Connection)
 * Source code - see the ZIP button on the [main project page](https://github.com/majorsilence/My-FyiReporting)
 * [SQL 2005/2008 Connection](https://github.com/majorsilence/My-FyiReporting/wiki/New-Report---SQL-2005-2008-Connection)
 
