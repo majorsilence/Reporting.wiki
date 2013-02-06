@@ -8,35 +8,21 @@ In the Connection tab, PostgreSQL is an option in the drop-down list of Connecti
 
 The connection details can be seen later in Data..Data Sources from the top menubar, and will appear in the RDL XML as in this example :  
 ```xml
-  <DataSources>
-
-    <DataSource Name="DS1">
-
+    <DataSources>
+     <DataSource Name="DS1">
       <ConnectionProperties>
-
         <DataProvider>PostgreSQL</DataProvider>
-
         <ConnectString>Server=127.0.0.1;Port=5432;Database=testdb;Uid=postgres;Pwd=postgres;</ConnectString>
-
       </ConnectionProperties>
+     </DataSource>
+    </DataSources>
 
-    </DataSource>
-
-  </DataSources>
-
-
-  <DataSets>
-
-    <DataSet Name="Data">
-
-      <Query>
-
-        <DataSourceName>DS1</DataSourceName>
-
-        <CommandText>SELECT test1,test2 FROM test</CommandText>
-
-      </Query>
-  
+    <DataSets>
+      <DataSet Name="Data">
+        <Query>
+          <DataSourceName>DS1</DataSourceName>
+          <CommandText>SELECT test1,test2 FROM test</CommandText>
+        </Query>
 ```
 
 If you are working from home, and have replicated your office's database in PostgreSQL, you should be able to swap between your work database and PostgreSQL at home by just changing the Dataprovider and ConnectString items (provided that you have the same tables and fields at your disposal).
@@ -55,26 +41,19 @@ I wondered about stopping and starting the database. It runs as a service, and c
 
 For some reason I didn't get STOP and START options in my XP Start Menu programs listing, but solved that by adding a couple of simple batch files in the menu folder - one NET STOP and another NET START :
 ```
-@NET STOP postgresql-9.2
-  
-@pause
-
-
+    @NET STOP postgresql-9.2
+    @pause
 ```
 ###ODBC
 
 I then decided to try ODBC with PostgreSQL. I downloaded _psqlodbc_09_01_0200-1.zip_ from [postgresql.org](http://www.postgresql.org/ftp/odbc/versions/msi/) and ran the _psqlodbc.msi_ to install (easy)
 . Then, in Data Sources (ODBC) it showed up as an option when adding a new System DSN (PSQLODBC35W.DLL). I entered the following  
 ```
-Database: test
-
-Server: localhost
-
-User Name: postgres
-
-Port: 5432
-
-Password: postgres
+    Database: test
+    Server: localhost
+    User Name: postgres
+    Port: 5432
+    Password: postgres
 ```
 and 
 the Test button verified "Connection Successful"
@@ -87,89 +66,49 @@ Powershell is a bit fussy about running scripts at first. You have to open a cmd
 
 I then find it easier to run the ps1 script from a batch file with a pause at the end, so I get a chance to see the results before they vanish :
 ```
-@echo off
-
- rem  Before running, run PowerShell and execute command:  PS C:\Wherever> Set-ExecutionPolicy RemoteSigned
-
-
-powershell -noexit C:\test-pg.ps1
-
-pause
-
+    @echo off
+     rem  Before running, run PowerShell and execute command:  PS C:\Wherever> Set-ExecutionPolicy RemoteSigned
+    powershell -noexit C:\test-pg.ps1
+    pause
 ```
 and here's the test-pg.ps1 script that uses a {PostgreSQL UNICODE} ODBC connection string in a function "Get-ODBC-Data", and displays the SQL query results neatly in a pop-up grid dialog (out-gridview
 ) :
 ```
-#############
+    #############
+    # ODBC Data #
+    #############
 
-# ODBC Data #
+    function Get-ODBC-Data
+    {
+       param([string]$serverName=$(throw 'serverName is required.'),
+         [string]$databaseName=$(throw 'databaseName is required.'),
+           [string]$query=$(throw 'query is required.'))
 
-#############
+    $conn=New-Object System.Data.Odbc.OdbcConnection
+    $connStr = "Driver={PostgreSQL UNICODE};Server=$serverName;Port=5432;Database=$databaseName;Uid=postgres;Pwd=postgres;"
+    $conn.ConnectionString= $connStr
 
-function Get-ODBC-Data
+    # display :
+    " "
+    "Connection :"
+    $connStr
+    " "
+    "SQL :"
+    $query
+    " "
 
-{
+    [void]$conn.open
+    $cmd=new-object System.Data.Odbc.OdbcCommand($query,$conn)
+    $cmd.CommandTimeout=15
+    $ds=New-Object system.Data.DataSet
+    $da=New-Object system.Data.odbc.odbcDataAdapter($cmd)
+    [void]$da.fill($ds)
+    $ds.Tables[0] | out-gridview
+    [void]$conn.close()
+    }
 
-   param([string]$serverName=$(throw 'serverName is required.'),
-
-	 [string]$databaseName=$(throw 'databaseName is required.'),
-
-         [string]$query=$(throw 'query is required.'))
-
-    
-
-  $conn=New-Object System.Data.Odbc.OdbcConnection
-
-  $connStr = "Driver={PostgreSQL UNICODE};Server=$serverName;Port=5432;Database=$databaseName;Uid=postgres;Pwd=postgres;"
-
-  $conn.ConnectionString= $connStr
-
-
-
-  # display :
-
-" "
-
-"Connection :"
-
-$connStr
-
-" "
-
-"SQL :"
-
-$query
-
-" "
-
-
-
-  [void]$conn.open
-
-  $cmd=new-object System.Data.Odbc.OdbcCommand($query,$conn)
-
-  $cmd.CommandTimeout=15
-
-  $ds=New-Object system.Data.DataSet
-
-  $da=New-Object system.Data.odbc.odbcDataAdapter($cmd)
-
-  [void]$da.fill($ds)
-
-  $ds.Tables[0] | out-gridview
-
-  [void]$conn.close()
-
-}
-
-
-
-
-
-# main:
-
-$cSQL = "select * from test"
-
-Get-ODBC-Data -server localhost -database testdb -query $cSQL
+    # main:
+    $cSQL = "select * from test"
+    Get-ODBC-Data -server localhost -database testdb -query $cSQL
 ```
-I hope this demonstrates how easy it is to play with the PostgreSQL database.
+I hope this demonstrates how easy it is to play with the PostgreSQL database, and try My-FyiReporting completely free of charge.
