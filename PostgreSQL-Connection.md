@@ -16,7 +16,7 @@ The connection details can be seen later in Data..Data Sources from the top menu
       </ConnectionProperties>
      </DataSource>
     </DataSources>
-
+    ...
     <DataSets>
       <DataSet Name="Data">
         <Query>
@@ -35,8 +35,6 @@ and a couple of test columns of type 'text'. A quick couple of INSERTs and a SEL
 
 At first I was slightly alarmed by half a dozen PostgreSQL processes in Task Manager. A quick search revealed that it's nothing to worry about - there will be one for each connection, and a number always running for various features of PostgreSQL.
 
-
-
 I wondered about stopping and starting the database. It runs as a service, and can be found via : My Computer (right-click).. Manage.. Services.. it will be listed as "postgresql-9.2 - PostgreSQL Server 9.2" amongst all the others. It starts off as Automatic, but I changed mine to Manual.
 
 For some reason I didn't get STOP and START options in my XP Start Menu programs listing, but solved that by adding a couple of simple batch files in the menu folder - one NET STOP and another NET START :
@@ -46,8 +44,7 @@ For some reason I didn't get STOP and START options in my XP Start Menu programs
 ```
 ###ODBC
 
-I then decided to try ODBC with PostgreSQL. I downloaded _psqlodbc_09_01_0200-1.zip_ from [postgresql.org](http://www.postgresql.org/ftp/odbc/versions/msi/) and ran the _psqlodbc.msi_ to install (easy)
-. Then, in Data Sources (ODBC) it showed up as an option when adding a new System DSN (PSQLODBC35W.DLL). I entered the following  
+I then decided to try ODBC with PostgreSQL. I downloaded _psqlodbc_09_01_0200-1.zip_ from [postgresql.org](http://www.postgresql.org/ftp/odbc/versions/msi/) and ran the _psqlodbc.msi_ to install (easy).  Then, in Data Sources (ODBC) it showed up as an option when adding a new System DSN (PSQLODBC35W.DLL). I entered the following  
 ```
     Database: test
     Server: localhost
@@ -55,8 +52,7 @@ I then decided to try ODBC with PostgreSQL. I downloaded _psqlodbc_09_01_0200-1.
     Port: 5432
     Password: postgres
 ```
-and 
-the Test button verified "Connection Successful"
+and the Test button verified "Connection Successful"
 
 ###Powershell test
 My next trick was to see if I could read the PostgreSQL test data from a Powershell .ps1 script. This meant installing [Powershell v2 for XP SP3](http://www.microsoft.com/en-us/download/details.aspx?id=16818) _(WindowsXP-KB968930-x86-ENG.exe)_.
@@ -68,7 +64,7 @@ I then find it easier to run the ps1 script from a batch file with a pause at th
 ```
     @echo off
      rem  Before running, run PowerShell and execute command:  PS C:\Wherever> Set-ExecutionPolicy RemoteSigned
-    powershell -noexit C:\test-pg.ps1
+    powershell -noexit C:\filepath\test-pg.ps1
     pause
 ```
 and here's the test-pg.ps1 script that uses a {PostgreSQL UNICODE} ODBC connection string in a function "Get-ODBC-Data", and displays the SQL query results neatly in a pop-up grid dialog (out-gridview
@@ -84,27 +80,27 @@ and here's the test-pg.ps1 script that uses a {PostgreSQL UNICODE} ODBC connecti
          [string]$databaseName=$(throw 'databaseName is required.'),
            [string]$query=$(throw 'query is required.'))
 
-    $conn=New-Object System.Data.Odbc.OdbcConnection
-    $connStr = "Driver={PostgreSQL UNICODE};Server=$serverName;Port=5432;Database=$databaseName;Uid=postgres;Pwd=postgres;"
-    $conn.ConnectionString= $connStr
+      $conn=New-Object System.Data.Odbc.OdbcConnection
+      $connStr = "Driver={PostgreSQL UNICODE};Server=$serverName;Port=5432;Database=$databaseName;Uid=postgres;Pwd=postgres;"
+      $conn.ConnectionString= $connStr
 
-    # display :
-    " "
-    "Connection :"
-    $connStr
-    " "
-    "SQL :"
-    $query
-    " "
+      # display :
+      " "
+      "Connection :"
+      $connStr
+      " "
+      "SQL :"
+      $query
+      " "
 
-    [void]$conn.open
-    $cmd=new-object System.Data.Odbc.OdbcCommand($query,$conn)
-    $cmd.CommandTimeout=15
-    $ds=New-Object system.Data.DataSet
-    $da=New-Object system.Data.odbc.odbcDataAdapter($cmd)
-    [void]$da.fill($ds)
-    $ds.Tables[0] | out-gridview
-    [void]$conn.close()
+      [void]$conn.open
+      $cmd=new-object System.Data.Odbc.OdbcCommand($query,$conn)
+      $cmd.CommandTimeout=15
+      $ds=New-Object system.Data.DataSet
+      $da=New-Object system.Data.odbc.odbcDataAdapter($cmd)
+      [void]$da.fill($ds)
+      $ds.Tables[0] | out-gridview
+      [void]$conn.close()
     }
 
     # main:
