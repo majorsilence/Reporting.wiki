@@ -54,11 +54,11 @@ I then decided to try ODBC with PostgreSQL.  I downloaded _psqlodbc_09_01_0200-1
 ```
 and the Test button verified "Connection Successful"
 
-###Powershell test
-My next trick was to see if I could read the PostgreSQL test data from a Powershell .ps1 script.  This meant installing [Powershell v2 for XP SP3](http://www.microsoft.com/en-us/download/details.aspx?id=16818) _(WindowsXP-KB968930-x86-ENG.exe)_.
+###PowerShell test
+My next trick was to see if I could read the PostgreSQL test data from a PowerShell .ps1 script.  This meant installing [PowerShell v2 for XP SP3](http://www.microsoft.com/en-us/download/details.aspx?id=16818) _(WindowsXP-KB968930-x86-ENG.exe)_.
 
-Powershell is a bit fussy about running scripts at first.  You have to open a cmd window, run powershell, and enter the following at its prompt  
-`PS C:\Wherever>` `Set-ExecutionPolicy RemoteSigned` - this persuades it to trust local scripts from then onwards.
+PowerShell is a bit fussy about running scripts at first.  You have to open a cmd window, run powershell, and enter the following at its prompt  
+`PS C:\Wherever>` `Set-ExecutionPolicy RemoteSigned` - this persuades it to trust any local scripts from then onwards.
 
 I then find it easier to run the ps1 script from a batch file with a pause at the end, so I get a chance to see the results before they vanish :
 ```
