@@ -107,4 +107,18 @@ and here's the test-pg.ps1 script that uses a {PostgreSQL UNICODE} ODBC connecti
     $cSQL = "select * from test"
     Get-ODBC-Data -server localhost -database testdb -query $cSQL
 ```
+
+###Npgsql
+As an alternative to ODBC, you can use [Npgsql](http://npgsql.projects.pgfoundry.org/) to allow your code to speak to Postgres, which is how My-FyiReporting interfaces with it (Npgsql.dll is used in the My-FyiReporting source code).
+
+Using Npgsql is very similar to other data access methods, using the familiar Connection and Command objects, etc -
+```
+    ... = new Npgsql.NpgsqlConnection("Server=127.0.0.1;Port=5432; etc    
+    ... = new Npgsql.NpgsqlCommand("select * from table1", conn)
+    ' command.Parameters.Add(new Npgsql.NpgsqlParameter(...
+    ' NpgsqlDataReader
+    ' NpgsqlDataAdapter  etc
+```
+
+###Good, isn't it?
 I hope this demonstrates how easy it is to play with the PostgreSQL database, and try My-FyiReporting completely free of charge.
