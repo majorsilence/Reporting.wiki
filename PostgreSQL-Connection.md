@@ -3,7 +3,7 @@
 My-FyiReporting works equally well with [PostgreSQL](http://www.postgresql.org/).  The "world's most advanced open source database" is a great way to experiment with professional quality databases at zero cost _(personally I work with MS-SQL and decided to try and get my application working at home, but rather than mess about with the Express version of SQL server I decided to try "Post-Gres" and get to know it)_.
 
 ### New Report wizard
-In the Connection tab, PostgreSQL is an option in the drop-down list of Connection types.  You then just need to edit the Connection string with your database name, user and password (assuming default port and localhost 127.0.0.1)  
+In the Connection tab, PostgreSQL is an option in the drop-down list of Connection types _(using a built-in copy of [Npgsql](http://npgsql.projects.pgfoundry.org/) so nothing extra needs to be installed)_.  You then just need to edit the Connection string with your database name, user and password (assuming default port and localhost 127.0.0.1)  
 `Server=127.0.0.1;Port=5432;Database=testdb;User Id=postgres;Password=postgres;`
 
 The connection details can be seen later in Data..Data Sources from the top menubar, and will appear in the RDL XML as in this example :  
@@ -109,15 +109,16 @@ and here's the test-pg.ps1 script that uses a {PostgreSQL UNICODE} ODBC connecti
 ```
 
 ###Npgsql
-As an alternative to ODBC, you can use [Npgsql](http://npgsql.projects.pgfoundry.org/) to allow your code to speak to Postgres, which is how My-FyiReporting interfaces with it (Npgsql.dll is used in the My-FyiReporting source code).
+As an alternative to ODBC, you can use [Npgsql](http://npgsql.projects.pgfoundry.org/) - an Open Source .Net Data Provider for Postgresql - to allow your .net programs to speak to Postgres, which is how My-FyiReporting interfaces with it (Npgsql.dll is used in the My-FyiReporting source code).
 
 Using Npgsql is very similar to other data access methods, using the familiar Connection and Command objects, etc -
-```
-    ... = new Npgsql.NpgsqlConnection("Server=127.0.0.1;Port=5432; etc    
-    ... = new Npgsql.NpgsqlCommand("select * from table1", conn)
-    ' command.Parameters.Add(new Npgsql.NpgsqlParameter(...
-    ' NpgsqlDataReader
-    ' NpgsqlDataAdapter  etc
+```vb
+    ' set a connection ... = new Npgsql.NpgsqlConnection("Server=127.0.0.1;Port=5432; etc    
+    ' hook up a command object to that ... = new Npgsql.NpgsqlCommand("select * from table1", conn)
+    ' add params if required ... command.Parameters.Add(new Npgsql.NpgsqlParameter(...
+    ' Read data using DataReader ( read-only, forward-only stream of data; you must loop through it )
+    '   or DataAdapters ( populate a DataSet in one go )
+    ' ... NpgsqlDataReader  or  NpgsqlDataAdapter
 ```
 
 ###Good, isn't it?
