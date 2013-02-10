@@ -109,7 +109,7 @@ and here's the test-pg.ps1 script that uses a {PostgreSQL UNICODE} ODBC connecti
 ```
 
 ###Npgsql
-As an alternative to ODBC, you can use [Npgsql](http://npgsql.projects.pgfoundry.org/) - an Open Source .Net Data Provider for Postgresql - to allow your .net programs to speak to Postgres, which is how My-FyiReporting interfaces with it (Npgsql.dll is used in the My-FyiReporting source code).
+As an alternative to ODBC, you can use [Npgsql](http://npgsql.projects.pgfoundry.org/) - an Open Source .Net Data Provider for Postgresql - to allow your .net programs to speak to Postgres, which is how My-FyiReporting interfaces with it (Npgsql.dll is used in the My-FyiReporting source code). Just "Add Reference" Npgsql.dll and Mono.Security.dll ...
 
 Using Npgsql is very similar to other data access methods, using the familiar Connection and Command objects, etc -
 ```vb
