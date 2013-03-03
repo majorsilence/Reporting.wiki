@@ -21,7 +21,7 @@ For a more technical introduction please see the [main project page](https://git
 * [PostgreSQL Connection](https://github.com/majorsilence/My-FyiReporting/wiki/PostgreSQL-Connection)
 * Source code - see the ZIP button on the [main project page](https://github.com/majorsilence/My-FyiReporting)
 * [SQL 2005/2008 Connection](https://github.com/majorsilence/My-FyiReporting/wiki/New-Report---SQL-2005-2008-Connection)
-* Linux - PDF export and Fonts
+* [Linux - PDF export and Fonts](https://github.com/majorsilence/My-FyiReporting/wiki/Linux---PDF-export-and-Fonts)
 
 
 # Report Designer
