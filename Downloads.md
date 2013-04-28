@@ -1,4 +1,11 @@
-The latest binary downloads are always available from [http://files.majorsilence.com/myfyireporting/](http://files.majorsilence.com/myfyireporting/)
+An archive of binary downloads is always available from [http://files.majorsilence.com/myfyireporting/](http://files.majorsilence.com/myfyireporting/)
+
+# Latest Release
+* http://files.majorsilence.com/myfyireporting/4.5.4-my-fyi-build-dot-net-4-viewer-x86.zip
+* http://files.majorsilence.com/myfyireporting/4.5.4-my-fyi-build-dot-net-4-x64.zip
+* http://files.majorsilence.com/myfyireporting/4.5.4-my-fyi-build-dot-net-4-x86.zip
+* http://files.majorsilence.com/myfyireporting/4.5.4-setup-my-fyiReporting-dot-net4-x86.msi
+
 
 Builds are available for 32bit and 64bit.
 
