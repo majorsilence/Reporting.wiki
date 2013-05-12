@@ -1,5 +1,8 @@
 RdlCmd.exe/RdlCmd runs a RDL report file and creates a file for each type specified.
+
+```shell
 RdlCmd /ffile.rdl /tpdf [/ooutputdir]
+```
 
 * /f is followed by a file or file list.  e.g. /ffile1.rdl+file2.rdl
     * Report arguments can optionally be passed by using '?' after the file.
