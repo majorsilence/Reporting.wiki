@@ -10,7 +10,7 @@ RdlCmd /ffile.rdl /tpdf [/ooutputdir]
     * For example, /ffile1.rdl?parm1=XYZ Inc.&parm2=1000
     * One special argument is 'rc:ofile' which names the output file.
     * For example, /ffile1.rdl?parm1=XYZ Inc.&parm2=1000&rc:ofile=xyzfile
-& /t is followed by the type of output file: pdf, html, mht, xml, csv, xslx, rtf, tif, tifb   
+* /t is followed by the type of output file: pdf, html, mht, xml, csv, xslx, rtf, tif, tifb   
     * e.g /tpdf+xml
 * /o is followed by the output directory.   The file name is the same as the input (or the rc:ofile parameter) except with the type as the extension.
 * /p is followed by the pass phrase needed by reports using a shared data source.
