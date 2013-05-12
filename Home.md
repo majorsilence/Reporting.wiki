@@ -33,7 +33,7 @@ For a more technical introduction please see the [main project page](https://git
 * [Adding a New Column to a Report](https://github.com/majorsilence/My-FyiReporting/wiki/Adding-Another-Column-to-a-Report)
 
 # RdlCmd
-* Using RdlCmd
+* [Using RdlCmd](https://github.com/majorsilence/My-FyiReporting/wiki/Using-RdlCmd)
 * Bundle RdlCmd for use with php/python/ruby/etc on linux servers
 
 # Report Viewer
