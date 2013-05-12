@@ -47,6 +47,7 @@ For a more technical introduction please see the [main project page](https://git
 * [WPF My-FyiReporting Viewer (c#)](https://github.com/majorsilence/My-FyiReporting/wiki/1005-WPF-Viewer)
 * [GTK# My-FyiReporting Viewer (c#)](https://github.com/majorsilence/My-FyiReporting/wiki/2001---Gtk-Viewer-Linux)
 * [Set Connection String - Runtime](https://github.com/majorsilence/My-FyiReporting/wiki/Set-Connection-String---Runtime)
+* [Report Designer Control](https://github.com/majorsilence/My-FyiReporting/wiki/Designer-Control)
 
 # Source Code
 * [Building from Source and Contributions](https://github.com/majorsilence/My-FyiReporting/wiki/Contribute)
