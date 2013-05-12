@@ -15,7 +15,7 @@ One last note, as with any project make sure RdlEngineConfig.xml is copied to yo
 
 See https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleDesignerControl for a fully working winform and WPF example.
 
-C# winform example
+# C# winform example
 ```c#
         [STAThread]
         static void Main()
@@ -30,5 +30,32 @@ C# winform example
 
             Application.Run(frm);
 
+        }
+```
+
+# C# WPF Example
+```xaml
+<Window x:Class="SampleDesignerControlWPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:wf="clr-namespace:System.Windows.Forms;assembly=System.Windows.Forms"
+        xmlns:myctrl="clr-namespace:fyiReporting.RdlDesign;assembly=RdlDesigner"
+        Title="MainWindow" Loaded="Window_Loaded_1" Height="auto" Width="auto">
+
+
+    <DockPanel >
+        <WindowsFormsHost Margin="0"  Name="windowsFormsHost1" DockPanel.Dock="Top">
+            <myctrl:RdlUserControl x:Name="reportDesigner"  />
+        </WindowsFormsHost>
+      
+    </DockPanel>
+
+</Window>
+```
+```c#
+        private void Window_Loaded_1(object sender, RoutedEventArgs e)
+        {
+            System.Windows.Forms.Application.EnableVisualStyles();
+            reportDesigner.OpenFile(@"The path to the rdl file.rdl");
         }
 ```
