@@ -32,6 +32,10 @@ For a more technical introduction please see the [main project page](https://git
 * [Barcodes and QR Codes](https://github.com/majorsilence/My-FyiReporting/wiki/Barcodes-and-QR-Codes)
 * [Adding a New Column to a Report](https://github.com/majorsilence/My-FyiReporting/wiki/Adding-Another-Column-to-a-Report)
 
+# RdlCmd
+* Using RdlCmd
+* Bundle RdlCmd for use with php/python/ruby/etc on linux servers
+
 # Report Viewer
 * [Calling the Viewer exe as a system command](https://github.com/majorsilence/My-FyiReporting/wiki/Calling-the-Viewer-exe-as-a-system-command)
 
