@@ -53,9 +53,9 @@ For a more technical introduction please see the [main project page](https://git
 
 # Examples
 * [GTK and XWT viewer](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/GtkAndXwtViewer)
-* [](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleApp)
-* [](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleApp2-SetData)
-* [Asp Control](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleAspDotNet)
+* [Dynamic Connection String](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleApp)
+* [Set report data from code](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleApp2-SetData)
+* [ASP.NET Control](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleAspDotNet)
 * [Sample Cross platform viewer - xwt](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleCrossPlatformViewer)
 * [Designer Control - Wpf and Winform](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleDesignerControl)
 * [WPF and XWT viewer](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleWpfAndXwtViewer)
