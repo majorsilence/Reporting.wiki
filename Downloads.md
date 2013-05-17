@@ -41,6 +41,8 @@ This should work with all data providers.  The only problem then is that your pr
 # 64 bit 
 Only compatible with a few data providers.  The good thing is that it is not that small of a list.
 * MS SQL
+* SQLite
+* PostgreSQL
 * ODBC
 * OLEDB
 * XML
