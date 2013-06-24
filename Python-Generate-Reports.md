@@ -2,6 +2,7 @@ Currently the RdlCmd python wrapper code is not bundled in a release.  You must 
 
 # Details
 
+## report.py
 * Class: __Report(path_to_rdl_file)__
 * Functions: 
     * __export(export_type, save_path)__
@@ -12,7 +13,8 @@ Currently the RdlCmd python wrapper code is not bundled in a release.  You must 
         * export type: "pdf", "csv", "xslx", "xml", "rtf", "tif", "html"
         * If type does not match it will default to pdf
 
-
+## config.py
+Set the paths to mono, rdlcmd, and set if on windows or not.
 
 # Examples
 
