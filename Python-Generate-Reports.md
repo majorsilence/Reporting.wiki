@@ -18,7 +18,7 @@ Set the paths to mono, rdlcmd, and set if on windows or not.
 
 # Examples
 
-Example of calling a [basic report](https://github.com/majorsilence/My-FyiReporting/blob/master/LanguageWrappers/python/Examples/test1.php) and generating the file hello2.pdf.
+Example of calling a [basic report](https://github.com/majorsilence/My-FyiReporting/blob/master/LanguageWrappers/python/Examples/test1.py) and generating the file hello2.pdf.
 ```python
 import sys
 sys.path.append("..")
@@ -28,7 +28,7 @@ rpt = report.Report('C:/path/to/SimpleTest1.rdl')
 rpt.export("pdf", "C:/path/to/hello2.pdf")
 ```
 
-Example generating a [report that has a parameter](https://github.com/majorsilence/My-FyiReporting/blob/master/LanguageWrappers/python/Examples/test2-connection-string-parameter.php).  Multiple parameters can be added using the set_parameter function.  This example generates the file hello.pdf.
+Example generating a [report that has a parameter](https://github.com/majorsilence/My-FyiReporting/blob/master/LanguageWrappers/python/Examples/test2-connection-string-parameter.py).  Multiple parameters can be added using the set_parameter function.  This example generates the file hello.pdf.
 
 ```python
 import sys
@@ -42,7 +42,7 @@ rpt.export("pdf", "C:/path/to/hello3.pdf")
 ```
 
 
-This example generates a report and loads it into memory using the export_to_memory function.  It then [sends it to the browser to view](https://github.com/majorsilence/My-FyiReporting/blob/master/LanguageWrappers/python/Examples/test3-streaming.php) or download.
+This example generates a report and loads it into memory using the export_to_memory function.  It then [sends it to the browser to view](https://github.com/majorsilence/My-FyiReporting/blob/master/LanguageWrappers/python/Examples/test3-streaming.py) or download.
 ```python
 import sys
 sys.path.append("..")
