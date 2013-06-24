@@ -35,6 +35,9 @@ For a more technical introduction please see the [main project page](https://git
 # RdlCmd
 * [Using RdlCmd](https://github.com/majorsilence/My-FyiReporting/wiki/Using-RdlCmd)
 * Bundle RdlCmd for use with php/python/ruby/etc on linux servers
+* [PHP - Generate Reports](https://github.com/majorsilence/My-FyiReporting/wiki/PHP-Generate-Reports)
+* [Python - Generate Reports](https://github.com/majorsilence/My-FyiReporting/wiki/Python-Generate-Reports)
+* [Ruby - Generate Reports](https://github.com/majorsilence/My-FyiReporting/wiki/Ruby-Generate-Reports)
 
 # Report Viewer
 * [Calling the Viewer exe as a system command](https://github.com/majorsilence/My-FyiReporting/wiki/Calling-the-Viewer-exe-as-a-system-command)
