@@ -2,6 +2,7 @@ Currently the RdlCmd php wrapper code is not bundled in a release.  You must dow
 
 # Details
 
+## report.php
 * Namespace: MyFyiReporting
 * Class: __Report(path_to_rdl_file)__
 * Functions: 
@@ -13,6 +14,8 @@ Currently the RdlCmd php wrapper code is not bundled in a release.  You must dow
         * export type: "pdf", "csv", "xslx", "xml", "rtf", "tif", "html"
         * If type does not match it will default to pdf
 
+## config.php
+Set the paths to mono, rdlcmd, and set if on windows or not.
 
 
 # Examples
