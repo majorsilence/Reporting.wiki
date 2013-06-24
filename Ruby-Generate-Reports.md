@@ -2,7 +2,7 @@ Currently the RdlCmd ryby wrapper code is not bundled in a release.  You must do
 
 # Details
 
-## report.py
+## report.rb
 * Class: __Report()__
 * Functions: 
     * __set_rdl_path(path_to_rdl_file)__
@@ -14,7 +14,7 @@ Currently the RdlCmd ryby wrapper code is not bundled in a release.  You must do
         * export type: "pdf", "csv", "xslx", "xml", "rtf", "tif", "html"
         * If type does not match it will default to pdf
 
-## config.py
+## config.rb
 Set the paths to mono, rdlcmd, and set if on windows or not.
 
 # Examples
