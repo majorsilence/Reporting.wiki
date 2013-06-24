@@ -7,3 +7,5 @@ Stub. Fill me in.
 * Globals can be entered as {@GlobalName} instead of Globals!GlobalName.
 
 Formula fields still need to begin with an '=' to indicate that a calculation is taking place. 
+
+See http://www.fyireporting.com/helpv4/expressions.php for more details.
