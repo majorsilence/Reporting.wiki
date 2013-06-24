@@ -13,7 +13,7 @@ Currently the RdlCmd php wrapper code is not bundled in a release.  You must dow
 
 # Examples
 
-Example of calling a basic report and generating the file hello2.pdf.
+Example of calling a [basic report](https://github.com/majorsilence/My-FyiReporting/blob/master/LanguageWrappers/php/Examples/test1.php) and generating the file hello2.pdf.
 ```php
 require_once("../report.php");
 
@@ -22,7 +22,7 @@ $rpt->export("pdf", "C:\\output\path\hello2.pdf");
 
 ```
 
-Example generating a report that has a parameter.  Multiple parameters can be added using the set_parameter function.  This example generates the file hello.pdf.
+Example generating a [report that has a parameter](https://github.com/majorsilence/My-FyiReporting/blob/master/LanguageWrappers/php/Examples/test2-connection-string-parameter.php).  Multiple parameters can be added using the set_parameter function.  This example generates the file hello.pdf.
 
 ```php
 require_once("../report.php");
@@ -33,7 +33,7 @@ $rpt->export("pdf", "C:\\path\\to\\hello3.pdf");
 ```
 
 
-This example generates a report and loads it into memory using the export_to_memory function.  It then sends it to the browser to view or download.
+This example generates a report and loads it into memory using the export_to_memory function.  It then [sends it to the browser to view](https://github.com/majorsilence/My-FyiReporting/blob/master/LanguageWrappers/php/Examples/test3-streaming.php) or download.
 ```php
 require_once("../report.php");
 
