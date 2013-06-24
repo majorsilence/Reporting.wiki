@@ -6,8 +6,12 @@ Currently the RdlCmd php wrapper code is not bundled in a release.  You must dow
 * Class: Report (path_to_rdl_file)
 * Functions: 
     * export(export_type, save_path)
-        * export type: 
+        * export_type: "pdf", "csv", "xslx", "xml", "rtf", "tif", "html"
+            * If type does not match it will default to pdf
+        * save_path: the directory path and file name that will be generated
     * export_to_memory(export_type)
+        * export type: "pdf", "csv", "xslx", "xml", "rtf", "tif", "html"
+        * If type does not match it will default to pdf
 
 
 
