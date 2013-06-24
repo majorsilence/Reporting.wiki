@@ -1,5 +1,18 @@
 Currently the RdlCmd php wrapper code is not bundled in a release.  You must download a copy from master.  To view online go to https://github.com/majorsilence/My-FyiReporting/tree/master/LanguageWrappers/php.  Examples of using php is in the Examples folder in the above link.
 
+# Details
+
+* Namespace: MyFyiReporting
+* Class: Report (path_to_rdl_file)
+* Functions: 
+    * export(export_type, save_path)
+        * export type: 
+    * export_to_memory(export_type)
+
+
+
+# Examples
+
 Example of calling a basic report and generating the file hello2.pdf.
 ```php
 require_once("../report.php");
