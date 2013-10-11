@@ -1,0 +1,1 @@
+How to connect to MS SQL Server in the "New Report from Database" wizard, on the Connection tab.
