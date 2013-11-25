@@ -17,6 +17,7 @@ Currently the RdlCmd php wrapper code is not bundled in a release.  You must dow
 ## config.php
 Set the paths to mono, rdlcmd, and set if on windows or not.
 
+__You must change the values in this file to match what you need.__
 
 # Examples
 
