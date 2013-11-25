@@ -24,7 +24,7 @@ Example of calling a [basic report](https://github.com/majorsilence/My-FyiReport
 ```php
 require_once("../report.php");
 
-$rpt = new MyFyiReporting\Report("C:\\path\\to\\SimpleTest1.rdl");
+$rpt = new \MyFyiReporting\Report("C:\\path\\to\\SimpleTest1.rdl");
 $rpt->export("pdf", "C:\\output\path\hello2.pdf");
 
 ```
@@ -34,7 +34,7 @@ Example generating a [report that has a parameter](https://github.com/majorsilen
 ```php
 require_once("../report.php");
 
-$rpt = new MyFyiReporting\Report('C:\\path\\to\\SimpleTestConnectionString.rdl');
+$rpt = new \MyFyiReporting\Report('C:\\path\\to\\SimpleTestConnectionString.rdl');
 $rpt->set_parameter("ConnectionString", 'Data Source=C:\\path\\to\\SqliteDatabaseFile.db;Version=3;Pooling=True;Max Pool Size=100;');
 $rpt->export("pdf", "C:\\path\\to\\hello3.pdf");
 ```
@@ -44,7 +44,7 @@ This example generates a report and loads it into memory using the export_to_mem
 ```php
 require_once("../report.php");
 
-$rpt = new MyFyiReporting\Report("C:\\path\\to\\SimpleTest1.rdl");
+$rpt = new \MyFyiReporting\Report("C:\\path\\to\\SimpleTest1.rdl");
 $data = $rpt->export_to_memory("pdf");
 
 header("Content-type: application/octet-stream"); 
