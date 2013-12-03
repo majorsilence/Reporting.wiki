@@ -1,5 +1,7 @@
 Currently the RdlCmd php wrapper code is not bundled in a release.  You must download a copy from master.  To view online go to https://github.com/majorsilence/My-FyiReporting/tree/master/LanguageWrappers/php.  Examples of using php is in the Examples folder in the above link.
 
+Requires php 5.3 or newer.
+
 # Details
 
 ## report.php
