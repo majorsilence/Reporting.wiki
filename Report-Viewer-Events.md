@@ -1,4 +1,8 @@
-write me
+For an overview of using the viewer see [Winform Viewer](https://github.com/majorsilence/My-FyiReporting/wiki/1004---Winform-Viewer).
+
+# CurrentPageChange Event
+
+If you have a report viewer you can subscribe to the CurrentPageChange event to be notified every time the event changes.
 
 ```c#
 using System.Windows.Forms;
