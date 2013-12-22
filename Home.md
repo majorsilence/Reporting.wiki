@@ -52,6 +52,7 @@ For a more technical introduction please see the [main project page](https://git
 * [Pass an Image to report (from c#)](https://github.com/majorsilence/My-FyiReporting/wiki/1002---Pass-an-Image-to-a-Report)
 * [Embed the designer in your own application (c# and vb)](https://github.com/majorsilence/My-FyiReporting/wiki/Embed-the-Designer)
 * [Winform My-FyiReporting Viewer(c#)](https://github.com/majorsilence/My-FyiReporting/wiki/1004---Winform-Viewer)
+* [Report Viewer Events](https://github.com/majorsilence/My-FyiReporting/wiki/Report-Viewer-Events)
 * [WPF Majorsilence Reporting Viewer (c#)](https://github.com/majorsilence/My-FyiReporting/wiki/1005-WPF-Viewer)
 * [GTK# Majorsilence Reporting Viewer (c#)](https://github.com/majorsilence/My-FyiReporting/wiki/2001---Gtk-Viewer-Linux)
 * [Set Connection String - Runtime](https://github.com/majorsilence/My-FyiReporting/wiki/Set-Connection-String---Runtime)
