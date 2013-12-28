@@ -27,9 +27,9 @@ class Program
 		frm.Controls.Add(rdlView);
 
 		// Page Count Event
-		rdlView.CurrentPageChange += (object o, fyiReporting.RdlViewer.PageChangeEventArgs e1) =>
+		rdlView.PageNavigation += (object sender, fyiReporting.RdlViewer.PageNavigationEventArgs e1) =>
 		{
-			MessageBox.Show("Page Changed. Current page is: " + e1.CurrentPage);
+			MessageBox.Show("Page Changed. Current page is: " + e1.NewPage);
 		};
 
 		Application.Run(frm);
