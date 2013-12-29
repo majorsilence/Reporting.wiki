@@ -57,6 +57,7 @@ For a more technical introduction please see the [main project page](https://git
 * [GTK# Majorsilence Reporting Viewer (c#)](https://github.com/majorsilence/My-FyiReporting/wiki/2001---Gtk-Viewer-Linux)
 * [Set Connection String - Runtime](https://github.com/majorsilence/My-FyiReporting/wiki/Set-Connection-String---Runtime)
 * [Report Designer Control](https://github.com/majorsilence/My-FyiReporting/wiki/Designer-Control)
+* [Hyperlink Custom Action - .NET Viewer Control](https://github.com/majorsilence/My-FyiReporting/wiki/Hyperlink-Custom-Action)
 
 # Source Code
 * [Building from Source and Contributions](https://github.com/majorsilence/My-FyiReporting/wiki/Contribute)
