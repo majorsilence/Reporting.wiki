@@ -51,6 +51,8 @@ class Program
         // Look for "lastname:" set in hyperlink expression.
         if (uri.Scheme.ToLower() == "lastname")
         {
+            // It is very important to set Cancel to true.  If not it will attempt
+            // to launch the hyperlink
             e.Cancel = true;
 
             // do whatever you want with uri
