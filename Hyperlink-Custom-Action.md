@@ -47,6 +47,8 @@ class Program
     private static void reportViewer_Hyperlink(object sender, fyiReporting.RdlViewer.HyperlinkEventArgs e)
     {
         Uri uri = new Uri(e.Hyperlink);
+
+        // Look for "lastname:" set in hyperlink expression.
         if (uri.Scheme.ToLower() == "lastname")
         {
             e.Cancel = true;
