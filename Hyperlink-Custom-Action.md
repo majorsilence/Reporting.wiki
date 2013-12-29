@@ -1,5 +1,7 @@
 See [Sample Hyperlink Custom Action](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleAppHyperLinkCustomAction) example
 
+Works in the .NET viewer control.
+
 You can pass information from your report, if viewed in the .net control, back to your application.  To do this select a field and change the action to hyperlink.
 
 ## Select Field
