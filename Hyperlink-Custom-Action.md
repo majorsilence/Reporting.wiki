@@ -1,7 +1,7 @@
 write me
 
-![Select report field](/images/hyperlinks/01-select-field.png)
+![Select report field](images/hyperlinks/01-select-field.png)
 
-![Add hyperlink action](/images/hyperlinks/02-add-hyperlink-action.png)
+![Add hyperlink action](images/hyperlinks/02-add-hyperlink-action.png)
 
-![Write hyperlink expression](/images/hyperlinks/03-write-hyperlink-expression.png)
+![Write hyperlink expression](images/hyperlinks/03-write-hyperlink-expression.png)
