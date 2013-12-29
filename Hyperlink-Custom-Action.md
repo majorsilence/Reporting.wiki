@@ -16,5 +16,41 @@ If you write your expression in a uri format you can use the .net Uri class to e
 Code that handles the above screenshot hyper links.
 
 ```c#
+using System.Windows.Forms;
+using fyiReporting;
+using fyiReporting.RDL;
+using fyiReporting.RdlViewer;
+
+class Program
+{
+	[STAThread]
+	static void Main()
+	{
+		System.Windows.Forms.Form frm = new System.Windows.Forms.Form();
+		frm.Height = 600;
+		frm.Width = 800;
+
+		fyiReporting.RdlViewer.RdlViewer rdlView = new fyiReporting.RdlViewer.RdlViewer();
+		rdlView.SourceFile = new Uri(@"\path\to\your\report.rdl");
+                rdlView.Rebuild();
+
+		rdlView.Dock = DockStyle.Fill;
+		frm.Controls.Add(rdlView);
+
+		Application.Run(frm);
+	}
+
+    private void reportViewer_Hyperlink(object sender, fyiReporting.RdlViewer.HyperlinkEventArgs e)
+    {
+        Uri uri = new Uri(e.Hyperlink);
+        if (uri.Scheme.ToLower() == "lastname")
+        {
+            e.Cancel = true;
+
+            // do whatever you want with uri
+        }
+    }
+
+}
 
 ```
