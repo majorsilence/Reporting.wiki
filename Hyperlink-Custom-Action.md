@@ -23,24 +23,28 @@ using fyiReporting.RdlViewer;
 
 class Program
 {
-	[STAThread]
-	static void Main()
-	{
-		System.Windows.Forms.Form frm = new System.Windows.Forms.Form();
-		frm.Height = 600;
-		frm.Width = 800;
+    [STAThread]
+    static void Main()
+    {
+        System.Windows.Forms.Form frm = new System.Windows.Forms.Form();
+        frm.Height = 600;
+        frm.Width = 800;
 
-		fyiReporting.RdlViewer.RdlViewer rdlView = new fyiReporting.RdlViewer.RdlViewer();
-		rdlView.SourceFile = new Uri(@"\path\to\your\report.rdl");
-                rdlView.Rebuild();
+        fyiReporting.RdlViewer.RdlViewer rdlView = new fyiReporting.RdlViewer.RdlViewer();
 
-		rdlView.Dock = DockStyle.Fill;
-		frm.Controls.Add(rdlView);
+        // Subscribe to Hyperlink event
+        rdlView.Hyperlink += rdlViewer1_Hyperlink;
 
-		Application.Run(frm);
-	}
+        rdlView.SourceFile = new Uri(@"\path\to\your\report.rdl");
+        rdlView.Rebuild();
 
-    private void reportViewer_Hyperlink(object sender, fyiReporting.RdlViewer.HyperlinkEventArgs e)
+        rdlView.Dock = DockStyle.Fill;
+        frm.Controls.Add(rdlView);
+
+        Application.Run(frm);
+    }
+
+    private static void reportViewer_Hyperlink(object sender, fyiReporting.RdlViewer.HyperlinkEventArgs e)
     {
         Uri uri = new Uri(e.Hyperlink);
         if (uri.Scheme.ToLower() == "lastname")
