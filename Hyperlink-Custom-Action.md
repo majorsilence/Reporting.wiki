@@ -1,4 +1,4 @@
-write me
+See [Sample Hyperlink Custom Action](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleAppHyperLinkCustomAction) example
 
 ![Select report field](images/hyperlinks/01-select-field.png)
 
