@@ -1,10 +1,10 @@
 An archive of binary downloads is always available from [http://files.majorsilence.com/myfyireporting/](http://files.majorsilence.com/myfyireporting/)
 
 # Latest Release
-* [4.5.4-my-fyi-build-dot-net-4-viewer-x86.zip](http://files.majorsilence.com/myfyireporting/4.5.4-my-fyi-build-dot-net-4-viewer-x86.zip)
-* [4.5.4-my-fyi-build-dot-net-4-x64.zip](http://files.majorsilence.com/myfyireporting/4.5.4-my-fyi-build-dot-net-4-x64.zip)
-* [4.5.4-my-fyi-build-dot-net-4-x86.zip](http://files.majorsilence.com/myfyireporting/4.5.4-my-fyi-build-dot-net-4-x86.zip)
-* [4.5.4-setup-my-fyiReporting-dot-net4-x86.msi](http://files.majorsilence.com/myfyireporting/4.5.4-setup-my-fyiReporting-dot-net4-x86.msi)
+* [4.5.5-majorsilence-reporting-build-dot-net-4-viewer-x86.zip](http://files.majorsilence.com/myfyireporting/4.5.5-majorsilence-reporting-build-dot-net-4-viewer-x86.zip)
+* [4.5.5-majorsilence-reporting-build-dot-net-4-x64.zip](http://files.majorsilence.com/myfyireporting/4.5.5-majorsilence-reporting-build-dot-net-4-x64.zip)
+* [4.5.5-majorsilence-reporting-build-dot-net-4-x86.zip](http://files.majorsilence.com/myfyireporting/4.5.5-majorsilence-reporting-build-dot-net-4-x86.zip)
+* [4.5.5-setup-Majorsilence-Reporting-dot-net4-x86.msi](http://files.majorsilence.com/myfyireporting/4.5.5-setup-Majorsilence-Reporting-dot-net4-x86.msi)
 
 
 Builds are available for 32bit and 64bit.
