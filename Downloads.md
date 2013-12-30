@@ -9,10 +9,10 @@ An archive of binary downloads is always available from [http://files.majorsilen
 
 Builds are available for 32bit and 64bit.
 
-* setup-my-fyiReporting-dot-net4 - these files are the installers and will install the designer and readers and add start menus
-* my-fyi-build-dot-net-4-viewer - these packages only include the viewer and by default only support microsoft sql server and anything in the DataProviders.dll file
+* setup-Majorsilence-Reporting-dot-net4 - these files are the installers and will install the designer and readers and add start menus
+* majorsilence-reporting-build-dot-net-4-viewer - these packages only include the viewer and by default only support microsoft sql server and anything in the DataProviders.dll file
   * To add support for other databases such as mysql or sqlite their dlls in the same folder or edit the RdlEngineConfig.xml file
-* my-fyi-build-dot-net-4-x64/x86 are zipped binary packages of particular releases
+* majorsilence-reporting-build-dot-net-4-x64/x86 are zipped binary packages of particular releases
 
 # AnyCPU
 The AnyCPU build mode is not supported.
