@@ -23,6 +23,7 @@ For a more technical introduction please see the [main project page](https://git
 * [Microsoft SQL 2005/2008/2012 Connection](https://github.com/majorsilence/My-FyiReporting/wiki/New-Report-Microsoft-SQL-Connection)
 * [Microsoft SQL Compact Edition Connections](https://github.com/majorsilence/My-FyiReporting/wiki/Microsoft-SQL-Compact-Edition-Connections)
 * [Linux - PDF export and Fonts](https://github.com/majorsilence/My-FyiReporting/wiki/Linux---PDF-export-and-Fonts)
+* [Localization](https://github.com/majorsilence/My-FyiReporting/wiki/Localization)
 
 
 # Report Designer
