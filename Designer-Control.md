@@ -1,4 +1,4 @@
-The My-FyiReporting designer control can be used from a windows forms or wpf application.
+The Majorsilence Reporting designer control can be used from a windows forms or wpf application.
 
 Make sure to add references to
 * DataProviders
