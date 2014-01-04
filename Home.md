@@ -1,10 +1,10 @@
-Welcome to the Majorsilence Reporting wiki.  Hopefully this resource will help you to take advantage of all that My-FyiReporting has to offer.
+Welcome to the Majorsilence Reporting wiki.  Hopefully this resource will help you to take advantage of all that this project (previously called My-FyiReporting) has to offer.
 
 # Introduction
 Majorsilence Reporting is a Free Open Source reporting solution for SQL data (most databases), where reports are defined in XML text files to the open RDL standard (as used by Microsoft SQL Server Reporting Services). It requires the MS .Net framework (version 4 or above) to run the supplied executables. A report designer allows you to generate reports and save them in .RDL format, and a report viewer can be called or embedded into your own application.
 
 For a more technical introduction please see the [main project page](https://github.com/majorsilence/My-FyiReporting/#readme).
-* Active project? Yes it's still maintained and developed (as at 2013) by the team - see the [main project page](https://github.com/majorsilence/My-FyiReporting).
+* Active project? Yes it's still maintained and developed (as at 2014) by the team - see the [main project page](https://github.com/majorsilence/My-FyiReporting).
 * [Licence - is it totally free?](https://github.com/majorsilence/My-FyiReporting/wiki/Licence-details)
 * Support - there is a [Google Group](https://groups.google.com/d/forum/myfyireporting) for discussion and any questions you may have, you can easily sign up here to GitHub to raise issues, and there's a thread at [VBForums](http://www.vbforums.com/showthread.php?686469-Open-Source-RDL-My-FyiReporting) where new comments will get noticed. 
 * [Tutorial](https://github.com/majorsilence/My-FyiReporting/wiki/Tutorial)
