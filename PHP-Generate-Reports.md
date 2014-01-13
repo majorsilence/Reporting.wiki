@@ -47,6 +47,7 @@ $rpt->export("pdf", "C:\\path\\to\\hello3.pdf");
 
 This example generates a report and loads it into memory using the export_to_memory function.  It then [sends it to the browser to view](https://github.com/majorsilence/My-FyiReporting/blob/master/LanguageWrappers/php/Examples/test3-streaming.php) or download.
 ```php
+<?php
 require_once("../report.php");
 
 $rpt = new \MyFyiReporting\Report("C:\\path\\to\\SimpleTest1.rdl");
@@ -60,4 +61,5 @@ ob_clean();
 flush();
 
 echo $data;
+?>
 ```
