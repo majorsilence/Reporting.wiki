@@ -4,7 +4,7 @@ First add DataProviders.dll, RdlCri.dll, RdlEngine.dll, RdlViewer.dll, and LibRd
 
 If you are using something other then Microsoft sql as a database you may need to enter a path to the assemblies. For example if you are using SQLite make sure that the path to the System.Data.Sqlite.dll is set. If System.Data.Sqlite.dll is going to be in the same directory as your application you are fine.
 
-```C#
+```c#
 class Program
 {
 	[STAThread]
