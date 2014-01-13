@@ -1,7 +1,7 @@
 In your project add a new reference to RdlDesigner.exe.  Once that is done you can use the designer in your program.
 
 # Simple Usage C Sharp
-```C#
+```c#
 fyiReporting.RdlDesign.RdlDesigner designer = new fyiReporting.RdlDesign.RdlDesigner("myFyiChannel", false);
 designer.Show();
 designer.OpenFile(@"Path\to\a\report.rdl");
@@ -13,7 +13,7 @@ designer.Icon = a;
 
 ## NOTE 1
 You can open multiple reports with one designer by calling the OpenFile function on multiple reports.
-```C#
+```c#
 fyiReporting.RdlDesign.RdlDesigner designer = new fyiReporting.RdlDesign.RdlDesigner("myFyiChannel", false);
 designer.Show();
 
@@ -24,7 +24,7 @@ designer.OpenFile(@"SimpleTest3.rdl");
 ```
 
 # Track file saves - C Sharp
-```C#
+```c#
 fyiReporting.RdlDesign.RdlDesigner designer = new fyiReporting.RdlDesign.RdlDesigner("myFyiChannel", false);
 designer.Show();
 designer.OpenFile(@"Path\to\a\report.rdl");
@@ -38,7 +38,7 @@ void designer_SavedFileEvent(object sender, fyiReporting.RdlDesign.RdlDesignerSa
 ```
 
 # Create a new report - C Sharp
-```C#
+```c#
 DialogDatabase dlgDB = new fyiReporting.RdlDesign.DialogDatabase(this)
 dlgDB.SetConnection("The Connection String", false, DialogDatabase.ConnectionType.SQLITE);
 dlgDB.ShowDialog();
@@ -51,7 +51,7 @@ if (dlgDB.DialogResult == DialogResult.OK)
 ```
 
 # Simple Usage VB.NET
-```VB
+```vb
 Dim designer As New fyiReporting.RdlDesign.RdlDesigner("myFyiChannel", false)
 designer.Show() 
 designer.OpenFile("Path\to\a\report.rdl")
