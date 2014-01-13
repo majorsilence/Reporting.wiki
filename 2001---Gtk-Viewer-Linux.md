@@ -4,7 +4,7 @@ The RdlGtkViewer project is a gtk# (gtk-sharp) My-FyiReporting viewer and widget
 
 Lets say I added a new instance of the RdlGtkViewer class called viewer to my project. I can load a report with parameters with the following line of code.  
 
-```C#
+```c#
 RdlGtkViewer viewer = new RdlGtkViewer();
 viewer.LoadReport(new Uri(@"/home/peter/Projects/My-FyiReporting/Examples/SqliteExamples/SimpleTest3WithParameters.rdl"), 
     "TestParam1=Hello and Goodbye&TestParam2=Testing parameter 2"); 
@@ -14,7 +14,7 @@ The code above is passing in the filepath to the report and the parameters that 
 
 The example below is a full working example.
 
-```C#
+```c#
  using System;
  using Gtk;
  
@@ -53,7 +53,7 @@ The cairo render code has been merged from the [NReport](http://nreports.codeple
 
 The nice thing about this viewer is it is a natively rendered with cairo.  The downside at the moment is that it does not appear to support parameters.
 
-```C#
+```c#
 using System;
 using Gtk;
 
