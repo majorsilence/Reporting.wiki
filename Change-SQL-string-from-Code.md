@@ -7,9 +7,8 @@ using fyiReporting.Data;
 
 fyiReporting.RdlViewer.RdlViewer rdlView = new fyiReporting.RdlViewer.RdlViewer();
 rdlView.SourceFile = new Uri("\\path\to\your\report.rdl");
-rdlView.Parameters += string.Format("&parameter_name={0}", "What ever you want to pass in");
 
-// This table needs to match the one you are setting
+// Column name and data types must match the report definition.
 rdlView.Report.DataSets["DataSetNameInYourReport"].SetSource("SELECT CategoryID, CategoryName, Description FROM Categories where CategoryName = 'SeaFood'");
 
 rdlView.Rebuild();
