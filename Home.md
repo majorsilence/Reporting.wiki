@@ -50,6 +50,7 @@ For a more technical introduction please see the [main project page](https://git
 
 # Code
 * [Pass a Datatable to Report (from c#)](https://github.com/majorsilence/My-FyiReporting/wiki/Pass-DataTable-from-.NET-to-Report)
+* [Change sql string from code](https://github.com/majorsilence/My-FyiReporting/wiki/Change-SQL-string-from-Code_
 * [Pass an Image to report (from c#)](https://github.com/majorsilence/My-FyiReporting/wiki/1002---Pass-an-Image-to-a-Report)
 * [Embed the designer in your own application (c# and vb)](https://github.com/majorsilence/My-FyiReporting/wiki/Embed-the-Designer)
 * [Winform Majorsilence Reporting Viewer(c#)](https://github.com/majorsilence/My-FyiReporting/wiki/1004---Winform-Viewer)
