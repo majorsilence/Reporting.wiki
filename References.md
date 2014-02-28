@@ -10,7 +10,7 @@ Majorsilence Reporting dlls you must reference in your application.
 * If using RdlCri.dll (barcodes)
     * RdlCri.dll
     * zxing.dll (barcode library)
-* With WPF/Gtk/Mac cross platform viewer
+* If using WPF/Gtk/Mac cross platform viewer
     * LibRdlCrossPlatformViewer.dll
     * Xwt.dll
     * Xwt.Gtk.dll
