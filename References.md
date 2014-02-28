@@ -6,10 +6,10 @@ Majorsilence Reporting dlls you must reference in your application.
 * RdlViewer.dll
 * Other dlls that are needed
     * ICSharpCode.SharpZipLib.dll
-    * itextsharp.dll
+    * itextsharp.dll (new pdf export)
 * If using RdlCri.dll (barcodes)
     * RdlCri.dll
-    * zxing.dll
+    * zxing.dll (barcode library)
 * With WPF/Gtk/Mac cross platform viewer
     * LibRdlCrossPlatformViewer.dll
     * Xwt.dll
