@@ -16,6 +16,7 @@ For a more technical introduction please see the [main project page](https://git
 
 
 # Configuration and Setup
+* [Required References](https://github.com/majorsilence/My-FyiReporting/wiki/References)
 * [Database Providers](https://github.com/majorsilence/My-FyiReporting/wiki/Database-Providers-Howto)
 * [Downloads](https://github.com/majorsilence/My-FyiReporting/wiki/Downloads)
 * [PostgreSQL Connection](https://github.com/majorsilence/My-FyiReporting/wiki/PostgreSQL-Connection)
