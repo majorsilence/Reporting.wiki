@@ -1,5 +1,4 @@
-All contributions welcome. I'll try to respond the same day to any emails or pull requests. Or within a few
-days at the most.
+All contributions welcome. 
 
 * Install visual studio 2010 or 2012 (express should work)
     * Install .net 3.5sp1 sdk http://www.microsoft.com/download/en/details.aspx?displaylang=en&id=11310
