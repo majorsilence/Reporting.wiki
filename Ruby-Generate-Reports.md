@@ -1,4 +1,4 @@
-Currently the RdlCmd ryby wrapper code is not bundled in a release.  You must download a copy from master.  To view online go to https://github.com/majorsilence/My-FyiReporting/tree/master/LanguageWrappers/ruby.  Examples of using python is in the Examples folder in the above link.
+Currently the RdlCmd ruby wrapper code is not bundled in a release.  You must download a copy from master.  To view online go to https://github.com/majorsilence/My-FyiReporting/tree/master/LanguageWrappers/ruby.  Examples of using python is in the Examples folder in the above link.
 
 # Details
 
