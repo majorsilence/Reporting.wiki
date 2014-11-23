@@ -37,7 +37,6 @@ For a more technical introduction please see the [main project page](https://git
 
 # RdlCmd
 * [Using RdlCmd](https://github.com/majorsilence/My-FyiReporting/wiki/Using-RdlCmd)
-* Bundle RdlCmd for use with php/python/ruby/etc on linux servers
 * [PHP - Generate Reports](https://github.com/majorsilence/My-FyiReporting/wiki/PHP-Generate-Reports)
 * [Python - Generate Reports](https://github.com/majorsilence/My-FyiReporting/wiki/Python-Generate-Reports)
 * [Ruby - Generate Reports](https://github.com/majorsilence/My-FyiReporting/wiki/Ruby-Generate-Reports)
@@ -74,6 +73,7 @@ For a more technical introduction please see the [main project page](https://git
 * [Sample Cross platform viewer - xwt](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleCrossPlatformViewer)
 * [Designer Control - Wpf and Winform](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleDesignerControl)
 * [WPF and XWT viewer](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleWpfAndXwtViewer)
+* [Sample Report Viewer with tool strip](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/Sample-Report-Viewer)
 
 
 Go to the [contents page](https://github.com/majorsilence/My-FyiReporting/wiki/_pages).
