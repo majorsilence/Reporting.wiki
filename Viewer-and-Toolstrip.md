@@ -6,4 +6,7 @@ var reportStrip = new fyiReporting.RdlViewer.ViewerToolstrip(rdlViewer1);
 // Add your controls to your form as normal.
 ```
 
+Screenshot
+![Toolstrip screenshot](images/newtoolstrip.png)
+
 For a working example see https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/Sample-Report-Viewer.
