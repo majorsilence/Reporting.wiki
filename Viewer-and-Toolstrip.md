@@ -6,6 +6,14 @@ var reportStrip = new fyiReporting.RdlViewer.ViewerToolstrip(rdlViewer1);
 // Add your controls to your form as normal.
 ```
 
+Or you can assign the viewer to the toolstrip using the Viewer property.
+```c#
+var rdlViewer1 = new fyiReporting.RdlViewer.RdlViewer();
+var reportStrip = new fyiReporting.RdlViewer.ViewerToolstrip();
+reportStrip.Viewer = rdlViewer1;
+// Add your controls to your form as normal.
+```
+
 Screenshot
 ![Toolstrip screenshot](images/newtoolstrip.png)
 
