@@ -43,6 +43,7 @@ For a more technical introduction please see the [main project page](https://git
 
 # Report Viewer
 * [Calling the Viewer exe as a system command](https://github.com/majorsilence/My-FyiReporting/wiki/Calling-the-Viewer-exe-as-a-system-command)
+* [Viewer and toolstrip user controls](https://github.com/majorsilence/My-FyiReporting/wiki/Viewer-and-Toolstrip)
 
 # Reporting Server
 * [Reporting Server Overview](https://github.com/majorsilence/My-FyiReporting/wiki/Reporting-Server)
