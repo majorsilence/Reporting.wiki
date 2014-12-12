@@ -1,14 +1,14 @@
 An archive of binary downloads is always available from [http://files.majorsilence.com/myfyireporting/](http://files.majorsilence.com/myfyireporting/)
 
-# Latest Release
-* [4.5.6.3-majorsilence-reporting-build-dot-net-4-viewer-x86.zip](http://files.majorsilence.com/myfyireporting/4.5.6.3-majorsilence-reporting-build-dot-net-4-viewer-x86.zip)
-* [4.5.6.3-majorsilence-reporting-build-dot-net-4-x64.zip](http://files.majorsilence.com/myfyireporting/4.5.6.3-majorsilence-reporting-build-dot-net-4-x64.zip)
-* [4.5.6.3-majorsilence-reporting-build-dot-net-4-x86.zip](http://files.majorsilence.com/myfyireporting/4.5.6.3-majorsilence-reporting-build-dot-net-4-x86.zip)
-* [4.5.6.3-setup-Majorsilence-Reporting-dot-net4-x86.msi](http://files.majorsilence.com/myfyireporting/4.5.6.3-setup-Majorsilence-Reporting-dot-net4-x86.msi)
+# Latest Release (Dec 11, 2014)
+* [4.7-majorsilence-reporting-build-dot-net-4-viewer-x86.zip](http://files.majorsilence.com/myfyireporting/4.7-majorsilence-reporting-build-dot-net-4-viewer-x86.zip)
+* [4.7-majorsilence-reporting-build-dot-net-4-x64.zip](http://files.majorsilence.com/myfyireporting/4.7-majorsilence-reporting-build-dot-net-4-x64.zip)
+* [4.7-majorsilence-reporting-build-dot-net-4-x86.zip](http://files.majorsilence.com/myfyireporting/4.7-majorsilence-reporting-build-dot-net-4-x86.zip)
+* [4.7-setup-Majorsilence-Reporting-dot-net4-x86.msi](http://files.majorsilence.com/myfyireporting/4.7-setup-Majorsilence-Reporting-dot-net4-x86.msi)
 
 ## .NET 3.5 support
-* [4.5.6.3-majorsilence-reporting-build-dot-net-2-x86.zip](http://files.majorsilence.com/myfyireporting/4.5.6.3-majorsilence-reporting-build-dot-net-2-x86.zip)
-* [4.5.6.3-majorsilence-reporting-build-dot-net-2-x64.zip](http://files.majorsilence.com/myfyireporting/4.5.6.3-majorsilence-reporting-build-dot-net-2-x64.zip)
+* [4.7-majorsilence-reporting-build-dot-net-2-x86.zip](http://files.majorsilence.com/myfyireporting/4.7-majorsilence-reporting-build-dot-net-2-x86.zip)
+* [4.7-majorsilence-reporting-build-dot-net-2-x64.zip](http://files.majorsilence.com/myfyireporting/4.7-majorsilence-reporting-build-dot-net-2-x64.zip)
 
 # Build Info
 Builds are available for 32bit and 64bit.
