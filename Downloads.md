@@ -49,6 +49,7 @@ Only compatible with a few data providers.  The good thing is that it is not tha
 * MS SQL
 * SQLite
 * PostgreSQL
+* MySQL/MariaDB
 * ODBC
 * OLEDB
 * XML
