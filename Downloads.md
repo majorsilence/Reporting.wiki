@@ -16,17 +16,14 @@ An archive of binary downloads is always available from [http://files.majorsilen
 * [4.8-majorsilence-reporting-build-dot-net-2-x64.zip](http://files.majorsilence.com/myfyireporting/4.8-majorsilence-reporting-build-dot-net-2-x64.zip)
 
 # Build Info
-Builds are available for 32bit and 64bit.
+Builds are available for 32bit and 64bit.  __The dlls in each package are AnyCPU.  Only executables are x86 or x64__.
 
-* setup-Majorsilence-Reporting-dot-net4 - these files are the installers and will install the designer and readers and add start menus
-* majorsilence-reporting-build-dot-net-4-viewer - these packages only include the viewer and by default only support microsoft sql server and anything in the DataProviders.dll file
+* setup-Majorsilence-Reporting-dot-net4.msi - these files are the installers and will install the designer and readers and add start menus
+* majorsilence-reporting-build-dot-net-4-viewer.zip - these packages only include the viewer and by default only support Microsoft sql server and anything in the DataProviders.dll file
   * To add support for other databases such as mysql or sqlite their dlls in the same folder or edit the RdlEngineConfig.xml file
-* majorsilence-reporting-build-dot-net-4-x64/x86 are zipped binary packages of particular releases
+* majorsilence-reporting-build-dot-net-4-x64/x86.zip are zipped binary packages of particular releases
 
-# AnyCPU
-The AnyCPU build mode is not supported.
-
-# 32 bit
+# 32 bit Executables
 This should work with all data providers.  The only problem then is that your program must be built as 32bit.
 * MS SQL
 * SQLite
@@ -47,7 +44,7 @@ This should work with all data providers.  The only problem then is that your pr
 * everything else
 
 
-# 64 bit 
+# 64 bit Executables
 Only compatible with a few data providers.  The good thing is that it is not that small of a list.
 * MS SQL
 * SQLite
