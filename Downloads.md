@@ -1,6 +1,17 @@
 An archive of binary downloads is always available from [http://files.majorsilence.com/myfyireporting/](http://files.majorsilence.com/myfyireporting/)
 
 # Latest Release (Jan 04, 2015)
+
+## NuGet
+If you have [NuGet](http://nuget.org) installed, the easiest way to get started is to install Majorsilence Reporting via NuGet:
+
+* PM> Install-Package MajorsilenceReporting-Core
+* PM> Install-Package MajorsilenceReporting-Asp
+* PM> Install-Package MajorsilenceReporting-Viewer 
+* PM> Install-Package MajorsilenceReporting-WpfViewer
+* PM> Install-Package MajorsilenceReporting-XwtViewer
+
+## Installers and Zip Packages
 * [4.8-majorsilence-reporting-build-dot-net-4-viewer-x86.zip](http://files.majorsilence.com/myfyireporting/4.8-majorsilence-reporting-build-dot-net-4-viewer-x86.zip)
 * [4.8-majorsilence-reporting-build-dot-net-4-x64.zip](http://files.majorsilence.com/myfyireporting/4.8-majorsilence-reporting-build-dot-net-4-x64.zip)
 * [4.8-majorsilence-reporting-build-dot-net-4-x86.zip](http://files.majorsilence.com/myfyireporting/4.8-majorsilence-reporting-build-dot-net-4-x86.zip)
