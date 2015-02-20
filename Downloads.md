@@ -1,6 +1,6 @@
 An archive of binary downloads is always available from [http://files.majorsilence.com/myfyireporting/](http://files.majorsilence.com/myfyireporting/)
 
-# Latest Release (Jan 04, 2015)
+# Latest Release (Feb 19, 2015)
 
 ## NuGet
 If you have [NuGet](http://nuget.org) installed, the easiest way to get started is to install Majorsilence Reporting via NuGet:
@@ -11,18 +11,18 @@ If you have [NuGet](http://nuget.org) installed, the easiest way to get started 
 * PM> Install-Package MajorsilenceReporting-WpfViewer
 * PM> Install-Package MajorsilenceReporting-XwtViewer
 
-## Installers and Zip Packages
-* [4.8-majorsilence-reporting-build-dot-net-4-viewer-x86.zip](http://files.majorsilence.com/myfyireporting/4.8-majorsilence-reporting-build-dot-net-4-viewer-x86.zip)
-* [4.8-majorsilence-reporting-build-dot-net-4-x64.zip](http://files.majorsilence.com/myfyireporting/4.8-majorsilence-reporting-build-dot-net-4-x64.zip)
-* [4.8-majorsilence-reporting-build-dot-net-4-x86.zip](http://files.majorsilence.com/myfyireporting/4.8-majorsilence-reporting-build-dot-net-4-x86.zip)
-* [4.8-setup-Majorsilence-Reporting-dot-net4-x86.msi](http://files.majorsilence.com/myfyireporting/4.8-setup-Majorsilence-Reporting-dot-net4-x86.msi)
+## Installers and Zip Packages (4.11)
+* [4.11-majorsilence-reporting-build-dot-net-4-viewer-x86.zip](http://files.majorsilence.com/myfyireporting/4.11-majorsilence-reporting-build-dot-net-4-viewer-x86.zip)
+* [4.11-majorsilence-reporting-build-dot-net-4-x64.zip](http://files.majorsilence.com/myfyireporting/4.11-majorsilence-reporting-build-dot-net-4-x64.zip)
+* [4.11-majorsilence-reporting-build-dot-net-4-x86.zip](http://files.majorsilence.com/myfyireporting/4.11-majorsilence-reporting-build-dot-net-4-x86.zip)
+* [4.11-setup-Majorsilence-Reporting-dot-net4-x86.msi](http://files.majorsilence.com/myfyireporting/4.11-setup-Majorsilence-Reporting-dot-net4-x86.msi)
 
-## Language Wrappers
-* [4.8-majorsilence-reporting-build-dot-net-4-python-x86.zip](http://files.majorsilence.com/myfyireporting/4.8-majorsilence-reporting-build-dot-net-4-python-x86.zip)
-* [4.8-majorsilence-reporting-build-dot-net-4-ruby-x86.zip](http://files.majorsilence.com/myfyireporting/4.8-majorsilence-reporting-build-dot-net-4-ruby-x86.zip)
-* [4.8-majorsilence-reporting-build-dot-net-4-php-x86.zip](http://files.majorsilence.com/myfyireporting/4.8-majorsilence-reporting-build-dot-net-4-php-x86.zip)
+## Language Wrappers (4.11)
+* [4.11-majorsilence-reporting-build-dot-net-4-python-x86.zip](http://files.majorsilence.com/myfyireporting/4.11-majorsilence-reporting-build-dot-net-4-python-x86.zip)
+* [4.11-majorsilence-reporting-build-dot-net-4-ruby-x86.zip](http://files.majorsilence.com/myfyireporting/4.11-majorsilence-reporting-build-dot-net-4-ruby-x86.zip)
+* [4.11-majorsilence-reporting-build-dot-net-4-php-x86.zip](http://files.majorsilence.com/myfyireporting/4.11-majorsilence-reporting-build-dot-net-4-php-x86.zip)
 
-## .NET 3.5 support
+## .NET 3.5 support (4.8)
 * [4.8-majorsilence-reporting-build-dot-net-2-x86.zip](http://files.majorsilence.com/myfyireporting/4.8-majorsilence-reporting-build-dot-net-2-x86.zip)
 * [4.8-majorsilence-reporting-build-dot-net-2-x64.zip](http://files.majorsilence.com/myfyireporting/4.8-majorsilence-reporting-build-dot-net-2-x64.zip)
 
