@@ -1,6 +1,12 @@
 Majorsilence Reporting dlls you must reference in your application.
 
 # Winform/WPF/Gtk/Mac Application
+
+Nuget package
+```powershell
+Install-Package MajorsilenceReporting-Viewer
+```
+
 * DataProviders.dll
 * RdlEngine.dll
 * RdlViewer.dll
