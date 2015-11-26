@@ -61,6 +61,7 @@ For a more technical introduction please see the [main project page](https://git
 * [Set Connection String - Runtime](https://github.com/majorsilence/My-FyiReporting/wiki/Set-Connection-String---Runtime)
 * [Report Designer Control](https://github.com/majorsilence/My-FyiReporting/wiki/Designer-Control)
 * [Hyperlink Custom Action - .NET Viewer Control](https://github.com/majorsilence/My-FyiReporting/wiki/Hyperlink-Custom-Action)
+* [Generate report and export pdf without GUI](https://github.com/majorsilence/My-FyiReporting/wiki/Export-to-Pdf---No-GUI)
 
 # Source Code
 * [Building from Source and Contributions](https://github.com/majorsilence/My-FyiReporting/wiki/Contribute)
