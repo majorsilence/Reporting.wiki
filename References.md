@@ -5,6 +5,7 @@ Majorsilence Reporting dlls you must reference in your application.
 Nuget package
 ```powershell
 Install-Package MajorsilenceReporting-Viewer
+Install-Package MajorsilenceReporting-WpfViewer
 ```
 
 * DataProviders.dll
@@ -29,6 +30,12 @@ Install-Package MajorsilenceReporting-Viewer
 
 
 # ASP.NET Application
+
+Nuget package
+```powershell
+Install-Package MajorsilenceReporting-Asp
+```
+
 * DataProviders.dll
 * RdlEngine.dll
 * RdlViewer.dll
