@@ -6,11 +6,11 @@ An archive of binary downloads is always available from [http://files.majorsilen
 If you have [NuGet](http://nuget.org) installed, the easiest way to get started is to install Majorsilence Reporting via NuGet:
 
 ```powershell
-* PM> Install-Package MajorsilenceReporting-Core
-* PM> Install-Package MajorsilenceReporting-Asp
-* PM> Install-Package MajorsilenceReporting-Viewer 
-* PM> Install-Package MajorsilenceReporting-WpfViewer
-* PM> Install-Package MajorsilenceReporting-XwtViewer
+PM> Install-Package MajorsilenceReporting-Core
+PM> Install-Package MajorsilenceReporting-Asp
+PM> Install-Package MajorsilenceReporting-Viewer 
+PM> Install-Package MajorsilenceReporting-WpfViewer
+PM> Install-Package MajorsilenceReporting-XwtViewer
 ```
 
 ## Installers and Zip Packages (4.11)
