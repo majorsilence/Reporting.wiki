@@ -1,0 +1,49 @@
+This code demonstrates the basics of loading a report with no gui and exporting to pdf.
+
+
+```c#
+using System;
+using fyiReporting.RDL;
+
+namespace NoGuiExample
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            var rpt = GetReport(new Uri(@"C:\Users\peter.WHEYGROUP\Downloads\SimpleTest1.rdl"));
+            SaveReport(@"C:\Users\peter.WHEYGROUP\Downloads\simpletest1.pdf", rpt);
+        }
+        private static void SaveReport(string savePath, Report rpt)
+        {
+            rpt.RunGetData(null);
+            var sg = new fyiReporting.RDL.OneFileStreamGen(savePath, true);
+            rpt.RunRender(sg,  OutputPresentationType.PDF);
+        }
+
+        private static Report GetReport(Uri sourcefile)
+        {
+            var reportSource = System.IO.File.ReadAllText(sourcefile.AbsolutePath);
+            var rdlp = new RDLParser(reportSource);
+            var r = rdlp.Parse();
+
+            if (r.ErrorMaxSeverity > 0)
+            {
+                foreach (string emsg in r.ErrorItems)
+                {
+                    Console.WriteLine(emsg);
+                }
+
+                int severity = r.ErrorMaxSeverity;
+                r.ErrorReset();
+                if (severity > 4)
+                {
+                    r = null; // don't return when severe errors
+                }
+            }
+
+            return r;
+        }
+    }
+}
+```
