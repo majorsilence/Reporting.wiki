@@ -1,6 +1,12 @@
 This code demonstrates the basics of loading a report with no gui and exporting to pdf.
 
+This require the nuget package __MajorsilenceReporting-Core__ is installed
 
+```powershell
+Install-Package MajorsilenceReporting-Core
+```
+
+Code reads rdl file into string, parses, and initializes a report, finally exporting to pdf.
 ```c#
 using System;
 using fyiReporting.RDL;
