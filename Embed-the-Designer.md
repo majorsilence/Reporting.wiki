@@ -24,7 +24,7 @@ designer.OpenFile(@"SimpleTest3.rdl");
 
 ```
 
-# Track file saves - C Sharp
+# Track file saves - C# #
 ```c#
 fyiReporting.RdlDesign.RdlDesigner designer = new fyiReporting.RdlDesign.RdlDesigner("myFyiChannel", false);
 designer.Show();
@@ -38,7 +38,7 @@ void designer_SavedFileEvent(object sender, fyiReporting.RdlDesign.RdlDesignerSa
 }
 ```
 
-# Create a new report - C Sharp
+# Create a new report - C# #
 ```c#
 DialogDatabase dlgDB = new fyiReporting.RdlDesign.DialogDatabase(this)
 dlgDB.SetConnection("The Connection String", false, DialogDatabase.ConnectionType.SQLITE);
