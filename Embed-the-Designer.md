@@ -3,7 +3,7 @@ In your project add a new reference to __RdlDesigner.exe__.  Once that is done y
 # Simple Usage C# #
 
 ```c#
-fyiReporting.RdlDesign.RdlDesigner designer = new fyiReporting.RdlDesign.RdlDesigner("myFyiChannel", false);
+var designer = new fyiReporting.RdlDesign.RdlDesigner("myFyiChannel", false);
 designer.Show();
 designer.OpenFile(@"Path\to\a\report.rdl");
 
@@ -26,7 +26,7 @@ designer.OpenFile(@"SimpleTest3.rdl");
 
 # Track file saves - C# #
 ```c#
-fyiReporting.RdlDesign.RdlDesigner designer = new fyiReporting.RdlDesign.RdlDesigner("myFyiChannel", false);
+var designer = new fyiReporting.RdlDesign.RdlDesigner("myFyiChannel", false);
 designer.Show();
 designer.OpenFile(@"Path\to\a\report.rdl");
 
@@ -40,7 +40,7 @@ void designer_SavedFileEvent(object sender, fyiReporting.RdlDesign.RdlDesignerSa
 
 # Create a new report - C# #
 ```c#
-DialogDatabase dlgDB = new fyiReporting.RdlDesign.DialogDatabase(this)
+var dlgDB = new fyiReporting.RdlDesign.DialogDatabase(this)
 dlgDB.SetConnection("The Connection String", false, DialogDatabase.ConnectionType.SQLITE);
 dlgDB.ShowDialog();
 if (dlgDB.DialogResult == DialogResult.OK)
