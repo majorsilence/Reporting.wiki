@@ -1,6 +1,6 @@
 In your project add a new reference to __RdlDesigner.exe__.  Once that is done you can use the designer in your program.
 
-# Simple Usage C##
+# Simple Usage C###
 
 ```c#
 fyiReporting.RdlDesign.RdlDesigner designer = new fyiReporting.RdlDesign.RdlDesigner("myFyiChannel", false);
