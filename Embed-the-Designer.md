@@ -1,6 +1,6 @@
-In your project add a new reference to RdlDesigner.exe.  Once that is done you can use the designer in your program.
+In your project add a new reference to __RdlDesigner.exe__.  Once that is done you can use the designer in your program.
 
-# Simple Usage C Sharp
+# Simple Usage C#
 
 ```c#
 fyiReporting.RdlDesign.RdlDesigner designer = new fyiReporting.RdlDesign.RdlDesigner("myFyiChannel", false);
