@@ -1,5 +1,3 @@
-An archive of binary downloads is always available from [http://files.majorsilence.com/myfyireporting/](http://files.majorsilence.com/myfyireporting/)
-
 # Latest Release (Dec 28, 2017)
 
 ## NuGet
@@ -29,6 +27,10 @@ PM> Install-Package MajorsilenceReporting-XwtViewer
 ## .NET 3.5 support (4.8)
 * [4.8-majorsilence-reporting-build-dot-net-2-x86.zip](http://files.majorsilence.com/myfyireporting/4.8-majorsilence-reporting-build-dot-net-2-x86.zip)
 * [4.8-majorsilence-reporting-build-dot-net-2-x64.zip](http://files.majorsilence.com/myfyireporting/4.8-majorsilence-reporting-build-dot-net-2-x64.zip)
+
+# Older releases
+
+An archive of older binary downloads is always available from [http://files.majorsilence.com/myfyireporting/](http://files.majorsilence.com/myfyireporting/)
 
 # Build Info
 Builds are available for 32bit and 64bit.  __The dlls in each package are AnyCPU.  Only executables are x86 or x64__.
