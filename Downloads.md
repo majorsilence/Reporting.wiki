@@ -13,24 +13,17 @@ PM> Install-Package MajorsilenceReporting-XwtViewer
 
 # Previous Release (Feb 7, 2016)
 
-## Installers and Zip Packages (4.12)
-* [4.12-majorsilence-reporting-build-dot-net-4-viewer-x86.zip](http://files.majorsilence.com/myfyireporting/4.12-majorsilence-reporting-build-dot-net-4-viewer-x86.zip)
-* [4.12-majorsilence-reporting-build-dot-net-4-x64.zip](http://files.majorsilence.com/myfyireporting/4.12-majorsilence-reporting-build-dot-net-4-x64.zip)
-* [4.12-majorsilence-reporting-build-dot-net-4-x86.zip](http://files.majorsilence.com/myfyireporting/4.12-majorsilence-reporting-build-dot-net-4-x86.zip)
-* [4.12-setup-Majorsilence-Reporting-dot-net4-x86.msi](http://files.majorsilence.com/myfyireporting/4.12-setup-Majorsilence-Reporting-dot-net4-x86.msi)
+## Installers and Zip Packages 
+See https://github.com/majorsilence/My-FyiReporting/releases
 
-## Language Wrappers (4.12)
-* [4.12-majorsilence-reporting-build-dot-net-4-python-x86.zip](http://files.majorsilence.com/myfyireporting/4.12-majorsilence-reporting-build-dot-net-4-python-x86.zip)
-* [4.12-majorsilence-reporting-build-dot-net-4-ruby-x86.zip](http://files.majorsilence.com/myfyireporting/4.12-majorsilence-reporting-build-dot-net-4-ruby-x86.zip)
-* [4.12-majorsilence-reporting-build-dot-net-4-php-x86.zip](http://files.majorsilence.com/myfyireporting/4.12-majorsilence-reporting-build-dot-net-4-php-x86.zip)
+## Language Wrappers 
+* python, ruby, php
 
-## .NET 3.5 support (4.8)
-* [4.8-majorsilence-reporting-build-dot-net-2-x86.zip](http://files.majorsilence.com/myfyireporting/4.8-majorsilence-reporting-build-dot-net-2-x86.zip)
-* [4.8-majorsilence-reporting-build-dot-net-2-x64.zip](http://files.majorsilence.com/myfyireporting/4.8-majorsilence-reporting-build-dot-net-2-x64.zip)
+See https://github.com/majorsilence/My-FyiReporting/releases
 
-# Older releases
+## .NET 3.5 support (4.8)/older releases
 
-An archive of older binary downloads is always available from [http://files.majorsilence.com/myfyireporting/](http://files.majorsilence.com/myfyireporting/)
+Will need to compile from source
 
 # Build Info
 Builds are available for 32bit and 64bit.  __The dlls in each package are AnyCPU.  Only executables are x86 or x64__.
