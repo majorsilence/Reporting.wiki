@@ -1,4 +1,4 @@
-# Latest Release (Dec 28, 2017)
+# Latest Release (Feb 22, 2020)
 
 ## NuGet
 If you have [NuGet](http://nuget.org) installed, the easiest way to get started is to install Majorsilence Reporting via NuGet:
@@ -10,8 +10,6 @@ PM> Install-Package MajorsilenceReporting-Viewer
 PM> Install-Package MajorsilenceReporting-WpfViewer
 PM> Install-Package MajorsilenceReporting-XwtViewer
 ```
-
-# Previous Release (Feb 7, 2016)
 
 ## Installers and Zip Packages 
 See https://github.com/majorsilence/My-FyiReporting/releases
