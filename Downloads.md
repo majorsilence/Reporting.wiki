@@ -1,7 +1,7 @@
 # Latest Release (Feb 22, 2020)
 
 ## NuGet
-If you have [NuGet](http://nuget.org) installed, the easiest way to get started is to install Majorsilence Reporting via NuGet:
+If you have [NuGet](https://linkify.me/bO7f2xg) installed, the easiest way to get started is to install Majorsilence Reporting via NuGet:
 
 ```powershell
 PM> Install-Package MajorsilenceReporting-Core
@@ -12,7 +12,7 @@ PM> Install-Package MajorsilenceReporting-XwtViewer
 ```
 
 ## Installers and Zip Packages 
-See https://github.com/majorsilence/My-FyiReporting/releases
+See [https://github.com/majorsilence/My-FyiReporting/releases](https://linkify.me/ZIzwlMT)
 
 ## Language Wrappers 
 * python, ruby, php
