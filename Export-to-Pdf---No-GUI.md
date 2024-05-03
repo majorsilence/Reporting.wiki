@@ -3,7 +3,8 @@ This code demonstrates the basics of loading a report with no gui and exporting 
 This requires the nuget package __MajorsilenceReporting-Core__ is installed
 
 ```powershell
-Install-Package MajorsilenceReporting-Core
+dotnet add package Majorsilence.Reporting.RdlEngine
+dotnet add package Majorsilence.Reporting.RdlCri
 ```
 
 Code reads rdl file into string, parses, and initializes a report, finally exporting to pdf.
