@@ -7,6 +7,11 @@ Make sure to add references to
 * RdlViewer
 * RdlDesigner
 
+```powershell
+dotnet add package Majorsilence.Reporting.ReportDesigner
+```
+
+
 If you are adding to a WPF application also make sure you add references to
 * System.Windows.Forms
 * WindowsFormsIntegration
