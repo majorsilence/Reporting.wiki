@@ -1,6 +1,6 @@
 This code demonstrates the basics of loading a report with no gui and exporting to pdf.
 
-This requires the nuget package __MajorsilenceReporting-Core__ is installed
+This requires the following nuget packages.
 
 ```powershell
 dotnet add package Majorsilence.Reporting.RdlEngine
