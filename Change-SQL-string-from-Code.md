@@ -1,3 +1,7 @@
+```powershell
+dotnet add package Majorsilence.Reporting.RdlViewer
+```
+
 In this example a rdl viewer is created and then we assign a new sql string to the dataset for the reports DataSet "DataSetNameInYourReport".  Column name and data types must match the report definition.
 
 ```c#
