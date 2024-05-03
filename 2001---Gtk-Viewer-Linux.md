@@ -1,5 +1,7 @@
 The RdlGtkViewer project is a gtk# (gtk-sharp) 2 My-FyiReporting viewer and widget.  Add a reference to the RdlGtkViewer assembly in your project and then add the RdlGtkViewer widget to one of your forms.
 
+There is an in progress migration to gtk found in dotnet add package [Majorsilence.Reporting.RdlGtk3](https://www.nuget.org/packages/Majorsilence.Reporting.RdlGtk3) but it currently only works on Windows.
+
 ![Gtk Rdl Viewer in Action](images-gtk/gtkRldViewer.png)
 
 Lets say I added a new instance of the RdlGtkViewer class called viewer to my project. I can load a report with parameters with the following line of code.  
