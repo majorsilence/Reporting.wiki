@@ -1,3 +1,7 @@
+```powershell
+dotnet add package Majorsilence.Reporting.RdlViewer
+```
+
 In this example a rdl viewer is created and then we assign a .net DataTable as the data for the reports DataSet "DataSetNameInYourReport".
 
 ```c#
