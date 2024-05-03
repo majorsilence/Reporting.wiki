@@ -9,7 +9,7 @@ For a more technical introduction please see the [main project page](https://git
 * Support - there is a [Google Group](https://groups.google.com/d/forum/myfyireporting) for discussion and any questions you may have, you can easily sign up here to GitHub to raise issues, and there's a thread at [VBForums](http://www.vbforums.com/showthread.php?686469-Open-Source-RDL-My-FyiReporting) where new comments will get noticed. 
 * [Tutorial](https://github.com/majorsilence/My-FyiReporting/wiki/Tutorial)
 * [Video Tutorials](https://github.com/majorsilence/My-FyiReporting/wiki/Video-Tutorials)
-* Versions - there is only one to consider. Just grab the latest, there are no branches to worry about like with certain other projects :)
+* [Original fyireporting docs - external link](https://github.com/psoares33/FyiReporting-Docs/wiki)
 
 # Screenshots
 * [Screenshots](https://github.com/majorsilence/My-FyiReporting/wiki/Screenshots)
