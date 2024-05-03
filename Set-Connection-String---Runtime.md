@@ -1,3 +1,7 @@
+```powershell
+dotnet add package Majorsilence.Reporting.RdlViewer
+```
+
 Using a dynamic connection string in My-FyiReporting is easy and simple but it does require a few steps.
 
 The following will describe the steps necessary to dynamically set the connection strings.  Examine the screenshots below for more details.
