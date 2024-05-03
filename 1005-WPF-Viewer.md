@@ -1,3 +1,7 @@
+```powershell
+dotnet add package Majorsilence.Reporting.LibRdlWpfViewer
+```
+
 My-FyiReporting includes a WPF report viewer.  To use follow the instructions below.
 
 First add DataProviders.dll, RdlCri.dll, RdlEngine.dll, RdlViewer.dll, and LibRdlWpfViewer.dll as references to your project. Next make sure RdlEngineConfig.xml is part of your project. Set build action to "None" and Copy to output directory to "Copy if newer". Make sure that in RdlEngineConfig.xml that the data provider you are using has the correct CodeModule path.
