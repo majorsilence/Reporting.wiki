@@ -1,4 +1,4 @@
-The RdlGtkViewer project is a gtk# (gtk-sharp) My-FyiReporting viewer and widget.  Add a reference to the RdlGtkViewer assembly in your project and then add the RdlGtkViewer widget to one of your forms.
+The RdlGtkViewer project is a gtk# (gtk-sharp) 2 My-FyiReporting viewer and widget.  Add a reference to the RdlGtkViewer assembly in your project and then add the RdlGtkViewer widget to one of your forms.
 
 ![Gtk Rdl Viewer in Action](images-gtk/gtkRldViewer.png)
 
