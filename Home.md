@@ -1,7 +1,7 @@
 Welcome to the Majorsilence Reporting wiki.  Hopefully, this resource will help you to take advantage of all this project (previously called My-FyiReporting) has to offer.
 
 # Introduction
-Majorsilence Reporting is a Free Open Source reporting solution for SQL data (most databases), where reports are defined in XML text files to the open [RDL](http://en.wikipedia.org/wiki/Report_Definition_Language) standard (as used by Microsoft SQL Server Reporting Services). It requires .NET framework version 4.8 or net6.0 or newer to run the supplied executables. A report designer allows you to generate reports and save them in .RDL format and a report viewer can be called or embedded into your application.
+Majorsilence Reporting is a Free Open Source reporting solution for SQL data (most databases), where reports are defined in XML text files to the open [RDL](http://en.wikipedia.org/wiki/Report_Definition_Language) standard (as used by Microsoft SQL Server Reporting Services). It requires net8.0 or newer to run the supplied executables. A report designer allows you to generate reports and save them in .RDL format and a report viewer can be called or embedded into your application.
 
 For a more technical introduction please see the [main project page](https://github.com/majorsilence/My-FyiReporting/#readme).
 * Active project? Yes, it's still maintained and developed as of 2024.
@@ -62,6 +62,7 @@ For a more technical introduction please see the [main project page](https://git
 * [Report Designer Control](https://github.com/majorsilence/My-FyiReporting/wiki/Designer-Control)
 * [Hyperlink Custom Action - .NET Viewer Control](https://github.com/majorsilence/My-FyiReporting/wiki/Hyperlink-Custom-Action)
 * [Generate report and export pdf without GUI](https://github.com/majorsilence/My-FyiReporting/wiki/Export-to-Pdf---No-GUI)
+* [Programmatic pdf document creation](https://github.com/majorsilence/My-FyiReporting/wiki/Programmatic-pdf-document-creation)
 
 # Source Code
 * [Building from Source and Contributions](https://github.com/majorsilence/My-FyiReporting/wiki/Contribute)
