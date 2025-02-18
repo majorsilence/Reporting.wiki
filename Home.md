@@ -62,6 +62,7 @@ For a more technical introduction please see the [main project page](https://git
 * [Report Designer Control](https://github.com/majorsilence/My-FyiReporting/wiki/Designer-Control)
 * [Hyperlink Custom Action - .NET Viewer Control](https://github.com/majorsilence/My-FyiReporting/wiki/Hyperlink-Custom-Action)
 * [Generate report and export pdf without GUI](https://github.com/majorsilence/My-FyiReporting/wiki/Export-to-Pdf---No-GUI)
+* [Programmatic report creation](https://github.com/majorsilence/My-FyiReporting/wiki/Programmatic-report-creation)
 * [Programmatic pdf document creation](https://github.com/majorsilence/My-FyiReporting/wiki/Programmatic-pdf-document-creation)
 
 # Source Code
