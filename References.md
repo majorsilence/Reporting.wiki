@@ -17,12 +17,6 @@ dotnet add package Majorsilence.Reporting.ReportDesigner
 dotnet add package Majorsilence.Reporting.RdlGtk3
 ```
 
-
-# Designer form or user control
-* All the above plus
-    * RdlDesigner.dll
-
-
 # PHP/Ruby/Python web app
 
 * Go to the release 
