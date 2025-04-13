@@ -1,7 +1,7 @@
 Programmatic pdf document creation requires Majorsilence.Reporting.RdlCreator 5.0.4-alpha or newer.
 
 ```xml
-<PackageReference Include="Majorsilence.Reporting.RdlCreator" Version="5.0.3-alpha" />
+<PackageReference Include="Majorsilence.Reporting.RdlCreator" />
 ```
 
 The internal implementation is a combination of rdl and [iTextSharp.LGPLv2.Core](https://github.com/VahidN/iTextSharp.LGPLv2.Core).
@@ -11,7 +11,9 @@ This is experimental and is subject to change.
 Example multi page document.
 
 ```cs
-var document = new Document()
+using Majorsilence.Reporting.RdlCreator;
+
+var document = new Majorsilence.Reporting.RdlCreator.Document()
 {
     Description = "Sample report",
     Author = "John Doe",
