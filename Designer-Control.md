@@ -1,16 +1,11 @@
 The Majorsilence Reporting designer control can be used from a windows forms or wpf application.
 
 Make sure to add references to
-* DataProviders
-* RdlCri
-* RdlEngine
-* RdlViewer
-* RdlDesigner
+* Majorsilence.Reporting.ReportDesigner
 
 ```powershell
 dotnet add package Majorsilence.Reporting.ReportDesigner
 ```
-
 
 If you are adding to a WPF application also make sure you add references to
 * System.Windows.Forms
@@ -28,7 +23,7 @@ See https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleD
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
             Form frm = new Form();
-            fyiReporting.RdlDesign.RdlUserControl ctl = new fyiReporting.RdlDesign.RdlUserControl();
+            var ctl = new Majorsilence.Reporting.RdlDesign.RdlUserControl();
             ctl.OpenFile(@"The path to the rdl file.rdl");
             ctl.Dock = DockStyle.Fill;
             frm.Controls.Add(ctl);
@@ -44,7 +39,7 @@ See https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleD
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:wf="clr-namespace:System.Windows.Forms;assembly=System.Windows.Forms"
-        xmlns:myctrl="clr-namespace:fyiReporting.RdlDesign;assembly=RdlDesigner"
+        xmlns:myctrl="clr-namespace:Majorsilence.Reporting;assembly=RdlDesigner"
         Title="MainWindow" Loaded="Window_Loaded_1" Height="auto" Width="auto">
 
 
@@ -57,10 +52,11 @@ See https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleD
 
 </Window>
 ```
+
 ```c#
-        private void Window_Loaded_1(object sender, RoutedEventArgs e)
-        {
-            System.Windows.Forms.Application.EnableVisualStyles();
-            reportDesigner.OpenFile(@"The path to the rdl file.rdl");
-        }
+private void Window_Loaded_1(object sender, RoutedEventArgs e)
+{
+    System.Windows.Forms.Application.EnableVisualStyles();
+    reportDesigner.OpenFile(@"The path to the rdl file.rdl");
+}
 ```
