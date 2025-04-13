@@ -4,58 +4,34 @@ Majorsilence Reporting dlls you must reference in your application.
 
 Nuget package
 ```powershell
+# for winforms report viewer
 dotnet add package Majorsilence.Reporting.RdlViewer
+
+# for wpf report viewer
 dotnet add package Majorsilence.Reporting.LibRdlWpfViewer
+
+# for winforms designer control
+dotnet add package Majorsilence.Reporting.ReportDesigner
+
+# for gtk-sharp-3 widget
+dotnet add package Majorsilence.Reporting.RdlGtk3
 ```
 
-* DataProviders.dll
-* RdlEngine.dll
-* RdlViewer.dll
-* Other dlls that are needed
-    * ICSharpCode.SharpZipLib.dll
-    * itextsharp.dll (new pdf export)
-* If using RdlCri.dll (barcodes)
-    * RdlCri.dll
-    * zxing.dll (barcode library)
-* If using WPF/Gtk/Mac cross platform viewer
-    * LibRdlCrossPlatformViewer.dll
-    * Xwt.dll
-    * Xwt.Gtk.dll
-    * Xwt.WPF.dll
-    * Xwt.Mac.dll
 
 # Designer form or user control
 * All the above plus
     * RdlDesigner.dll
 
 
-# ASP.NET Application
-
-Nuget package
-```powershell
-dotnet add package Majorsilence.Reporting.RdlAsp
-```
-
-* DataProviders.dll
-* RdlEngine.dll
-* RdlViewer.dll
-* RdlAsp.dll
-    * Other dlls that are needed
-        * ICSharpCode.SharpZipLib.dll
-        * itextsharp.dll
-    * If using RdlCri.dll (barcodes)
-        * RdlCri.dll
-        * zxing.dll
-
-
 # PHP/Ruby/Python web app
-* DataProviders.dll
-* RdlEngine.dll
-* RdlCmd.exe
-    * Other dlls that are needed
-        * ICSharpCode.SharpZipLib.dll
-        * itextsharp.dll
-    * If using RdlCri.dll (barcodes)
-        * RdlCri.dll
-        * zxing.dll
-* Language Wrappers
+
+* Go to the release 
+    * https://github.com/majorsilence/My-FyiReporting/releases
+* Down load the the self contained build or the dotnet required versions
+    * https://github.com/majorsilence/My-FyiReporting/releases
+    * self contained [VERSION]-majorsilence-reporting-rdlcmd-self-contained.zip 
+    * dotnet required [VERSION]-majorsilence-reporting-rdlcmd-net8.0-anycpu.zip 
+    * Language Wrappers
+        * [VERSION]-majorsilence-reporting-python.zip
+        * [VERSION]-majorsilence-reporting-ruby.zip
+        * [VERSION]-majorsilence-reporting-php.zip  
