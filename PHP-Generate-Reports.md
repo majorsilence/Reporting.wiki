@@ -1,7 +1,7 @@
 You can download the php wrapper for RdlCmd from the release page or you can download it from the master branch.
 
 * https://github.com/majorsilence/My-FyiReporting/releases
-* https://github.com/majorsilence/My-FyiReporting/tree/master/LanguageWrappers/php. 
+* https://github.com/majorsilence/My-FyiReporting/tree/master/LanguageWrappers/php
     * Examples of using php is in the Examples folder in the above link.
 
 Tested with php-8.4.6.
