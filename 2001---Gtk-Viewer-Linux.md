@@ -1,4 +1,4 @@
-The [Majorsilence.Reporting.RdlGtk3](https://www.nuget.org/packages/Majorsilence.Reporting.RdlGtk3) is a gtk-sharp-3 widget and there is also a gtk 3 viewr.
+The [Majorsilence.Reporting.RdlGtk3](https://www.nuget.org/packages/Majorsilence.Reporting.RdlGtk3) is a gtk-sharp-3 widget and there is also a gtk 3 viewer.
 
 ![Gtk Rdl Viewer in Action](images-gtk/gtkRldViewer.png)
 
