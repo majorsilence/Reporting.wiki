@@ -80,6 +80,7 @@ $rpt->export("pdf", $output_directory . '/test1.pdf');
 
 ## Example generating setting parameters and a connection string
 
+```php
 <?php
 // HOWTO run from command line:
 // php.exe -f test2-connection-string-parameter.php
@@ -127,11 +128,13 @@ $rpt->export("pdf", $output_directory . '/test2-parameters.pdf');
 
 
 ?>
+```
 
 ## Generate report and return the data
 
 This example generates a report and loads it into memory using the export_to_memory function.  It then [sends it to the browser to view](https://github.com/majorsilence/My-FyiReporting/blob/master/LanguageWrappers/php/Examples/test3-streaming.php) or download.
 
+```php
 <?php
 // HOWTO run from command line:
 // php.exe -f test3-streaming.php
@@ -188,3 +191,4 @@ echo $data;
 
 
 ?>
+```
