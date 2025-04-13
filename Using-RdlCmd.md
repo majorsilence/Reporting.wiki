@@ -13,6 +13,8 @@ RdlCmd "/ffile.rdl" "/tpdf" "/ooutputdir"
 * /t is followed by the type of output file: pdf, html, mht, xml, csv, xslx, rtf, tif, tifb   
     * e.g /tpdf+xml
 * /o is followed by the output directory.   The file name is the same as the input (or the rc:ofile parameter) except with the type as the extension.
+* /c is followed by the connection string
+    * This will overwrite the connection string in the report definition.
 * /p is followed by the pass phrase needed by reports using a shared data source.
 * /s displays elapsed time statistics
 * /i is followed by an image filename to be stamped onto first page of the PDF.
