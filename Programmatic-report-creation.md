@@ -10,6 +10,8 @@ This is experimental and is subject to change.
 
 
 ```cs
+using Majorsilence.Reporting.RdlCreator;
+
 var create = new Majorsilence.Reporting.RdlCreator.Create();
 
 var fyiReport = await create.GenerateRdl(dataProvider,
@@ -26,6 +28,8 @@ await fyiReport.RunRender(ofs, Majorsilence.Reporting.Rdl.OutputPresentationType
 ## Programmatic manual report
 
 ```cs
+using Majorsilence.Reporting.RdlCreator;
+
  var report = new Majorsilence.Reporting.RdlCreator.Report
  {
      Description = "Sample report",
