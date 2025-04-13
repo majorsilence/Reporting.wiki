@@ -1,7 +1,7 @@
 Programmatic report creation requires Majorsilence.Reporting.RdlCreator 5.0.4-alpha or newer.
 
 ```xml
-<PackageReference Include="Majorsilence.Reporting.RdlCreator" Version="5.0.3-alpha" />
+<PackageReference Include="Majorsilence.Reporting.RdlCreator" />
 ```
 
 This is experimental and is subject to change.
@@ -10,7 +10,7 @@ This is experimental and is subject to change.
 
 
 ```cs
-var create = new RdlCreator.Create();
+var create = new Majorsilence.Reporting.RdlCreator.Create();
 
 var fyiReport = await create.GenerateRdl(dataProvider,
     connectionString,
@@ -26,7 +26,7 @@ await fyiReport.RunRender(ofs, Majorsilence.Reporting.Rdl.OutputPresentationType
 ## Programmatic manual report
 
 ```cs
- var report = new Report
+ var report = new Majorsilence.Reporting.RdlCreator.Report
  {
      Description = "Sample report",
      Author = "John Doe",
@@ -275,7 +275,7 @@ await fyiReport.RunRender(ofs, Majorsilence.Reporting.Rdl.OutputPresentationType
      }
  };
 
-var create = new RdlCreator.Create();
+var create = new Majorsilence.Reporting.RdlCreator.Create();
 var fyiReport = await create.GenerateRdl(report);
 using var ms = new Majorsilence.Reporting.Rdl.MemoryStreamGen();
 await fyiReport.RunGetData(null);
