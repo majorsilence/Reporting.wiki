@@ -42,7 +42,7 @@ For some reason I didn't get STOP and START options in my XP Start Menu programs
     @NET STOP postgresql-9.2
     @pause
 ```
-###ODBC
+### ODBC
 
 I then decided to try ODBC with PostgreSQL.  I downloaded _psqlodbc_09_01_0200-1.zip_ from [postgresql.org](http://www.postgresql.org/ftp/odbc/versions/msi/) and ran the _psqlodbc.msi_ to install (easy).  Then, in Data Sources (ODBC) it showed up as an option when adding a new System DSN (PSQLODBC35W.DLL).  I entered the following  
 ```
@@ -54,7 +54,7 @@ I then decided to try ODBC with PostgreSQL.  I downloaded _psqlodbc_09_01_0200-1
 ```
 and the Test button verified "Connection Successful"
 
-###PowerShell test
+### PowerShell test
 My next trick was to see if I could read the PostgreSQL test data from a PowerShell .ps1 script.  This meant installing [PowerShell v2 for XP SP3](http://www.microsoft.com/en-us/download/details.aspx?id=16818) _(WindowsXP-KB968930-x86-ENG.exe)_.
 
 PowerShell is a bit fussy about running scripts at first.  You have to open a cmd window, run powershell, and enter the following at its prompt  
@@ -108,7 +108,7 @@ and here's the test-pg.ps1 script that uses a {PostgreSQL UNICODE} ODBC connecti
     Get-ODBC-Data -server localhost -database testdb -query $cSQL
 ```
 
-###Npgsql
+### Npgsql
 As an alternative to ODBC, you can use [Npgsql](http://npgsql.projects.pgfoundry.org/) - an Open Source .Net Data Provider for Postgresql - to allow your .net programs to speak to Postgres, which is how Majorsilence Reporting interfaces with it (Npgsql.dll is used in the Majorsilence Reporting source code). Just "Add Reference" Npgsql.dll and Mono.Security.dll ...
 
 Using Npgsql is very similar to other data access methods, using the familiar Connection and Command objects, etc -
@@ -121,5 +121,5 @@ Using Npgsql is very similar to other data access methods, using the familiar Co
     ' ... NpgsqlDataReader  or  NpgsqlDataAdapter
 ```
 
-###Good, isn't it?
+### Good, isn't it?
 I hope this demonstrates how easy it is to play with the PostgreSQL database, and try Majorsilence Reporting completely free of charge.
