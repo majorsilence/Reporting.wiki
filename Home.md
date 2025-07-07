@@ -75,9 +75,7 @@ For a more technical introduction please see the [main project page](https://git
     * Also see https://github.com/majorsilence/My-FyiReporting/wiki/Set-Connection-String---Runtime
 * [Set report data from code](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleApp2-SetData)
 * [ASP.NET Control - net48](https://github.com/majorsilence/My-FyiReporting/tree/v4/Examples/SampleAspDotNet)
-* [Sample Cross platform viewer - xwt](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleCrossPlatformViewer)
 * [Designer Control - Wpf and Winform](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleDesignerControl)
-* [WPF and XWT viewer](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleWpfAndXwtViewer)
 * [Sample Report Viewer with tool strip](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/Sample-Report-Viewer)
 
 
