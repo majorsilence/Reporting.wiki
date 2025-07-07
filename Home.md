@@ -47,7 +47,7 @@ For a more technical introduction please see the [main project page](https://git
 
 # Reporting Server
 * [Reporting Server Overview](https://github.com/majorsilence/My-FyiReporting/wiki/Reporting-Server)
-* [ASP.NET Report Control](https://github.com/majorsilence/My-FyiReporting/wiki/ASP.NET-Report-Control)
+* [ASP.NET Report Control - net48](https://github.com/majorsilence/My-FyiReporting/wiki/ASP.NET-Report-Control)
 
 # Code
 * [Pass a Datatable to Report (from c#)](https://github.com/majorsilence/My-FyiReporting/wiki/Pass-DataTable-from-.NET-to-Report)
