@@ -4,7 +4,7 @@ You can download the ruby wrapper for RdlCmd from the release page or you can do
 * https://github.com/majorsilence/My-FyiReporting/tree/master/LanguageWrappers/ruby
     * Examples of using ruby are in the Examples folder in the above link.
 
-Tested with python-3.4.2.
+Tested with ruby-3.4.2.
 
 The recommend way to use this code is to copy the report.rb file into your project.  It is a thin layer and rarely changes.
 
