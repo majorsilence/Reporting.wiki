@@ -6,7 +6,7 @@ The Report Designer interface follows a pattern familiar to most programmers, sh
 
 **C**: There are three options for the report you are viewing; Designer, RDL Text, and Preview. Any changes made in either the Designer or the RDL Text views will show up afterwards in the other view, or the Preview. You may switch between these 3 views using the top menu option View.. _(which will tell you the F7 and F5 keyboard shortcuts)._
 
-![Report Properties](images/fyi-0002-report properties.png)
+![Report Properties](images/fyi-0002-report-properties.png)
 
 ## Properties
 
