@@ -6,6 +6,16 @@ There is a file called [RdlEngineConfig.xml](https://github.com/majorsilence/My-
 
 # Default Supported Data Providers
 
+- Microsoft.Data.SqlClient
+- Microsoft.Data.Sqlite
+- PostgreSQL
+- ODBC
+- Firebird.NET 2.0
+- XML
+- WebService
+- Text
+- Json
+- FileDirectory
 
 # Custom Data Provider Configuration
 
