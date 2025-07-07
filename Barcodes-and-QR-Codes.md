@@ -31,3 +31,7 @@ This screenshot shows the xml before the QR code before the CustomReportItem has
 
 This screenshot is the xml code after the CustomReportItem has been moved into the reports List ReportItems and can now be run to produce a QR code for each row displayed on the report.
 ![Barcode with access to field value](images/barcodes/QrCodeHasAccessToListValues.png)
+
+# Related
+
+Also see the CustomReportItems/QrCode use in the [Reports_ChainedTest.cs](https://github.com/majorsilence/My-FyiReporting/blob/master/RdlCreator.Tests/Reports_ChainedTest.cs#L238) and [Reports_ManualDefinitionTest.cs](https://github.com/majorsilence/My-FyiReporting/blob/master/RdlCreator.Tests/Reports_ManualDefinitionTest.cs#L240)tests.
