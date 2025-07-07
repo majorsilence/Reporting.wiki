@@ -18,3 +18,5 @@ Specify the report folder in the appsettings.json file
   }
 }
 ```
+
+For a working example see [Majorsilence.Reporting.WebExample](https://github.com/majorsilence/My-FyiReporting/tree/master/Majorsilence.Reporting.WebExample).
