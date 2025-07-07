@@ -1,7 +1,7 @@
 Branch: v4, .net framework 4.8
 
 ```powershell
-dotnet add package MajorsilenceReporting-Asp --version 4.15.0
+dotnet add package Majorsilence.Reporting.RdlAsp
 ```
 
 This will be a brief overview of how to display a myfyireporting report on an asp.net page.
