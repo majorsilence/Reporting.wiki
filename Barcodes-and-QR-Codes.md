@@ -5,6 +5,10 @@ To insert a barcode or QR code in a report open a report in the report designer,
 * QR Code...
 * BarCode39...
 * BarCodeEAN8...
+* AZTEC
+* 128
+* EAN8
+* Itf14
 
 Once the bar code has been inserted select it, right click and select properties.  Now set the bar codes value.  If you wish to use a field value such as 
 
