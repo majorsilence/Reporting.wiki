@@ -1,4 +1,3 @@
-
 ```powershell
 dotnet add package Majorsilence.Reporting.RdlAsp.Mvc
 ```
@@ -20,3 +19,5 @@ Specify the report folder in the appsettings.json file
 ```
 
 For a working example see [Majorsilence.Reporting.WebExample](https://github.com/majorsilence/My-FyiReporting/tree/master/Majorsilence.Reporting.WebExample).
+
+note: the asp.net core code is still a work in progress
