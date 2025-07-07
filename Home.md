@@ -70,7 +70,6 @@ For a more technical introduction please see the [main project page](https://git
 * [Building from Source and Contributions](https://github.com/majorsilence/My-FyiReporting/wiki/Contribute)
 
 # Examples
-* [GTK and XWT viewer](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/GtkAndXwtViewer)
 * [Dynamic Connection String](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleApp)
     * Also see https://github.com/majorsilence/My-FyiReporting/wiki/Set-Connection-String---Runtime
 * [Set report data from code](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleApp2-SetData)
