@@ -6,9 +6,9 @@ There is a file called [RdlEngineConfig.xml](https://github.com/majorsilence/My-
 
 # Default Supported Data Providers
 
-- Microsoft.Data.SqlClient
+- [Microsoft.Data.SqlClient](https://github.com/majorsilence/My-FyiReporting/wiki/New-Report-Microsoft-SQL-Connection)
 - Microsoft.Data.Sqlite
-- PostgreSQL
+- [PostgreSQL](https://github.com/majorsilence/My-FyiReporting/wiki/PostgreSQL-Connection)
 - ODBC
 - Firebird.NET 2.0
 - XML
