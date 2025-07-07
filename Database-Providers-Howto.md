@@ -14,7 +14,7 @@ There is a file called [RdlEngineConfig.xml](https://github.com/majorsilence/My-
 - XML
 - WebService
 - Text
-- Json
+- [Json](https://github.com/majorsilence/My-FyiReporting/wiki/Json-Data-Provider)
 - FileDirectory
 
 # Custom Data Provider Configuration
