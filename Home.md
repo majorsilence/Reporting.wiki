@@ -20,7 +20,6 @@ For a more technical introduction please see the [main project page](https://git
 * [Database Providers](https://github.com/majorsilence/My-FyiReporting/wiki/Database-Providers-Howto)
 * [Downloads](https://github.com/majorsilence/My-FyiReporting/wiki/Downloads)
 * [PostgreSQL Connection](https://github.com/majorsilence/My-FyiReporting/wiki/PostgreSQL-Connection)
-* Source code - see the ZIP button on the [main project page](https://github.com/majorsilence/My-FyiReporting)
 * [Microsoft SQL 2005/2008/2012 Connection](https://github.com/majorsilence/My-FyiReporting/wiki/New-Report-Microsoft-SQL-Connection)
 * [Microsoft SQL Compact Edition Connections](https://github.com/majorsilence/My-FyiReporting/wiki/Microsoft-SQL-Compact-Edition-Connections)
 * [Linux - PDF export and Fonts](https://github.com/majorsilence/My-FyiReporting/wiki/Linux---PDF-export-and-Fonts)
