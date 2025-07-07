@@ -1,5 +1,14 @@
 **New Report from Database** wizard, on the Connection tab select the **Json** data provider.
 
+
+# Example Connection Strings
+- file=TestData.json
+- url=TestData.json;auth=Basic: PLACEHOLDER
+- url=https://raw.githubusercontent.com/majorsilence/My-FyiReporting/refs/heads/master/RdlCreator.Tests/TestData.json;auth=basic: Placeholder
+     
+
+# Example DataSource and CommandText
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2005/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
