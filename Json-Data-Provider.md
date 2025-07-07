@@ -2,10 +2,25 @@
 
 
 # Example Connection Strings
-1. file=TestData.json
-2. url=TestData.json;auth=Basic: PLACEHOLDER
-3. url=https://raw.githubusercontent.com/majorsilence/My-FyiReporting/refs/heads/master/RdlCreator.Tests/TestData.json;auth=basic: Placeholder
+
+```
+file=TestData.json
+```
+
+```
+url=TestData.json;auth=Basic: PLACEHOLDER
+```
+
+```
+url=https://raw.githubusercontent.com/majorsilence/My-FyiReporting/refs/heads/master/RdlCreator.Tests/TestData.json;auth=basic: Placeholder
+```
      
+
+# Example Command Text
+
+```
+columns=EmployeID,LastName,FirstName,Title
+```
 
 # Example DataSource and CommandText
 
