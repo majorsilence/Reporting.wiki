@@ -1,7 +1,17 @@
+Majorsilence Reporting includes a default configuration for many data sources.   This configuration can be modified within its RdlEngineConfig.xml file to teach it how to talk to other data providers.  
+
 There are problems connecting to certain databases because the path to their dlls are incorrect in the configuration file.
 
 There is a file called [RdlEngineConfig.xml](https://github.com/majorsilence/My-FyiReporting/blob/master/RdlEngine/RdlEngineConfig.xml) that has paths to all the databases that are supported but some of the paths are incorrect.  It is up to you to make sure the path is correct on your own computer.
 
+# Default Supported Data Providers
+
+
+# Custom Data Provider Configuration
+
+Custom data providers must implement IDbConnection.
+
+## Potential Problem Areas
 Databases affected are:
 
 * Oracle
@@ -10,7 +20,8 @@ Databases affected are:
   * use the Firebird.NET 2.0 DataProvider instead
 * SQLce
 
-Example of RdlEngineConfig.xml
+
+## Example of RdlEngineConfig.xml
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <config>
