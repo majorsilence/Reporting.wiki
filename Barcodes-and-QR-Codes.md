@@ -34,4 +34,4 @@ This screenshot is the xml code after the CustomReportItem has been moved into t
 
 # Related
 
-Also see the CustomReportItems/QrCode use in the [Reports_ChainedTest.cs](https://github.com/majorsilence/My-FyiReporting/blob/master/RdlCreator.Tests/Reports_ChainedTest.cs#L238) and [Reports_ManualDefinitionTest.cs](https://github.com/majorsilence/My-FyiReporting/blob/master/RdlCreator.Tests/Reports_ManualDefinitionTest.cs#L240)tests.
+Also see the CustomReportItems/QrCode use in the [Reports_ChainedTest.cs](https://github.com/majorsilence/My-FyiReporting/blob/master/RdlCreator.Tests/Reports_ChainedTest.cs#L238) and [Reports_ManualDefinitionTest.cs](https://github.com/majorsilence/My-FyiReporting/blob/master/RdlCreator.Tests/Reports_ManualDefinitionTest.cs#L240) tests via Majorsilence.Reporting.RdlCreator.
