@@ -22,3 +22,9 @@
  </DataSets>
 </Report>
 ```
+
+# References
+
+- [Example Json Data Provider Report](https://github.com/majorsilence/My-FyiReporting/blob/master/Examples/JsonExamples/JsonReport.rdl)
+- [Reports_JsonDataProviderTest.cs](https://github.com/majorsilence/My-FyiReporting/blob/master/RdlCreator.Tests/Reports_JsonDataProviderTest.cs)
+
