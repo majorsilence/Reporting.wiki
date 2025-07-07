@@ -31,7 +31,7 @@ See [https://www.postgresql.org](https://www.postgresql.org) and [https://www.pg
 
 
 ### Npgsql
-As an alternative to ODBC, you can use [Npgsql](https://www.npgsql.org) - an Open Source .Net Data Provider for Postgresql - to allow your .net programs to speak to Postgres, which is how Majorsilence Reporting interfaces with it (Npgsql.dll is used in the Majorsilence Reporting source code). Just "Add Reference" Npgsql.
+Use [Npgsql](https://www.npgsql.org) - an Open Source .Net Data Provider for Postgresql - to allow your .net programs to speak to Postgres, which is how Majorsilence Reporting interfaces with it (Npgsql.dll is used in the Majorsilence Reporting source code). Just "Add Reference" Npgsql.
 
 ```powershell
 dotnet add package Npgsql --version 9.0.3
