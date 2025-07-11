@@ -19,6 +19,7 @@ For a more technical introduction please see the [main project page](https://git
 * [Required References](https://github.com/majorsilence/My-FyiReporting/wiki/References)
 * [Database Providers](https://github.com/majorsilence/My-FyiReporting/wiki/Database-Providers-Howto)
 * [Downloads](https://github.com/majorsilence/My-FyiReporting/wiki/Downloads)
+  * [SkiaSharp Backend](https://github.com/majorsilence/My-FyiReporting/wiki/net8.0-and-SkiaSharp)
 * [PostgreSQL Connection](https://github.com/majorsilence/My-FyiReporting/wiki/PostgreSQL-Connection)
 * [Microsoft SQL 2019/2022/2025 Connection](https://github.com/majorsilence/My-FyiReporting/wiki/New-Report-Microsoft-SQL-Connection)
 * [Microsoft SQL Compact Edition Connections](https://github.com/majorsilence/My-FyiReporting/wiki/Microsoft-SQL-Compact-Edition-Connections)
