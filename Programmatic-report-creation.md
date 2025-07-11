@@ -19,7 +19,7 @@ var fyiReport = await create.GenerateRdl(dataProvider,
     "SELECT CategoryID, CategoryName, Description FROM Categories",
     pageHeaderText: "DataProviderTest TestMethod1");
 
-string filepath = System.IO.Path.Combine(Environment.CurrentDirectory, "TestMethodPdf.pdf");
+string filepath = System.IO.Path.Combine(Environment.CurrentDirectory, "PLACEHOLDER.pdf");
 var ofs = new Majorsilence.Reporting.Rdl.OneFileStreamGen(filepath, true);
 await fyiReport.RunGetData(null);
 await fyiReport.RunRender(ofs, Majorsilence.Reporting.Rdl.OutputPresentationType.PDF);
