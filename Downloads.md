@@ -20,10 +20,16 @@ dotnet add package Majorsilence.Reporting.RdlGtk3
 ## Installers and Zip Packages 
 See [release page](https://github.com/majorsilence/My-FyiReporting/releases)
 
-## Language Wrappers 
+## PHP/Ruby/Python web app
 
-* python
-* ruby
-* php
+* Go to the release 
+    * https://github.com/majorsilence/My-FyiReporting/releases
+* Down load the the self contained build or the dotnet required versions
+    * https://github.com/majorsilence/My-FyiReporting/releases
+    * self contained [VERSION]-majorsilence-reporting-rdlcmd-self-contained.zip 
+    * dotnet required [VERSION]-majorsilence-reporting-rdlcmd-net8.0-anycpu.zip 
+    * Language Wrappers
+        * [VERSION]-majorsilence-reporting-python.zip
+        * [VERSION]-majorsilence-reporting-ruby.zip
+        * [VERSION]-majorsilence-reporting-php.zip  
 
-See [release page](https://github.com/majorsilence/My-FyiReporting/releases)
