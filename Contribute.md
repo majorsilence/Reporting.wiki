@@ -1,11 +1,17 @@
 All contributions welcome. 
 
-* Install visual studio 2022 or rider 2024.1
-* Install database references for the databases you want to work with or ise nuget packages
-    * SQLite http://system.data.sqlite.org
-    * MySQL ADO.NET Driver http://www.mysql.com/downloads/connector/net/
-    * Firebird http://www.firebirdsql.org/en/net-provider/
-    * Oracle http://www.oracle.com/technetwork/topics/dotnet/index-085163.html
+Majorsilence Reporting is developed with the following workflow:
+
+* Nothing happens for weeks or months
+* Someone needs it to do something it doesn't already do
+* That person implements that something and submits a pull request
+* Repeat
+
+If it doesn't have a feature that you want it to have, add it.  If it has a bug you need fixed, fix it.
+
+
+# Setup
+* Install visual studio 2022 or rider 2025.1
 * Create github account if you already do not have one
 * Create a fork of My-FyiReporting master branch
 * Do your changes
