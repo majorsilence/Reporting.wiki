@@ -109,4 +109,7 @@ var document = new Majorsilence.Reporting.RdlCreator.Document()
             PrintOnLastPage = "true"
         });
 });
+
+using var fileStream = new FileStream("PLACEHOLDER.pdf", FileMode.Create, FileAccess.Write);
+await document.Create(fileStream);
 ```
