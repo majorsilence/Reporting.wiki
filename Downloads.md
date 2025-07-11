@@ -1,8 +1,25 @@
+## Nuget
 
-## NuGet
+### Linux and Mac - skiasharp backend
+
+```powershell
+dotnet add package Majorsilence.Reporting.RdlCreator.SkiaSharp
+dotnet add package Majorsilence.Reporting.RdlEngine.SkiaSharp
+dotnet add package Majorsilence.Reporting.RdlCri.SkiaSharp
+```
+
+
+
+### NuGet - Windows
 The easiest way to get started is to install Majorsilence Reporting via [NuGet](https://www.nuget.org/packages?q=Majorsilence.Reporting&includeComputedFrameworks=true&prerel=true&sortby=created-desc):
 
 ```powershell
+# Core reporting
+dotnet add package Majorsilence.Reporting.RdlCreator
+dotnet add package Majorsilence.Reporting.RdlEngine
+dotnet add package Majorsilence.Reporting.RdlCri
+
+
 # for winforms report viewer
 dotnet add package Majorsilence.Reporting.RdlViewer
 
