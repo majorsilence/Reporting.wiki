@@ -5,12 +5,17 @@ This requires the following nuget packages.
 ```powershell
 dotnet add package Majorsilence.Reporting.RdlEngine
 dotnet add package Majorsilence.Reporting.RdlCri
+
+# or
+
+dotnet add package Majorsilence.Reporting.RdlEngine.SkiaSharp
+dotnet add package Majorsilence.Reporting.RdlCri.SkiaSharp
 ```
 
 Code reads rdl file into string, parses, and initializes a report, finally exporting to pdf.
 ```c#
 using System;
-using fyiReporting.RDL;
+using Majorsilence.Reporting.Rdl;
 
 namespace NoGuiExample
 {
@@ -24,7 +29,7 @@ namespace NoGuiExample
         private static void SaveReport(string savePath, Report rpt)
         {
             rpt.RunGetData(null);
-            var sg = new fyiReporting.RDL.OneFileStreamGen(savePath, true);
+            var sg = new Majorsilence.Reporting.Rdl.OneFileStreamGen(savePath, true);
             rpt.RunRender(sg,  OutputPresentationType.PDF);
         }
 
