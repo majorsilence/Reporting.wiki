@@ -5,7 +5,6 @@ Majorsilence Reporting is a Free Open Source reporting solution for SQL data (mo
 
 **The core of Majorsilence Reporting supports Linux and macOS for server-side application report generation. Only the WinForms-based designer and viewer are Windows-only.**
 
-
 For a more technical introduction please see the [main project page](https://github.com/majorsilence/My-FyiReporting/#readme).
 * Active project? Yes, it's still maintained and developed as of 2025.
 * [Licence - is it totally free?](https://github.com/majorsilence/My-FyiReporting/wiki/Licence-details)
