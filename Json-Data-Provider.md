@@ -31,7 +31,7 @@ columns=EmployeID,LastName,FirstName,Title
     <DataSource Name="DS1">
       <ConnectionProperties>
         <DataProvider>Json</DataProvider>
-        <ConnectString>file=C:\Users\peter\source\repos\My-FyiReporting\RdlCreator.Tests\TestData.json</ConnectString>
+        <ConnectString>file=C:\Users\peter\source\repos\My-FyiReporting\RdlCreator.Tests\NestedJsonData.json</ConnectString>
       </ConnectionProperties>
     </DataSource>
   </DataSources>
@@ -40,15 +40,48 @@ columns=EmployeID,LastName,FirstName,Title
     <DataSet Name="Data">
       <Query>
         <DataSourceName>DS1</DataSourceName>
-        <CommandText>columns=EmployeID,FirstName,LastName,Title</CommandText>
+        <CommandText>columns=EmployeeID,FirstName,LastName,ContactInfo_Phone,ContactInfo_Email</CommandText>
       </Query>
     <DataSet>
  </DataSets>
 </Report>
 ```
 
+## Nested Object
+
+When working with nested objects in your JSON data, you can access nested fields using an underscore (`_`) to separate each level of the hierarchy. For example, if your JSON contains a `ContactInfo` object with `Phone` and `Email` fields, you can reference them in the `columns` list as `ContactInfo_Phone` and `ContactInfo_Email`.
+
+**Example:**
+
+Given the following JSON structure:
+```json
+{
+  "EmployeeID": 1,
+  "FirstName": "John",
+  "LastName": "Doe",
+  "ContactInfo": {
+    "Phone": "123-456-7890",
+    "Email": "john.doe@example.com"
+  }
+}
+```
+
+You would use the following command text to select nested fields:
+```
+columns=EmployeeID,FirstName,LastName,ContactInfo_Phone,ContactInfo_Email
+```
+
+This approach is shown in the XML example above, where `ContactInfo_Phone` and `ContactInfo_Email` are used to access the nested properties.
+
+
+# Nested Object Arrays
+
+Work in Progress
+
+
 # References
 
-- [Example Json Data Provider Report](https://github.com/majorsilence/My-FyiReporting/blob/master/Examples/JsonExamples/JsonReport.rdl)
+- [Example Json Data Provider Report - JsonReport.rdl](https://github.com/majorsilence/My-FyiReporting/blob/master/Examples/JsonExamples/JsonReport.rdl)
 - [Reports_JsonDataProviderTest.cs](https://github.com/majorsilence/My-FyiReporting/blob/master/RdlCreator.Tests/Reports_JsonDataProviderTest.cs)
+- [NestedJsonData.json](https://github.com/majorsilence/My-FyiReporting/blob/master/RdlCreator.Tests/NestedJsonData.json)
 

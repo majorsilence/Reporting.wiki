@@ -20,10 +20,11 @@ For a more technical introduction please see the [main project page](https://git
 # Configuration and Setup
 * [Required References](https://github.com/majorsilence/My-FyiReporting/wiki/References)
 * [Database Providers](https://github.com/majorsilence/My-FyiReporting/wiki/Database-Providers-Howto)
+    * [Json Data Provider](https://github.com/majorsilence/My-FyiReporting/wiki/Json-Data-Provider)
+    * [PostgreSQL Connection](https://github.com/majorsilence/My-FyiReporting/wiki/PostgreSQL-Connection)
+    * [Microsoft SQL 2019/2022/2025 Connection](https://github.com/majorsilence/My-FyiReporting/wiki/New-Report-Microsoft-SQL-Connection)
+    * [Microsoft SQL Compact Edition Connections](https://github.com/majorsilence/My-FyiReporting/wiki/Microsoft-SQL-Compact-Edition-Connections) - legacy v4 branch only
 * [Downloads](https://github.com/majorsilence/My-FyiReporting/wiki/Downloads)
-* [PostgreSQL Connection](https://github.com/majorsilence/My-FyiReporting/wiki/PostgreSQL-Connection)
-* [Microsoft SQL 2019/2022/2025 Connection](https://github.com/majorsilence/My-FyiReporting/wiki/New-Report-Microsoft-SQL-Connection)
-* [Microsoft SQL Compact Edition Connections](https://github.com/majorsilence/My-FyiReporting/wiki/Microsoft-SQL-Compact-Edition-Connections)
 * [Linux - PDF export and Fonts](https://github.com/majorsilence/My-FyiReporting/wiki/Linux---PDF-export-and-Fonts)
 * [Localization](https://github.com/majorsilence/My-FyiReporting/wiki/Localization)
 
