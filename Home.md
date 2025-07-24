@@ -19,7 +19,6 @@ For a more technical introduction please see the [main project page](https://git
 * [Required References](https://github.com/majorsilence/My-FyiReporting/wiki/References)
 * [Database Providers](https://github.com/majorsilence/My-FyiReporting/wiki/Database-Providers-Howto)
 * [Downloads](https://github.com/majorsilence/My-FyiReporting/wiki/Downloads)
-  * [SkiaSharp Backend](https://github.com/majorsilence/My-FyiReporting/wiki/net8.0-and-SkiaSharp)
 * [PostgreSQL Connection](https://github.com/majorsilence/My-FyiReporting/wiki/PostgreSQL-Connection)
 * [Microsoft SQL 2019/2022/2025 Connection](https://github.com/majorsilence/My-FyiReporting/wiki/New-Report-Microsoft-SQL-Connection)
 * [Microsoft SQL Compact Edition Connections](https://github.com/majorsilence/My-FyiReporting/wiki/Microsoft-SQL-Compact-Edition-Connections)
@@ -28,8 +27,7 @@ For a more technical introduction please see the [main project page](https://git
 
 
 # Report Designer
-* [Create a New Report](https://github.com/majorsilence/My-FyiReporting/wiki/0001---Create-New-Report
-)
+* [Create a New Report](https://github.com/majorsilence/My-FyiReporting/wiki/0001---Create-New-Report)
 * [Designer Basics](https://github.com/majorsilence/My-FyiReporting/wiki/0002---Report-Designer-Basics)
 * [Formulas](https://github.com/majorsilence/My-FyiReporting/wiki/Formulas)
 * [Barcodes and QR Codes](https://github.com/majorsilence/My-FyiReporting/wiki/Barcodes-and-QR-Codes)
