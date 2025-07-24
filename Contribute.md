@@ -16,4 +16,4 @@ If it doesn't have a feature that you want it to have, add it.  If it has a bug 
 * Create a fork of My-FyiReporting master branch
 * Do your changes
 * Commit your changes to your fork
-* Send a pull request and I'll commit the changes or send feed back
+* Send a pull request and it will merged or given feed back
