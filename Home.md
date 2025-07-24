@@ -1,7 +1,8 @@
 Welcome to the Majorsilence Reporting wiki.  Hopefully, this resource will help you to take advantage of all this project (previously called My-FyiReporting) has to offer.
 
 # Introduction
-Majorsilence Reporting is a Free Open Source reporting solution for SQL data (most databases), where reports are defined in XML text files to the open [RDL](http://en.wikipedia.org/wiki/Report_Definition_Language) standard (as used by Microsoft SQL Server Reporting Services). It requires net8.0 or newer to run the supplied executables. A report designer allows you to generate reports and save them in .RDL format and a report viewer can be called or embedded into your application.
+
+Majorsilence Reporting is a powerful, open-source .NET reporting framework designed for developers who need to create, design, and deliver rich, reports. Supporting modern .NET versions (8.0), it provides a flexible and extensible platform for building reports from a variety of data sources. With a drag-and-drop designer, multiple viewer options, and cross-platform support, Majorsilence Reporting is ideal for both desktop and web applications. Whether you need to generate reports programmatically or empower users with a visual designer, this project offers the tools and documentation to get you started quickly.
 
 **The core of Majorsilence Reporting supports Linux and macOS for server-side application report generation. Only the WinForms-based designer and viewer are Windows-only.**
 
@@ -12,6 +13,10 @@ For a more technical introduction please see the [main project page](https://git
 * [Tutorial](https://github.com/majorsilence/My-FyiReporting/wiki/Tutorial)
 * [Video Tutorials](https://github.com/majorsilence/My-FyiReporting/wiki/Video-Tutorials)
 * [Original fyireporting docs - external link](https://github.com/psoares33/FyiReporting-Docs/wiki)
+
+
+# Index Page
+[Majorsilence Reporting Wiki contents page](https://github.com/majorsilence/My-FyiReporting/wiki/_pages).
 
 # Screenshots
 * [Screenshots](https://github.com/majorsilence/My-FyiReporting/wiki/Screenshots)
@@ -29,26 +34,17 @@ For a more technical introduction please see the [main project page](https://git
 * [Localization](https://github.com/majorsilence/My-FyiReporting/wiki/Localization)
 
 
-# Report Designer
-* [Create a New Report](https://github.com/majorsilence/My-FyiReporting/wiki/0001---Create-New-Report)
-* [Designer Basics](https://github.com/majorsilence/My-FyiReporting/wiki/0002---Report-Designer-Basics)
-* [Formulas](https://github.com/majorsilence/My-FyiReporting/wiki/Formulas)
-* [Barcodes and QR Codes](https://github.com/majorsilence/My-FyiReporting/wiki/Barcodes-and-QR-Codes)
-* [Adding a New Column to a Report](https://github.com/majorsilence/My-FyiReporting/wiki/Adding-Another-Column-to-a-Report)
-
 # RdlCmd
 * [Using RdlCmd](https://github.com/majorsilence/My-FyiReporting/wiki/Using-RdlCmd)
 * [PHP - Generate Reports](https://github.com/majorsilence/My-FyiReporting/wiki/PHP-Generate-Reports)
 * [Python - Generate Reports](https://github.com/majorsilence/My-FyiReporting/wiki/Python-Generate-Reports)
 * [Ruby - Generate Reports](https://github.com/majorsilence/My-FyiReporting/wiki/Ruby-Generate-Reports)
 
-# Report Viewer
-* [Calling the Viewer exe as a system command](https://github.com/majorsilence/My-FyiReporting/wiki/Calling-the-Viewer-exe-as-a-system-command)
-* [Viewer and toolstrip user controls](https://github.com/majorsilence/My-FyiReporting/wiki/Viewer-and-Toolstrip)
+
 
 # Reporting Server
 * [Reporting Server Overview](https://github.com/majorsilence/My-FyiReporting/wiki/Reporting-Server)
-* [ASP.NET Report Control - net48](https://github.com/majorsilence/My-FyiReporting/wiki/ASP.NET-Report-Control)
+
 
 # Code
 * [Pass a Datatable to Report (from c#)](https://github.com/majorsilence/My-FyiReporting/wiki/Pass-DataTable-from-.NET-to-Report)
@@ -70,7 +66,27 @@ For a more technical introduction please see the [main project page](https://git
 # Source Code
 * [Building from Source and Contributions](https://github.com/majorsilence/My-FyiReporting/wiki/Contribute)
 
-# Examples
+# Windows Only
+
+## Report Designer (Windows Only)
+* [Create a New Report](https://github.com/majorsilence/My-FyiReporting/wiki/0001---Create-New-Report)
+* [Designer Basics](https://github.com/majorsilence/My-FyiReporting/wiki/0002---Report-Designer-Basics)
+* [Formulas](https://github.com/majorsilence/My-FyiReporting/wiki/Formulas)
+* [Barcodes and QR Codes](https://github.com/majorsilence/My-FyiReporting/wiki/Barcodes-and-QR-Codes)
+* [Adding a New Column to a Report](https://github.com/majorsilence/My-FyiReporting/wiki/Adding-Another-Column-to-a-Report)
+
+
+## Report Viewer (Windows Only)
+* [Calling the Viewer exe as a system command](https://github.com/majorsilence/My-FyiReporting/wiki/Calling-the-Viewer-exe-as-a-system-command)
+* [Viewer and toolstrip user controls](https://github.com/majorsilence/My-FyiReporting/wiki/Viewer-and-Toolstrip)
+
+
+## ASP.NET (Windows Only)
+
+* [ASP.NET Report Control - net48](https://github.com/majorsilence/My-FyiReporting/wiki/ASP.NET-Report-Control) - v4 branch
+
+
+## Examples (Windows Only)
 * [Dynamic Connection String](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleApp)
     * Also see https://github.com/majorsilence/My-FyiReporting/wiki/Set-Connection-String---Runtime
 * [Set report data from code](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleApp2-SetData)
@@ -79,4 +95,3 @@ For a more technical introduction please see the [main project page](https://git
 * [Sample Report Viewer with tool strip](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/Sample-Report-Viewer)
 
 
-Go to the [contents page](https://github.com/majorsilence/My-FyiReporting/wiki/_pages).
