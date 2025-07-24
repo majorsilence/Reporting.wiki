@@ -95,3 +95,6 @@ For a more technical introduction please see the [main project page](https://git
 * [Sample Report Viewer with tool strip](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/Sample-Report-Viewer)
 
 
+# User interface tutorials
+ReportingCloud (another fork) has made some tutorials for using the designer and creating reports. 
+[http://sourceforge.net/projects/reportingcloud/files/](http://sourceforge.net/projects/reportingcloud/files/)
