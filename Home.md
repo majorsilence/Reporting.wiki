@@ -3,6 +3,9 @@ Welcome to the Majorsilence Reporting wiki.  Hopefully, this resource will help 
 # Introduction
 Majorsilence Reporting is a Free Open Source reporting solution for SQL data (most databases), where reports are defined in XML text files to the open [RDL](http://en.wikipedia.org/wiki/Report_Definition_Language) standard (as used by Microsoft SQL Server Reporting Services). It requires net8.0 or newer to run the supplied executables. A report designer allows you to generate reports and save them in .RDL format and a report viewer can be called or embedded into your application.
 
+**The core of Majorsilence Reporting supports Linux and macOS for server-side application report generation. Only the WinForms-based designer and viewer are Windows-only.**
+
+
 For a more technical introduction please see the [main project page](https://github.com/majorsilence/My-FyiReporting/#readme).
 * Active project? Yes, it's still maintained and developed as of 2025.
 * [Licence - is it totally free?](https://github.com/majorsilence/My-FyiReporting/wiki/Licence-details)
