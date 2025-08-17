@@ -1,11 +1,11 @@
 To insert a barcode or QR code in a report open a report in the report designer, right click a location on the report.  In the popup menu go to Insert and select one of the following options:
 
-* BarCode EAN-13...
-* BarCode Bookland...
-* QR Code...
-* BarCode39...
-* BarCodeEAN8...
-* AZTEC
+* BarCode EAN-13
+* BarCode Bookland
+* QR Code - `QrCode`
+* BarCode39
+* BarCodeEAN8
+* AZTEC - `AztecCode`
 * 128
 * EAN8
 * Itf14
