@@ -12,6 +12,9 @@ This is experimental and is subject to change.
 ```cs
 using Majorsilence.Reporting.RdlCreator;
 
+// One time per app instance
+RdlEngineConfig.RdlEngineConfigInit();
+
 var create = new Majorsilence.Reporting.RdlCreator.Create();
 
 var fyiReport = await create.GenerateRdl(dataProvider,
@@ -30,7 +33,10 @@ await fyiReport.RunRender(ofs, Majorsilence.Reporting.Rdl.OutputPresentationType
 ```cs
 using Majorsilence.Reporting.RdlCreator;
 
- var report = new Majorsilence.Reporting.RdlCreator.Report
+// One time per app instance
+RdlEngineConfig.RdlEngineConfigInit();
+
+var report = new Majorsilence.Reporting.RdlCreator.Report
  {
      Description = "Sample report",
      Author = "John Doe",
