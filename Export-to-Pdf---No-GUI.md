@@ -26,8 +26,8 @@ namespace NoGuiExample
             // One time per app instance
             RdlEngineConfig.RdlEngineConfigInit();
 
-            var rpt = GetReport(new Uri(@"C:\Users\peter.WHEYGROUP\Downloads\SimpleTest1.rdl"));
-            await SaveReport(@"C:\Users\peter.WHEYGROUP\Downloads\simpletest1.pdf", rpt);
+            var rpt = GetReport(new Uri(@"C:\The\Report\Directory\SimpleTest1.rdl"));
+            await SaveReport(@"C:\The\Report\Directory\simpletest1.pdf", rpt);
         }
         private static async Task SaveReport(string savePath, Report rpt)
         {
