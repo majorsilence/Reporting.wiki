@@ -23,6 +23,9 @@ namespace NoGuiExample
     {
         static async Task Main(string[] args)
         {
+            // One time per app instance
+            RdlEngineConfig.RdlEngineConfigInit();
+
             var rpt = GetReport(new Uri(@"C:\Users\peter.WHEYGROUP\Downloads\SimpleTest1.rdl"));
             await SaveReport(@"C:\Users\peter.WHEYGROUP\Downloads\simpletest1.pdf", rpt);
         }
