@@ -1,4 +1,4 @@
-Programmatic pdf document creation requires Majorsilence.Reporting.RdlCreator 5.0.4-alpha or newer.
+Programmatic pdf document creation requires [Majorsilence.Reporting.RdlCreator](https://www.nuget.org/packages/Majorsilence.Reporting.RdlCreator) / [Majorsilence.Reporting.RdlCreator.SkiaSharp](https://www.nuget.org/packages/Majorsilence.Reporting.RdlCreator.SkiaSharp) 5.0.4-alpha or newer.
 
 ```xml
 <PackageReference Include="Majorsilence.Reporting.RdlCreator" />
