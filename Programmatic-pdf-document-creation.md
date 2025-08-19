@@ -13,6 +13,9 @@ Example multi page document.
 ```cs
 using Majorsilence.Reporting.RdlCreator;
 
+// One time per app instance
+RdlEngineConfig.RdlEngineConfigInit();
+
 var document = new Majorsilence.Reporting.RdlCreator.Document()
 {
     Description = "Sample report",
