@@ -3,6 +3,22 @@ To insert a barcode or QR code in a report open a report in the report designer,
 * `BarCode EAN-13`
 * `BarCode Bookland`
 * `QR Code`
+```xml
+<CustomReportItem Name="PLACEHOLDER_NAME">
+  <Type>Qr Code</Type>
+  <Height>30.91mm</Height>
+  <Width>60.91mm</Width>
+    <CustomProperties>
+      <CustomProperty>
+        <Name>Code</Name>
+        <Value>=Fields!PLACEHODER_FIELD.Value</Value>
+      </CustomProperty>
+    </CustomProperties>
+  <Left>1.13pt</Left>
+  <Top>0.75pt</Top>
+  <Source>Embedded</Source>
+</CustomReportItem>
+```
 * `BarCode39`
 * `BarCodeEAN8`
 * `AztecCode`
