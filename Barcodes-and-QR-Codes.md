@@ -1,4 +1,4 @@
-To insert a barcode or QR code in a report open a report in the report designer, right click a location on the report.  In the popup menu go to Insert and select one of the following options:
+To insert a barcode or QR code in a report open a report in the report designer, right click a location on the report.  In the popup menu go to Insert and select one of the following options.   An updated list can always be found in the CustomReportItems section of [RdlEngineConfig.xml](https://github.com/majorsilence/My-FyiReporting/blob/master/RdlEngine/RdlEngineConfig.xml#L176).
 
 * `BarCode EAN-13`
 * `BarCode Bookland`
