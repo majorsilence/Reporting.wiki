@@ -7,7 +7,7 @@ To insert a barcode or QR code in a report open a report in the report designer,
 <CustomReportItem Name="PLACEHOLDER_NAME">
   <Type>Qr Code</Type>
   <Height>30.91mm</Height>
-  <Width>60.91mm</Width>
+  <Width>30.91mm</Width>
     <CustomProperties>
       <CustomProperty>
         <Name>Code</Name>
@@ -20,9 +20,74 @@ To insert a barcode or QR code in a report open a report in the report designer,
 </CustomReportItem>
 ```
 * `BarCode39`
+```xml
+<CustomReportItem Name="PLACEHOLDER_NAME">
+  <Type>BarCode39</Type>
+  <Height>30.91mm</Height>
+  <Width>60.91mm</Width>
+    <CustomProperties>
+      <CustomProperty>
+        <Name>Code</Name>
+        <Value>=Fields!PLACEHODER_FIELD.Value</Value>
+      </CustomProperty>
+    </CustomProperties>
+  <Left>1.13pt</Left>
+  <Top>0.75pt</Top>
+  <Source>Embedded</Source>
+</CustomReportItem>
+```
 * `BarCodeEAN8`
+```xml
+<CustomReportItem Name="PLACEHOLDER_NAME">
+  <Type>BarCodeEAN8</Type>
+  <Height>30.91mm</Height>
+  <Width>60.91mm</Width>
+    <CustomProperties>
+      <CustomProperty>
+        <Name>Code</Name>
+        <Value>=Fields!PLACEHODER_FIELD.Value</Value>
+      </CustomProperty>
+    </CustomProperties>
+  <Left>1.13pt</Left>
+  <Top>0.75pt</Top>
+  <Source>Embedded</Source>
+</CustomReportItem>
+```
+
 * `AztecCode`
+```xml
+<CustomReportItem Name="PLACEHOLDER_NAME">
+  <Type>AztecCode</Type>
+  <Height>30.91mm</Height>
+  <Width>60.91mm</Width>
+    <CustomProperties>
+      <CustomProperty>
+        <Name>Code</Name>
+        <Value>=Fields!PLACEHODER_FIELD.Value</Value>
+      </CustomProperty>
+    </CustomProperties>
+  <Left>1.13pt</Left>
+  <Top>0.75pt</Top>
+  <Source>Embedded</Source>
+</CustomReportItem>
+```
 * `BarCode128`
+```xml
+<CustomReportItem Name="PLACEHOLDER_NAME">
+  <Type>BarCode128</Type>
+  <Height>30.91mm</Height>
+  <Width>60.91mm</Width>
+    <CustomProperties>
+      <CustomProperty>
+        <Name>Code</Name>
+        <Value>=Fields!PLACEHODER_FIELD.Value</Value>
+      </CustomProperty>
+    </CustomProperties>
+  <Left>1.13pt</Left>
+  <Top>0.75pt</Top>
+  <Source>Embedded</Source>
+</CustomReportItem>
+```
 * `ITF-14`
 
 Once the bar code has been inserted select it, right click and select properties.  Now set the bar codes value.  If you wish to use a field value such as 
