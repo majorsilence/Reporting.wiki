@@ -37,6 +37,42 @@ dotnet add package Majorsilence.Reporting.RdlGtk3
 ## Installers and Zip Packages 
 See [release page](https://github.com/majorsilence/My-FyiReporting/releases)
 
+### RdlDesigner and Linux
+
+The designer is a windows application but is supported on Linux via wine. 
+
+***setup wine***
+```bash
+sudo dpkg --add-architecture i386
+sudo apt install --install-recommends winehq-stable
+wget -O majorsilence/windowsdesktop-runtime-8-win-x64.exe https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/8.0.19/windowsdesktop-runtime-8.0.19-win-x64.exe
+wine ./majorsilence/windowsdesktop-runtime-8-win-x64.exe /quiet /install /norestart
+```
+
+***Run RdlDesigner.exe***
+Download a copy of majorsilence-reporting-designer-net8.0-windows-anycpu.zip
+
+```bash
+wine RdlDesigner.exe
+```
+
+### RdlDesigner and Mac
+The designer is a windows application but is supported on Mac via wine. 
+
+***setup wine***
+```bash
+brew install wine-stable
+wget -O majorsilence/windowsdesktop-runtime-8-win-x64.exe https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/8.0.19/windowsdesktop-runtime-8.0.19-win-x64.exe
+wine ./majorsilence/windowsdesktop-runtime-8-win-x64.exe /quiet /install /norestart
+```
+
+***Run RdlDesigner.exe***
+Download a copy of majorsilence-reporting-designer-net8.0-windows-anycpu.zip
+
+```bash
+wine RdlDesigner.exe
+```
+
 ## PHP/Ruby/Python web app
 
 * Go to the release 
