@@ -49,14 +49,14 @@ wget -O majorsilence/windowsdesktop-runtime-8-win-x64.exe https://builds.dotnet.
 wine ./majorsilence/windowsdesktop-runtime-8-win-x64.exe /quiet /install /norestart
 ```
 
-***Run RdlDesigner.exe***
+***Run ReportDesigner.exe***
 Download a copy of majorsilence-reporting-designer-net8.0-windows-anycpu.zip
 
 ```bash
-wine RdlDesigner.exe
+wine ReportDesigner.exe
 ```
 
-### RdlDesigner and Mac
+### ReportDesigner and Mac
 The designer is a windows application but is supported on Mac via wine. 
 
 ***setup wine***
@@ -66,11 +66,11 @@ wget -O majorsilence/windowsdesktop-runtime-8-win-x64.exe https://builds.dotnet.
 wine ./majorsilence/windowsdesktop-runtime-8-win-x64.exe /quiet /install /norestart
 ```
 
-***Run RdlDesigner.exe***
+***Run ReportDesigner.exe***
 Download a copy of majorsilence-reporting-designer-net8.0-windows-anycpu.zip
 
 ```bash
-wine RdlDesigner.exe
+wine ReportDesigner.exe
 ```
 
 ## PHP/Ruby/Python web app
