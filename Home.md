@@ -12,6 +12,28 @@ For a more technical introduction please see the [main project page](https://git
 * Support - there is a [Google Group](https://groups.google.com/d/forum/myfyireporting) for discussion and any questions you may have, you can easily sign up here to GitHub to raise issues, and there's a thread at [VBForums](http://www.vbforums.com/showthread.php?686469-Open-Source-RDL-My-FyiReporting) where new comments will get noticed. 
 
 
+# Quick start
+
+```cs
+using Majorsilence.Reporting.RdlCreator;
+
+// One time per app instance
+RdlEngineConfig.RdlEngineConfigInit();
+
+string dataProvider = "[PLACEHOLDER/Json/Microsoft.Data.SqlClient/MySQL.NET/Firebird.NET 2.0/Microsoft.Data.Sqlite/PostgreSQL";
+var create = new Majorsilence.Reporting.RdlCreator.Create();
+
+var report = await create.GenerateRdl(dataProvider,
+    connectionString,
+    "SELECT CategoryID, CategoryName, Description FROM Categories",
+    pageHeaderText: "DataProviderTest TestMethod1");
+
+string filepath = System.IO.Path.Combine(Environment.CurrentDirectory, "PLACEHOLDER.pdf");
+var ofs = new Majorsilence.Reporting.Rdl.OneFileStreamGen(filepath, true);
+await report.RunGetData(null);
+await report.RunRender(ofs, Majorsilence.Reporting.Rdl.OutputPresentationType.PDF);
+```
+
 # Index Page
 [Majorsilence Reporting Wiki contents page](https://github.com/majorsilence/My-FyiReporting/wiki/_pages).
 
