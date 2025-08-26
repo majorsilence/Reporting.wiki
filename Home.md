@@ -10,9 +10,6 @@ For a more technical introduction please see the [main project page](https://git
 * Active project? Yes, it's still maintained and developed as of 2025.
 * [Licence - is it totally free?](https://github.com/majorsilence/My-FyiReporting/wiki/Licence-details)
 * Support - there is a [Google Group](https://groups.google.com/d/forum/myfyireporting) for discussion and any questions you may have, you can easily sign up here to GitHub to raise issues, and there's a thread at [VBForums](http://www.vbforums.com/showthread.php?686469-Open-Source-RDL-My-FyiReporting) where new comments will get noticed. 
-* [Tutorial](https://github.com/majorsilence/My-FyiReporting/wiki/Tutorial)
-* [Video Tutorials](https://github.com/majorsilence/My-FyiReporting/wiki/Video-Tutorials)
-* [Original fyireporting docs - external link](https://github.com/psoares33/FyiReporting-Docs/wiki)
 
 
 # Index Page
@@ -98,3 +95,8 @@ For a more technical introduction please see the [main project page](https://git
 # User interface tutorials
 ReportingCloud (another fork) has made some tutorials for using the designer and creating reports. 
 [http://sourceforge.net/projects/reportingcloud/files/](http://sourceforge.net/projects/reportingcloud/files/)
+
+# Older
+
+* [Tutorial](https://github.com/majorsilence/My-FyiReporting/wiki/Tutorial)
+* [Original fyireporting docs - external link](https://github.com/psoares33/FyiReporting-Docs/wiki)
