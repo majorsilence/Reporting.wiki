@@ -48,6 +48,7 @@ await report.RunRender(ofs, Majorsilence.Reporting.Rdl.OutputPresentationType.PD
     * [PostgreSQL Connection](https://github.com/majorsilence/My-FyiReporting/wiki/PostgreSQL-Connection)
     * [Microsoft SQL 2019/2022/2025 Connection](https://github.com/majorsilence/My-FyiReporting/wiki/New-Report-Microsoft-SQL-Connection)
     * [Microsoft SQL Compact Edition Connections](https://github.com/majorsilence/My-FyiReporting/wiki/Microsoft-SQL-Compact-Edition-Connections) - legacy v4 branch only
+    * [OLEDB](https://github.com/majorsilence/My-FyiReporting/wiki/OLEDB-and-Microsoft-Access) and Microsoft Access
 * [Downloads](https://github.com/majorsilence/My-FyiReporting/wiki/Downloads)
 * [Linux - PDF export and Fonts](https://github.com/majorsilence/My-FyiReporting/wiki/Linux---PDF-export-and-Fonts)
 * [Localization](https://github.com/majorsilence/My-FyiReporting/wiki/Localization)
