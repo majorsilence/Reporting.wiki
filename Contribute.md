@@ -15,7 +15,8 @@ If it doesn't have a feature that you want it to have, add it.  If it has a bug 
 
 
 # Setup
-* Install visual studio 2022 or rider 2025.1
+* Minimum requirements is either visual studio 2022 or rider 2025.1
+    * newer is better
 * Create github account if you already do not have one
 * Create a fork of My-FyiReporting master branch
 * Do your changes
