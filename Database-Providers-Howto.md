@@ -17,6 +17,10 @@ There is a file called [RdlEngineConfig.xml](https://github.com/majorsilence/My-
 - [Json](https://github.com/majorsilence/My-FyiReporting/wiki/Json-Data-Provider)
 - FileDirectory
 
+## Windows only Data Providers
+
+- OLEDB
+
 # Custom Data Provider Configuration
 
 Custom data providers must implement IDbConnection.
