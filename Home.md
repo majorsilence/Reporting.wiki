@@ -52,7 +52,7 @@ await report.RunRender(ofs, Majorsilence.Reporting.Rdl.OutputPresentationType.PD
 * [Downloads](https://github.com/majorsilence/My-FyiReporting/wiki/Downloads)
 * [Linux - PDF export and Fonts](https://github.com/majorsilence/My-FyiReporting/wiki/Linux---PDF-export-and-Fonts)
 * [Localization](https://github.com/majorsilence/My-FyiReporting/wiki/Localization)
-
+* [Version 5: Migration, Breaking Changes & Packaging](https://github.com/majorsilence/Reporting/wiki/Majorsilence-Reporting-v5:-Migration,-Breaking-Changes-&-Packaging)
 
 # RdlCmd
 * [Using RdlCmd](https://github.com/majorsilence/My-FyiReporting/wiki/Using-RdlCmd)
