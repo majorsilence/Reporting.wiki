@@ -40,7 +40,7 @@ namespace NoGuiExample
         {
             var reportSource = System.IO.File.ReadAllText(sourcefile.AbsolutePath);
             var rdlp = new RDLParser(reportSource);
-            var r = awaitrdlp.Parse();
+            var r = await rdlp.Parse();
 
             if (r.ErrorMaxSeverity > 0)
             {
