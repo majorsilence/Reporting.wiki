@@ -91,18 +91,18 @@ write me; examples of previous and how to change to the new
   - Await SetSourceFile, await Report(), then access DataSets and SetData, then await Rebuild().
   - Update all call sites, tests, and any code that relied on the old synchronous behavior.
 
-
+version 4
 ```cs
-// version 4
 var dt = new System.Data.DataTable();
 var rdlViewer1 = new fyiReporting.RdlViewer.RdlViewer();
 string filepath = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "SampleApp2-TestReport.rdl");
 rdlViewer1.SourceFile = new Uri(filepath);
 rdlViewer1.Report.DataSets["Data"].SetData(dt);
 rdlViewer1.Rebuild();
+```
 
-
-// version 5
+version 5, async
+```cs
 var dt = new System.Data.DataTable();
 var rdlViewer1 = new Majorsilence.Reporting.RdlViewer.RdlViewer();
 string filepath = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "SampleApp2-TestReport.rdl");
