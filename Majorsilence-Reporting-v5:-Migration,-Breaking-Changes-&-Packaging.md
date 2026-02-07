@@ -60,7 +60,7 @@ This section is meant to provide breaking changes examples
 
 ### Root namespace changes
 
-Majorsilence.Reporting
+Majorsilence.Reporting change example
 
 ```cs
 // version 4 namespace
@@ -76,3 +76,37 @@ Majorsilence.Reporting.RdlViewer.RdlViewer rdlViewer1;
 mainly some methods are now async and some properties have been removed and replaced with an equivalent async method.
 
 write me; examples of previous and how to change to the new
+
+#### Report Viewer Breaking changes (v4 -> v5)
+
+- Namespace/type renamed:
+  - fyiReporting.RdlViewer.RdlViewer -> Majorsilence.Reporting.RdlViewer.RdlViewer
+  - Update using directives and NuGet/package references.
+- Synchronous API removed -> asynchronous API:
+  - SourceFile (property) -> SetSourceFile(Uri) async method (await required).
+  - Report (property) -> Report() async method returning Task<Report> (await Report()).
+  - Rebuild() -> async Rebuild() (await required).
+- Call-site changes required:
+  - Make callers async (async methods, async Main, or block with .GetAwaiter().GetResult()).
+  - Await SetSourceFile, await Report(), then access DataSets and SetData, then await Rebuild().
+  - Update all call sites, tests, and any code that relied on the old synchronous behavior.
+
+
+```cs
+// version 4
+var dt = new System.Data.DataTable();
+var rdlViewer1 = new fyiReporting.RdlViewer.RdlViewer();
+string filepath = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "SampleApp2-TestReport.rdl");
+rdlViewer1.SourceFile = new Uri(filepath);
+rdlViewer1.Report.DataSets["Data"].SetData(dt);
+rdlViewer1.Rebuild();
+
+
+// version 5
+var dt = new System.Data.DataTable();
+var rdlViewer1 = new Majorsilence.Reporting.RdlViewer.RdlViewer();
+string filepath = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "SampleApp2-TestReport.rdl");
+await rdlViewer1.SetSourceFile(new Uri(filepath));
+await (await rdlViewer1.Report()).DataSets["Data"].SetData(dt);
+await rdlViewer1.Rebuild();
+```
