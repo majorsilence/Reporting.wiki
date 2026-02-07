@@ -52,10 +52,24 @@ Migrating from Majorsilence Reporting (My-FyiReporting) version 4 to version 5 m
 10. Threading/ownership semantics — SkiaSharp resources have stricter disposal and thread-affinity rules; update resource-management and concurrency patterns.
 11. Deprecated features/extensions — some legacy fyiReporting extensions and configuration keys were removed; verify custom extensions and config files.
 12. Build/CI changes — update build images/tooling to .NET 8 SDK and ensure native dependencies are installed for cross-platform CI.
+13. Root namespace changed to Majorsilence.Reporting
 
 ## API surface changes
 
 This section is meant to provide breaking changes examples
+
+### Root namespace changes
+
+Majorsilence.Reporting
+
+```cs
+// version 4 namespace
+fyiReporting.RdlViewer.RdlViewer rdlViewer1;
+
+// version 5 namespace
+Majorsilence.Reporting.RdlViewer.RdlViewer rdlViewer1;
+```
+
 
 ### API surface changes — several sync APIs were converted to async; callers may need async/await and signature changes.
 
