@@ -110,3 +110,27 @@ await rdlViewer1.SetSourceFile(new Uri(filepath));
 await (await rdlViewer1.Report()).DataSets["Data"].SetData(dt);
 await rdlViewer1.Rebuild();
 ```
+
+#### Report Engine Export to PDF Breaking changes (v4 -> v5)
+
+- v5 made Parse(), RunGetData(...) and RunRender(...) asynchronous. You must await them and make the calling method async (propagate Task return or use async Task). Optionally switch to File.ReadAllTextAsync and support CancellationToken.
+
+version 4
+```cs
+var reportSource = System.IO.File.ReadAllText(sourcefile.AbsolutePath);
+var rdlp = new RDLParser(reportSource);
+var rpt = rdlp.Parse();
+rpt.RunGetData(null);
+var sg = new Majorsilence.Reporting.Rdl.OneFileStreamGen(savePath, true);
+rpt.RunRender(sg,  OutputPresentationType.PDF);
+```
+
+version 5, async
+```cs
+var reportSource = System.IO.File.ReadAllText(sourcefile.AbsolutePath);
+var rdlp = new RDLParser(reportSource);
+var rpt = await rdlp.Parse();
+await rpt.RunGetData(null);
+var sg = new Majorsilence.Reporting.Rdl.OneFileStreamGen(savePath, true);
+await rpt.RunRender(sg,  OutputPresentationType.PDF);
+```
