@@ -27,7 +27,35 @@ These instructions will add a new report parameter called ConnectionString that 
       * Click OK
     * If satisfied with the connection string click OK
 
+## version 5
+# C-sharp app Connection String
+```c#
+using System.Windows.Forms;
 
+class Program
+{
+    [STAThread]
+    static void Main()
+    {
+        var frm = new System.Windows.Forms.Form();
+        frm.Height = 600;
+        frm.Width = 800;
+
+        var rdlView = new Majorsilence.Reporting.RdlViewer.RdlViewer();
+        await rdlView.SetSourceFile(new Uri(@"\path\to\your\report_with_dynamic_connection_string.rdl"));
+        rdlView.Parameters += string.Format("ConnectionString={0}", "The Connection String Goes Here");
+        await rdlView.Rebuild();
+
+        rdlView.Dock = DockStyle.Fill;
+        frm.Controls.Add(rdlView);
+
+        Application.Run(frm);
+    }
+}
+
+```
+
+## version 4
 # C-sharp app Connection String
 ```c#
 using System.Windows.Forms;
@@ -58,7 +86,7 @@ class Program
 
 ```
 
-# Visual Instructions
+## Visual Instructions
 
 The first thing that needs to be done is open the report in the designer.  In the properties panel make sure "Report" is selected.  Find the "Parameters" and click the "..." load button
 
