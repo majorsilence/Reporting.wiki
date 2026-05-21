@@ -11,7 +11,35 @@ Image field on the report:
 =Convert.FromBase64String(Parameters!image_parameter_name.Value)
 ```
 
+## version 5
 
+
+```c#
+using System.IO;
+
+var rdlView = new Majorsilence.Reporting.RdlViewer.RdlViewer();
+await rdlView.SetSourceFile(new Uri("\path\to\your\report.rdl"));
+
+// Setup the image to be passed into the report
+string base64Image = Image2Base64(yourImage);
+
+// This is where you pass your image into the report.
+rdlView.Parameters += string.Format("&image_parameter_name={0}", base64Image);
+
+var rpt = await rdlView.Report();
+// This table needs to match the one you are setting
+await rpt.DataSets["DataSetNameInYourReport"].SetData(YourDataTable);  
+await rdlView.Rebuild();
+
+static public string Image2Base64(object place)
+{
+    // placeholder
+
+    string.Empty;
+}
+```
+
+## version 4
 C# source code:
 
 ```c#
@@ -20,7 +48,7 @@ using fyiReporting.RDL;
 using fyiReporting.RdlViewer;
 using fyiReporting.Data;
 
-Majorsilence.Reporting.RdlViewer.RdlViewer rdlView = new Majorsilence.Reporting.RdlViewer.RdlViewer();
+RdlViewer rdlView = new RdlViewer();
 rdlView.SourceFile = new Uri("\path\to\your\report.rdl");
 
 // Setup the image to be passed into the report
