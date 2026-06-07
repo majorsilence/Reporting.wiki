@@ -51,7 +51,10 @@ await report.RunRender(ofs, OutputPresentationType.PDF);
 
 * [Create a New Report](https://github.com/majorsilence/My-FyiReporting/wiki/Create-New-Report)
 * [Designer Basics](https://github.com/majorsilence/My-FyiReporting/wiki/Report-Designer-Basics)
-* [Formulas](https://github.com/majorsilence/My-FyiReporting/wiki/Formulas)
+* [Expressions and Formulas](https://github.com/majorsilence/My-FyiReporting/wiki/Formulas)
+* [Grouping, Sorting, and Aggregates](https://github.com/majorsilence/My-FyiReporting/wiki/Grouping-and-Aggregates)
+* [Charts](https://github.com/majorsilence/My-FyiReporting/wiki/Charts)
+* [Conditional Formatting](https://github.com/majorsilence/My-FyiReporting/wiki/Conditional-Formatting)
 * [Barcodes and QR Codes](https://github.com/majorsilence/My-FyiReporting/wiki/Barcodes-and-QR-Codes)
 * [Adding a Column to a Report](https://github.com/majorsilence/My-FyiReporting/wiki/Adding-Another-Column-to-a-Report)
 * [Running the Designer on Linux (via Wine)](https://github.com/majorsilence/My-FyiReporting/wiki/Designer-Linux)
@@ -86,6 +89,7 @@ await report.RunRender(ofs, OutputPresentationType.PDF);
 
 # Passing Data to Reports
 
+* [Report Parameters](https://github.com/majorsilence/My-FyiReporting/wiki/Report-Parameters)
 * [Pass a DataTable from .NET](https://github.com/majorsilence/My-FyiReporting/wiki/Pass-DataTable-from-.NET-to-Report)
 * [Change SQL query from code](https://github.com/majorsilence/My-FyiReporting/wiki/Change-SQL-string-from-Code)
 * [Pass an Image to a Report](https://github.com/majorsilence/My-FyiReporting/wiki/Pass-an-Image-to-a-Report)
@@ -96,6 +100,7 @@ await report.RunRender(ofs, OutputPresentationType.PDF);
 
 * [Programmatic Report Creation (code-first)](https://github.com/majorsilence/My-FyiReporting/wiki/Programmatic-report-creation)
 * [Programmatic PDF Document Creation](https://github.com/majorsilence/My-FyiReporting/wiki/Programmatic-pdf-document-creation)
+* [Docker Deployment](https://github.com/majorsilence/My-FyiReporting/wiki/Docker-Deployment)
 * [Linux — Fonts and SkiaSharp setup](https://github.com/majorsilence/My-FyiReporting/wiki/Linux-Fonts-and-SkiaSharp)
 * [Localization](https://github.com/majorsilence/My-FyiReporting/wiki/Localization)
 
