@@ -9,6 +9,21 @@ RdlEngineConfig.RdlEngineConfigInit();
 
 Advanced configuration can be modified via [RdlEngineConfig.xml](https://github.com/majorsilence/My-FyiReporting/blob/master/RdlEngine/RdlEngineConfig.xml). This file lists all supported data sources and is embedded in the NuGet packages — copy it to your output directory and modify it only if you need to add or override a provider path.
 
+### Specifying custom search directories
+
+The no-argument overload searches `AppDomain.CurrentDomain.BaseDirectory` for `RdlEngineConfig.xml`. If your deploy layout differs (Azure Functions, trimmed self-contained publish, side-loaded drivers) pass explicit paths:
+
+```c#
+// Search a specific directory for RdlEngineConfig.xml
+RdlEngineConfig.RdlEngineConfigInit(@"C:\custom\reporting\config");
+
+// Search multiple directories — first match wins
+RdlEngineConfig.RdlEngineConfigInit(
+    AppDomain.CurrentDomain.BaseDirectory,
+    @"/etc/majorsilence/reporting"
+);
+```
+
 # Default Supported Data Providers
 
 - [Microsoft.Data.SqlClient](https://github.com/majorsilence/My-FyiReporting/wiki/New-Report-Microsoft-SQL-Connection)

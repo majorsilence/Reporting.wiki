@@ -80,6 +80,10 @@ await report.RunRender(ofs, Majorsilence.Reporting.Rdl.OutputPresentationType.PD
 * [Report Designer Control](https://github.com/majorsilence/My-FyiReporting/wiki/Designer-Control)
 * [Hyperlink Custom Action - .NET Viewer Control](https://github.com/majorsilence/My-FyiReporting/wiki/Hyperlink-Custom-Action)
 * [Generate report and export pdf without GUI](https://github.com/majorsilence/My-FyiReporting/wiki/Export-to-Pdf---No-GUI)
+* [Output Formats reference (PDF, Excel, CSV, HTML, RTF, TIFF…)](https://github.com/majorsilence/My-FyiReporting/wiki/Output-Formats)
+* [Streaming PDF and other formats in ASP.NET Core](https://github.com/majorsilence/My-FyiReporting/wiki/Streaming-PDF-ASP-NET-Core)
+* [Sub-reports](https://github.com/majorsilence/My-FyiReporting/wiki/Subreports)
+* [Error Handling](https://github.com/majorsilence/My-FyiReporting/wiki/Error-Handling)
 * Code First Reports and Documents
     * [Programmatic report creation](https://github.com/majorsilence/My-FyiReporting/wiki/Programmatic-report-creation)
     * [Programmatic pdf document creation](https://github.com/majorsilence/My-FyiReporting/wiki/Programmatic-pdf-document-creation)

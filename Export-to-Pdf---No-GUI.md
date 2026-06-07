@@ -1,4 +1,8 @@
-This code demonstrates the basics of loading a report with no gui and exporting to pdf.
+This code demonstrates the basics of loading a report with no GUI and exporting to various file formats.
+
+For the full list of supported output types see [Output Formats](https://github.com/majorsilence/My-FyiReporting/wiki/Output-Formats). For streaming output to an HTTP response without writing to disk see [Streaming PDF — ASP.NET Core](https://github.com/majorsilence/My-FyiReporting/wiki/Streaming-PDF-ASP-NET-Core).
+
+## Export to PDF
 
 This requires the following nuget packages.
 
@@ -12,7 +16,7 @@ dotnet add package Majorsilence.Reporting.RdlEngine.SkiaSharp
 dotnet add package Majorsilence.Reporting.RdlCri.SkiaSharp
 ```
 
-Code reads rdl file into string, parses, and initializes a report, finally exporting to pdf.
+Reads an RDL file, parses it, runs the data query, and exports to PDF.
 ```c#
 using System;
 using Majorsilence.Reporting.Rdl;
@@ -61,4 +65,49 @@ namespace NoGuiExample
         }
     }
 }
+```
+
+## Export to Excel, CSV, HTML and other formats
+
+Change the `OutputPresentationType` and output file path. All other code stays the same.
+
+```c#
+using Majorsilence.Reporting.Rdl;
+
+RdlEngineConfig.RdlEngineConfigInit();
+
+var rdlp = new RDLParser(await System.IO.File.ReadAllTextAsync(@"C:\reports\report.rdl"))
+{
+    Folder = @"C:\reports"
+};
+using var report = await rdlp.Parse();
+
+if (report.ErrorMaxSeverity > 4)
+    return; // see Error-Handling wiki page
+
+await report.RunGetData(null);
+
+// Excel workbook (full formatting)
+using var xlsx = new OneFileStreamGen(@"C:\output\report.xlsx", true);
+await report.RunRender(xlsx, OutputPresentationType.Excel2007);
+
+// Excel — data rows only, no report chrome
+using var xlsxData = new OneFileStreamGen(@"C:\output\report-data.xlsx", true);
+await report.RunRender(xlsxData, OutputPresentationType.Excel2007DataOnly);
+
+// CSV
+using var csv = new OneFileStreamGen(@"C:\output\report.csv", true);
+await report.RunRender(csv, OutputPresentationType.CSV);
+
+// HTML
+using var html = new OneFileStreamGen(@"C:\output\report.html", true);
+await report.RunRender(html, OutputPresentationType.HTML);
+
+// RTF
+using var rtf = new OneFileStreamGen(@"C:\output\report.rtf", true);
+await report.RunRender(rtf, OutputPresentationType.RTF);
+
+// Multi-page TIFF
+using var tif = new OneFileStreamGen(@"C:\output\report.tif", true);
+await report.RunRender(tif, OutputPresentationType.TIF);
 ```
