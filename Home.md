@@ -7,7 +7,7 @@ Majorsilence Reporting is a powerful, open-source .NET reporting framework desig
 **The core of Majorsilence Reporting supports Linux and macOS for server-side application report generation. Only the WinForms-based designer and viewer are Windows-only.**
 
 For a more technical introduction please see the [main project page](https://github.com/majorsilence/My-FyiReporting/#readme).
-* Active project? Yes, it's still maintained and developed as of 2025.
+* Active project? Yes, it's still maintained and developed as of 2026.
 * [Licence - is it totally free?](https://github.com/majorsilence/My-FyiReporting/wiki/Licence-details)
 * Support - there is a [Google Group](https://groups.google.com/d/forum/myfyireporting) and [GitHub Discussions](https://github.com/majorsilence/My-FyiReporting/discussions) page. 
 
