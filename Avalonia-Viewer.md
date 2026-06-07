@@ -77,7 +77,7 @@ await ReportViewer.SetSourceFileAsync(new Uri(@"/path/to/report.rdl"));
 
 ## Font requirements on Linux / macOS
 
-See [Linux — PDF export and Fonts](https://github.com/majorsilence/My-FyiReporting/wiki/Linux---PDF-export-and-Fonts).
+See [Linux — PDF export and Fonts](https://github.com/majorsilence/My-FyiReporting/wiki/Linux-Fonts-and-SkiaSharp).
 
 ```bash
 sudo apt-get install -y fonts-liberation fontconfig && sudo fc-cache -f -v

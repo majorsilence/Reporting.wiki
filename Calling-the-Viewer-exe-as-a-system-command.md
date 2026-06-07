@@ -33,7 +33,7 @@ new_process_obj = Popen([r'path\RdlReader.exe', r'path with spaces ok\report.rdl
 ### What do I need to install on my users' machines?
 Download `RdlReader.exe` from the [releases page](https://github.com/majorsilence/My-FyiReporting/releases). The self-contained build (`*-majorsilence-reporting-rdlcmd-self-contained.zip`) bundles the .NET runtime and requires no pre-installed SDK. The framework-dependent build (`*-net8.0-anycpu.zip`) requires .NET 8 runtime on the target machine.
 
-On Linux, install the required fonts before running — see [Linux — PDF export and Fonts](https://github.com/majorsilence/My-FyiReporting/wiki/Linux---PDF-export-and-Fonts).
+On Linux, install the required fonts before running — see [Linux — PDF export and Fonts](https://github.com/majorsilence/My-FyiReporting/wiki/Linux-Fonts-and-SkiaSharp).
 
 ### Simple (fixed) Queries
 

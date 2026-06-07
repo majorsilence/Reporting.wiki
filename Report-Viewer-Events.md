@@ -2,7 +2,7 @@
 dotnet add package Majorsilence.Reporting.RdlViewer
 ```
 
-For an overview of using the viewer see [Winform Viewer](https://github.com/majorsilence/My-FyiReporting/wiki/1004---Winform-Viewer).
+For an overview of using the viewer see [Winform Viewer](https://github.com/majorsilence/My-FyiReporting/wiki/WinForms-Viewer).
 
 # CurrentPageChange Event
 

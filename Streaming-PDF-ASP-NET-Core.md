@@ -136,4 +136,4 @@ return File(pdf, "application/pdf", "report.pdf");
 
 ## Using the RdlAsp.Mvc package
 
-For a higher-level route-based approach that lists and serves reports from a folder, see [ASP.NET Core MVC](https://github.com/majorsilence/My-FyiReporting/wiki/asp.net-core-with-net8.0-mvc.md).
+For a higher-level route-based approach that lists and serves reports from a folder, see [ASP.NET Core MVC](https://github.com/majorsilence/My-FyiReporting/wiki/ASP-NET-Core-MVC).

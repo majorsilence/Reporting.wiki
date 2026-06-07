@@ -79,7 +79,7 @@ This approach is shown in the XML example above, where `ContactInfo_Phone` and `
 Work in Progress
 
 
-# References
+# Downloads
 
 - [Example Json Data Provider Report - JsonReport.rdl](https://github.com/majorsilence/My-FyiReporting/blob/master/Examples/JsonExamples/JsonReport.rdl)
 - [Reports_JsonDataProviderTest.cs](https://github.com/majorsilence/My-FyiReporting/blob/master/RdlCreator.Tests/Reports_JsonDataProviderTest.cs)

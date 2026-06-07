@@ -83,8 +83,8 @@ if (report.ErrorMaxSeverity > 4)
 
 ## Common error causes
 
-- **Missing data provider assembly** — the DLL named in `RdlEngineConfig.xml` cannot be found. Fix by checking the provider path or calling `RdlEngineConfig.RdlEngineConfigInit(customDir)`. See [Database Providers](https://github.com/majorsilence/My-FyiReporting/wiki/Database-Providers-Howto).
+- **Missing data provider assembly** — the DLL named in `RdlEngineConfig.xml` cannot be found. Fix by checking the provider path or calling `RdlEngineConfig.RdlEngineConfigInit(customDir)`. See [Database Providers](https://github.com/majorsilence/My-FyiReporting/wiki/Database-Providers).
 - **Invalid RDL XML** — the `.rdl` file is malformed. Severity 5+, report cannot run.
 - **Connection failure** — database unreachable during `RunGetData`. Severity 5.
 - **Missing report field** — a field referenced in the report is not in the dataset. Severity 1–4, report renders with a blank in that field.
-- **Font not found on Linux** — SkiaSharp falls back to a default font. Severity 1–4. Install the required fonts; see [Linux — PDF export and Fonts](https://github.com/majorsilence/My-FyiReporting/wiki/Linux---PDF-export-and-Fonts).
+- **Font not found on Linux** — SkiaSharp falls back to a default font. Severity 1–4. Install the required fonts; see [Linux — PDF export and Fonts](https://github.com/majorsilence/My-FyiReporting/wiki/Linux-Fonts-and-SkiaSharp).

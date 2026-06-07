@@ -75,7 +75,7 @@ RdlCmd "/fC:\reports\sales.rdl" "/tpdf" "/oC:\output" "/iC:\images\draft.png?x=1
 
 ## Linux / macOS
 
-RdlCmd runs cross-platform. On Linux, install the required fonts first — see [Linux — PDF export and Fonts](https://github.com/majorsilence/My-FyiReporting/wiki/Linux---PDF-export-and-Fonts).
+RdlCmd runs cross-platform. On Linux, install the required fonts first — see [Linux — PDF export and Fonts](https://github.com/majorsilence/My-FyiReporting/wiki/Linux-Fonts-and-SkiaSharp).
 
 ```bash
 ./RdlCmd "/f/home/user/reports/sales.rdl" "/tpdf" "/o/home/user/output"

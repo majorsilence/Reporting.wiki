@@ -26,7 +26,7 @@ RdlEngineConfig.RdlEngineConfigInit(
 
 # Default Supported Data Providers
 
-- [Microsoft.Data.SqlClient](https://github.com/majorsilence/My-FyiReporting/wiki/New-Report-Microsoft-SQL-Connection)
+- [Microsoft.Data.SqlClient](https://github.com/majorsilence/My-FyiReporting/wiki/SQL-Server-Connection)
 - Microsoft.Data.Sqlite
 - [PostgreSQL](https://github.com/majorsilence/My-FyiReporting/wiki/PostgreSQL-Connection)
 - ODBC

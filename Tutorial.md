@@ -2,15 +2,15 @@
 
 ## How to use the Designer
 
-Please refer to the [Create New Report](https://github.com/majorsilence/My-FyiReporting/wiki/0001---Create-New-Report) page.
+Please refer to the [Create New Report](https://github.com/majorsilence/My-FyiReporting/wiki/Create-New-Report) page.
 
 ## How to use the Viewer in your application
 
-Please refer to the [Winform Viewer](https://github.com/majorsilence/My-FyiReporting/wiki/1004---Winform-Viewer) page.
+Please refer to the [Winform Viewer](https://github.com/majorsilence/My-FyiReporting/wiki/WinForms-Viewer) page.
 
 ## Generate a PDF without a GUI (server-side)
 
-Please refer to the [Export to PDF — No GUI](https://github.com/majorsilence/My-FyiReporting/wiki/Export-to-Pdf---No-GUI) page.
+Please refer to the [Export to PDF — No GUI](https://github.com/majorsilence/My-FyiReporting/wiki/Export-Without-GUI) page.
 
 ## Calling the Viewer exe directly from your application
 
@@ -30,4 +30,4 @@ This gives you the power of RDL-based reports in just a line or two of code, wit
 
 ## Migrating from Version 4
 
-Please refer to the [Version 5 Migration Guide](https://github.com/majorsilence/My-FyiReporting/wiki/Majorsilence-Reporting-v5:-Migration,-Breaking-Changes-&-Packaging).
+Please refer to the [Version 5 Migration Guide](https://github.com/majorsilence/My-FyiReporting/wiki/Migration-to-v5).

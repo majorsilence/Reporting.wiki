@@ -1,4 +1,4 @@
-Branch: v4, .net framework 4.8
+> **Legacy — v4 / .NET Framework 4.8 only.** This page does not apply to the current v5 release targeting .NET 8+. For v5 web integration see [ASP.NET Core MVC](https://github.com/majorsilence/My-FyiReporting/wiki/ASP-NET-Core-MVC) and [Streaming PDF in ASP.NET Core](https://github.com/majorsilence/My-FyiReporting/wiki/Streaming-PDF-ASP-NET-Core).
 
 ```powershell
 dotnet add package Majorsilence.Reporting.RdlAsp
