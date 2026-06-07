@@ -31,7 +31,9 @@ new_process_obj = Popen([r'path\RdlReader.exe', r'path with spaces ok\report.rdl
 ```
 
 ### What do I need to install on my users' machines?
-There are only a few files in the provided full ZIP file download of executables, not many are needed for report viewing. You could just distribute a MyFyiRpt folder containing everything, but remove all the .exe files except the RdlViewer.exe - leaving the viewer, the .dll and .xml config files. Or - on the downloads page you will also find a simpler package just for report viewing _(e.g. 4.5.3-my-fyi-build-dot-net-4-viewer-x86.zip)_ which simply contains RdlViewerSC.exe and two XML files.
+Download `RdlReader.exe` from the [releases page](https://github.com/majorsilence/My-FyiReporting/releases). The self-contained build (`*-majorsilence-reporting-rdlcmd-self-contained.zip`) bundles the .NET runtime and requires no pre-installed SDK. The framework-dependent build (`*-net8.0-anycpu.zip`) requires .NET 8 runtime on the target machine.
+
+On Linux, install the required fonts before running — see [Linux — PDF export and Fonts](https://github.com/majorsilence/My-FyiReporting/wiki/Linux---PDF-export-and-Fonts).
 
 ### Simple (fixed) Queries
 

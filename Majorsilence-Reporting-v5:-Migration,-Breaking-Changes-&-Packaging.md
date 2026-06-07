@@ -75,7 +75,32 @@ Majorsilence.Reporting.RdlViewer.RdlViewer rdlViewer1;
 
 mainly some methods are now async and some properties have been removed and replaced with an equivalent async method.
 
-write me; examples of previous and how to change to the new
+#### DataSet.SetData — v4 sync → v5 async
+
+version 4
+```cs
+rdlView.Report.DataSets["Data"].SetData(dataTable);
+```
+
+version 5, async
+```cs
+var rpt = await rdlView.Report();
+await rpt.DataSets["Data"].SetData(dataTable);
+```
+
+#### DataSet.SetSource — v4 sync → v5 async
+
+version 4
+```cs
+rdlView.Report.DataSets["Data"].SetSource("SELECT id, name FROM products");
+```
+
+version 5, async
+```cs
+var rpt = await rdlView.Report();
+rpt.DataSets["Data"].SetSource("SELECT id, name FROM products");
+await rdlView.Rebuild();
+```
 
 #### Report Viewer Breaking changes (v4 -> v5)
 

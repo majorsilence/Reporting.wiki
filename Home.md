@@ -75,6 +75,7 @@ await report.RunRender(ofs, Majorsilence.Reporting.Rdl.OutputPresentationType.PD
 * [Report Viewer Events](https://github.com/majorsilence/My-FyiReporting/wiki/Report-Viewer-Events)
 * [WPF Majorsilence Reporting Viewer (c#)](https://github.com/majorsilence/My-FyiReporting/wiki/1005-WPF-Viewer)
 * [GTK# Majorsilence Reporting Viewer (c#)](https://github.com/majorsilence/My-FyiReporting/wiki/2001---Gtk-Viewer-Linux)
+* [Avalonia Majorsilence Reporting Viewer (cross-platform)](https://github.com/majorsilence/My-FyiReporting/wiki/Avalonia-Viewer)
 * [Set Connection String - Runtime](https://github.com/majorsilence/My-FyiReporting/wiki/Set-Connection-String---Runtime)
 * [Report Designer Control](https://github.com/majorsilence/My-FyiReporting/wiki/Designer-Control)
 * [Hyperlink Custom Action - .NET Viewer Control](https://github.com/majorsilence/My-FyiReporting/wiki/Hyperlink-Custom-Action)

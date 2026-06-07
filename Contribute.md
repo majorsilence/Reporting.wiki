@@ -27,75 +27,50 @@ If it doesn't have a feature that you want it to have, add it.  If it has a bug 
 # Layout:
 
 * DataProviders
+* Majorsilence.Reporting.UI.RdlAvalonia
+    * Cross-platform Avalonia UI report viewer (Windows, Linux, macOS)
 * RdlAsp.Mvc
-	* asp.net core mvc controllers
-* RdlCMD
-	* Command line tools
+    * ASP.NET Core MVC controllers
+* RdlCmd
+    * Command-line report generation tool
 * RdlCri
-	* Custom Report Controls
+    * Custom Report Controls (barcodes, QR codes, etc.)
+* RdlCreator
+    * Code-first report creation and generation
 * RdlDesign
     * Windows only
-	* Is the main graphical drag and drop designer used to create reports.
+    * Graphical drag-and-drop report designer
 * RdlDesktop
-	* Simple server
+    * Simple HTTP report server
 * RdlEngine
-	* Main engine.  Is referenced in many of the other projects
-* RdlGtkViewer
-	* A Gtk# 2 (gtk-sharp) viewer
+    * Core engine — referenced by most other projects
 * RdlGtk3
-    * GtkSharp 3 core components
+    * GTK Sharp 3 viewer widget (Linux/macOS)
 * RdlGtk3Viewer
-    * GtkSharp 3 viewer
+    * GTK Sharp 3 standalone viewer application
 * RdlReader
     * Windows only
-    * Viewer executable
+    * Standalone viewer executable
 * RdlViewer
     * Windows only
-	* View controls
-	* Disabled COM interop
+    * WinForms viewer control
+* LibRdlWpfViewer
+    * Windows only
+    * WPF viewer control
 * RdlMapFile
     * Windows only
-	* Map viewer
-* RdlCreator
-	* Code first report creation and generation
+    * Map viewer
 
-# Legacy libgdiplus Developments
+# Build configurations
 
-Goal: the skiasharp backend by default.
+The solution has four build configurations:
 
-## libgdiplus
+| Configuration | Backend | Use for |
+|---|---|---|
+| `Debug` / `Release` | System.Drawing (GDI+) | Windows WinForms projects |
+| `Debug-DrawingCompat` / `Release-DrawingCompat` | SkiaSharp | Cross-platform, Linux, macOS, Docker |
 
-Useful for winforms projects on windows but otherwise avoid this.
-
-Avoid libgdiplus by using the "Debug-DrawingCompat" or "Release-DrawingCompat" targets to use the skiasharp drawing backend.
-
-### Mac - Legacy
-
-Install mono-libgdiplus.
-
-```bash
-brew install mono-libgdiplus
-```
-
-For report generation to work set the DYLD_LIBRARY_PATH environment variable:
-
-```bash
-DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:/opt/homebrew/lib
-```
-
-### Ubuntu - Legacy
-
-Install libgdiplus.
-
-```bash
-apt install libgdiplus
-```
-
-For report generation to work set the LD_LIBRARY_PATH environment variable:
-
-```bash
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib
-```
+For new cross-platform work use the `*-DrawingCompat` configurations. The SkiaSharp backend is the default for the `.SkiaSharp` NuGet packages.
 
 # RDL Compliance
 Report file format specifications can be obtained from microsoft.  I believe fyiReporting is currently mostly 
