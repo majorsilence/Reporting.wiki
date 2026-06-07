@@ -1,8 +1,13 @@
-Majorsilence Reporting includes a default configuration for many data sources.   This configuration can be modified within its RdlEngineConfig.xml file to teach it how to talk to other data providers.  
+Majorsilence Reporting includes built-in support for many data sources. Call `RdlEngineConfig.RdlEngineConfigInit()` once at application startup to initialise the engine and its data providers.
 
-There are problems connecting to certain databases because the path to their dlls are incorrect in the configuration file.
+```c#
+using Majorsilence.Reporting.Rdl;
 
-There is a file called [RdlEngineConfig.xml](https://github.com/majorsilence/My-FyiReporting/blob/master/RdlEngine/RdlEngineConfig.xml) that has paths to all the databases that are supported but some of the paths are incorrect.  It is up to you to make sure the path is correct on your own computer.
+// One time per app instance
+RdlEngineConfig.RdlEngineConfigInit();
+```
+
+Advanced configuration can be modified via [RdlEngineConfig.xml](https://github.com/majorsilence/My-FyiReporting/blob/master/RdlEngine/RdlEngineConfig.xml). This file lists all supported data sources and is embedded in the NuGet packages — copy it to your output directory and modify it only if you need to add or override a provider path.
 
 # Default Supported Data Providers
 

@@ -1,7 +1,13 @@
-Programmatic report creation requires [Majorsilence.Reporting.RdlCreator](https://www.nuget.org/packages/Majorsilence.Reporting.RdlCreator) / [Majorsilence.Reporting.RdlCreator.SkiaSharp](https://www.nuget.org/packages/Majorsilence.Reporting.RdlCreator.SkiaSharp) 5.0.4-alpha or newer.
+Programmatic report creation requires [Majorsilence.Reporting.RdlCreator](https://www.nuget.org/packages/Majorsilence.Reporting.RdlCreator) / [Majorsilence.Reporting.RdlCreator.SkiaSharp](https://www.nuget.org/packages/Majorsilence.Reporting.RdlCreator.SkiaSharp) 5.0.4 or newer.
 
+Windows:
 ```xml
 <PackageReference Include="Majorsilence.Reporting.RdlCreator" />
+```
+
+Linux/macOS (SkiaSharp backend):
+```xml
+<PackageReference Include="Majorsilence.Reporting.RdlCreator.SkiaSharp" />
 ```
 
 This is experimental and is subject to change.
@@ -17,15 +23,15 @@ RdlEngineConfig.RdlEngineConfigInit();
 
 var create = new Majorsilence.Reporting.RdlCreator.Create();
 
-var fyiReport = await create.GenerateRdl(dataProvider,
+var report = await create.GenerateRdl(dataProvider,
     connectionString,
     "SELECT CategoryID, CategoryName, Description FROM Categories",
     pageHeaderText: "DataProviderTest TestMethod1");
 
 string filepath = System.IO.Path.Combine(Environment.CurrentDirectory, "PLACEHOLDER.pdf");
 var ofs = new Majorsilence.Reporting.Rdl.OneFileStreamGen(filepath, true);
-await fyiReport.RunGetData(null);
-await fyiReport.RunRender(ofs, Majorsilence.Reporting.Rdl.OutputPresentationType.PDF);
+await report.RunGetData(null);
+await report.RunRender(ofs, Majorsilence.Reporting.Rdl.OutputPresentationType.PDF);
 ```
 
 ## Programmatic manual report
@@ -286,9 +292,9 @@ var report = new Majorsilence.Reporting.RdlCreator.Report
  };
 
 var create = new Majorsilence.Reporting.RdlCreator.Create();
-var fyiReport = await create.GenerateRdl(report);
+var generatedReport = await create.GenerateRdl(report);
 using var ms = new Majorsilence.Reporting.Rdl.MemoryStreamGen();
-await fyiReport.RunGetData(null);
-await fyiReport.RunRender(ms, Majorsilence.Reporting.Rdl.OutputPresentationType.PDF);
+await generatedReport.RunGetData(null);
+await generatedReport.RunRender(ms, Majorsilence.Reporting.Rdl.OutputPresentationType.PDF);
 var pdfStream = ms.GetStream();
 ```

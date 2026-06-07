@@ -26,7 +26,7 @@ namespace NoGuiExample
             // One time per app instance
             RdlEngineConfig.RdlEngineConfigInit();
 
-            var rpt = GetReport(new Uri(@"C:\The\Report\Directory\SimpleTest1.rdl"));
+            var rpt = await GetReport(new Uri(@"C:\The\Report\Directory\SimpleTest1.rdl"));
             await SaveReport(@"C:\The\Report\Directory\simpletest1.pdf", rpt);
         }
         private static async Task SaveReport(string savePath, Report rpt)
@@ -38,7 +38,7 @@ namespace NoGuiExample
 
         private static async Task<Report> GetReport(Uri sourcefile)
         {
-            var reportSource = System.IO.File.ReadAllText(sourcefile.AbsolutePath);
+            var reportSource = await System.IO.File.ReadAllTextAsync(sourcefile.AbsolutePath);
             var rdlp = new RDLParser(reportSource);
             var r = await rdlp.Parse();
 

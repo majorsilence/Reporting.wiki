@@ -27,39 +27,54 @@ These instructions will add a new report parameter called ConnectionString that 
       * Click OK
     * If satisfied with the connection string click OK
 
-## version 5
-# C-sharp app Connection String
+## Version 5 — C# Connection String
+
 ```c#
 using System.Windows.Forms;
+using Majorsilence.Reporting.Rdl;
+using Majorsilence.Reporting.RdlViewer;
+
+class ReportForm : Form
+{
+    private readonly RdlViewer _rdlView;
+
+    public ReportForm()
+    {
+        Height = 600;
+        Width = 800;
+        _rdlView = new RdlViewer();
+        _rdlView.Dock = DockStyle.Fill;
+        Controls.Add(_rdlView);
+        Load += async (s, e) => await LoadReportAsync();
+    }
+
+    private async Task LoadReportAsync()
+    {
+        await _rdlView.SetSourceFile(new Uri(@"\path\to\your\report_with_dynamic_connection_string.rdl"));
+        _rdlView.Parameters += string.Format("ConnectionString={0}", "The Connection String Goes Here");
+        await _rdlView.Rebuild();
+    }
+}
 
 class Program
 {
     [STAThread]
     static void Main()
     {
-        var frm = new System.Windows.Forms.Form();
-        frm.Height = 600;
-        frm.Width = 800;
+        // One time per app instance
+        RdlEngineConfig.RdlEngineConfigInit();
 
-        var rdlView = new Majorsilence.Reporting.RdlViewer.RdlViewer();
-        await rdlView.SetSourceFile(new Uri(@"\path\to\your\report_with_dynamic_connection_string.rdl"));
-        rdlView.Parameters += string.Format("ConnectionString={0}", "The Connection String Goes Here");
-        await rdlView.Rebuild();
-
-        rdlView.Dock = DockStyle.Fill;
-        frm.Controls.Add(rdlView);
-
-        Application.Run(frm);
+        Application.EnableVisualStyles();
+        Application.SetCompatibleTextRenderingDefault(false);
+        Application.Run(new ReportForm());
     }
 }
-
 ```
 
-## version 4
-# C-sharp app Connection String
+## Version 4 (Legacy — .NET Framework / net48) — C# Connection String
+
 ```c#
 using System.Windows.Forms;
-using fyiReporting;
 using fyiReporting.RDL;
 using fyiReporting.RdlViewer;
 
@@ -83,7 +98,6 @@ class Program
         Application.Run(frm);
     }
 }
-
 ```
 
 ## Visual Instructions

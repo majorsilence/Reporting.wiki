@@ -1,36 +1,37 @@
-The Majorsilence Reporting designer control can be used from a windows forms or wpf application.
-
-Make sure to add references to
-* Majorsilence.Reporting.ReportDesigner
+The Majorsilence Reporting designer control can be used from a Windows Forms or WPF application (Windows-only).
 
 ```powershell
 dotnet add package Majorsilence.Reporting.ReportDesigner
 ```
 
-If you are adding to a WPF application also make sure you add references to
+If you are adding to a WPF application also add references to:
 * System.Windows.Forms
 * WindowsFormsIntegration
 
-One last note, as with any project make sure RdlEngineConfig.xml is copied to your bin directory and the correct path to the data providers dll is set. See [Database Providers Howto](https://github.com/majorsilence/My-FyiReporting/wiki/Database-Providers-Howto).
+Call `RdlEngineConfig.RdlEngineConfigInit()` once at application startup before using any reporting controls. See [Database Providers Howto](https://github.com/majorsilence/My-FyiReporting/wiki/Database-Providers-Howto).
 
-See https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleDesignerControl for a fully working winform and WPF example.
+See https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleDesignerControl for a fully working WinForms and WPF example.
 
-# C# winform example
+# C# WinForms example
 ```c#
-        [STAThread]
-        static void Main()
-        {
-            Application.EnableVisualStyles();
-            Application.SetCompatibleTextRenderingDefault(false);
-            Form frm = new Form();
-            var ctl = new Majorsilence.Reporting.RdlDesign.RdlUserControl();
-            ctl.OpenFile(@"The path to the rdl file.rdl");
-            ctl.Dock = DockStyle.Fill;
-            frm.Controls.Add(ctl);
+using Majorsilence.Reporting.Rdl;
 
-            Application.Run(frm);
+[STAThread]
+static void Main()
+{
+    // One time per app instance
+    RdlEngineConfig.RdlEngineConfigInit();
 
-        }
+    Application.EnableVisualStyles();
+    Application.SetCompatibleTextRenderingDefault(false);
+    Form frm = new Form();
+    var ctl = new Majorsilence.Reporting.RdlDesign.RdlUserControl();
+    ctl.OpenFile(@"The path to the rdl file.rdl");
+    ctl.Dock = DockStyle.Fill;
+    frm.Controls.Add(ctl);
+
+    Application.Run(frm);
+}
 ```
 
 # C# WPF Example

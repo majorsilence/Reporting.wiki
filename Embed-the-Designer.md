@@ -2,12 +2,12 @@
 dotnet add package Majorsilence.Reporting.ReportDesigner
 ```
 
-In your project add a new reference to __RdlDesigner.exe__.  Once that is done you can use the designer in your program.
+The designer can be embedded in your own application using the `RdlDesigner` class. The designer is Windows-only.
 
-# Simple Usage C# #
+# Simple Usage C\# #
 
 ```c#
-var designer = new fyiReporting.RdlDesign.RdlDesigner("myFyiChannel", false);
+var designer = new Majorsilence.Reporting.RdlDesign.RdlDesigner("myChannel", false);
 designer.Show();
 designer.OpenFile(@"Path\to\a\report.rdl");
 
@@ -17,53 +17,63 @@ designer.Icon = a;
 ```
 
 ## NOTE 1
-You can open multiple reports with one designer by calling the OpenFile function on multiple reports.
+You can open multiple reports with one designer by calling `OpenFile` on multiple files.
+
 ```c#
-fyiReporting.RdlDesign.RdlDesigner designer = new fyiReporting.RdlDesign.RdlDesigner("myFyiChannel", false);
+var designer = new Majorsilence.Reporting.RdlDesign.RdlDesigner("myChannel", false);
 designer.Show();
 
 designer.OpenFile(@"SimpleTest1.rdl");
 designer.OpenFile(@"SimpleTest2.rdl");
 designer.OpenFile(@"SimpleTest3.rdl");
-
 ```
 
-# Track file saves - C# #
+# Track file saves - C\# #
+
 ```c#
-var designer = new fyiReporting.RdlDesign.RdlDesigner("myFyiChannel", false);
+var designer = new Majorsilence.Reporting.RdlDesign.RdlDesigner("myChannel", false);
 designer.Show();
 designer.OpenFile(@"Path\to\a\report.rdl");
 
-designer.SavedFileEvent += new fyiReporting.RdlDesign.RdlDesignerSavedFileEventHandler(designer_SavedFileEvent);
+designer.SavedFileEvent += new Majorsilence.Reporting.RdlDesign.RdlDesignerSavedFileEventHandler(designer_SavedFileEvent);
 
-void designer_SavedFileEvent(object sender, fyiReporting.RdlDesign.RdlDesignerSavedFileEvent e)
+void designer_SavedFileEvent(object sender, Majorsilence.Reporting.RdlDesign.RdlDesignerSavedFileEvent e)
 {
     System.Console.WriteLine(e.FilePath.AbsolutePath);
 }
 ```
 
-# Create a new report - C# #
+# Create a new report - C\# #
+
 ```c#
-var dlgDB = new fyiReporting.RdlDesign.DialogDatabase(this)
+var dlgDB = new Majorsilence.Reporting.RdlDesign.DialogDatabase(this);
 dlgDB.SetConnection("The Connection String", false, DialogDatabase.ConnectionType.SQLITE);
 dlgDB.ShowDialog();
 if (dlgDB.DialogResult == DialogResult.OK)
 {
     string rdl = dlgDB.ResultReport;
-    System.IO.File.WriteAllText("Path\to\new\report.rdl", dlgDB.ResultReport);
+    System.IO.File.WriteAllText(@"Path\to\new\report.rdl", dlgDB.ResultReport);
 }
-
 ```
 
 # Simple Usage VB.NET
+
 ```vb
-Dim designer As New fyiReporting.RdlDesign.RdlDesigner("myFyiChannel", false)
-designer.Show() 
+Dim designer As New Majorsilence.Reporting.RdlDesign.RdlDesigner("myChannel", False)
+designer.Show()
 designer.OpenFile("Path\to\a\report.rdl")
 
 designer.Text = "Test Window"
-Dim a As New System.Drawing.Icon(@"Path\to\yourIcon.ico")
+Dim a As New System.Drawing.Icon("Path\to\yourIcon.ico")
 designer.Icon = a
 ```
 
-At the time of this writing that is all that is supported when using the designer.  More methods, properties, and events will be added to make it easier to work with in the future.
+---
+
+## Version 4 (Legacy — .NET Framework / net48)
+
+```c#
+var designer = new fyiReporting.RdlDesign.RdlDesigner("myFyiChannel", false);
+designer.Show();
+designer.OpenFile(@"Path\to\a\report.rdl");
+```

@@ -2,29 +2,64 @@
 dotnet add package Majorsilence.Reporting.LibRdlWpfViewer
 ```
 
-My-FyiReporting includes a WPF report viewer.  To use follow the instructions below.
+Majorsilence Reporting includes a WPF report viewer. Call `RdlEngineConfig.RdlEngineConfigInit()` once at application startup, then use `SetSourceFile` and `Rebuild` (both async) to load the report.
 
-First add DataProviders.dll, RdlCri.dll, RdlEngine.dll, RdlViewer.dll, and LibRdlWpfViewer.dll as references to your project. Next make sure RdlEngineConfig.xml is part of your project. Set build action to "None" and Copy to output directory to "Copy if newer". Make sure that in RdlEngineConfig.xml that the data provider you are using has the correct CodeModule path.
+```c#
+using Majorsilence.Reporting.Rdl;
 
-If you are using something other then Microsoft sql as a database you may need to enter a path to the assemblies. For example if you are using SQLite make sure that the path to the System.Data.Sqlite.dll is set. If System.Data.Sqlite.dll is going to be in the same directory as your application you are fine.
+class ReportWindow : System.Windows.Window
+{
+    public ReportWindow()
+    {
+        Height = 600;
+        Width = 800;
+        Loaded += async (s, e) => await LoadReportAsync();
+    }
+
+    private async Task LoadReportAsync()
+    {
+        var rdlView = new Majorsilence.Reporting.LibRdlWpfViewer.RdlWpfViewer();
+        await rdlView.SetSourceFile(new Uri(@"Path\to\your\report.rdl"));
+        await rdlView.Rebuild();
+        Content = rdlView;
+    }
+}
+
+class Program
+{
+    [STAThread]
+    static void Main()
+    {
+        // One time per app instance
+        RdlEngineConfig.RdlEngineConfigInit();
+
+        var app = new System.Windows.Application();
+        app.Run(new ReportWindow());
+    }
+}
+```
+
+---
+
+## Version 4 (Legacy — .NET Framework / net48)
 
 ```c#
 class Program
 {
-	[STAThread]
-	static void Main()
-	{
-		System.Windows.Window frm = new System.Windows.Window();
-		frm.Height = 600;
-		frm.Width = 800;
+    [STAThread]
+    static void Main()
+    {
+        System.Windows.Window frm = new System.Windows.Window();
+        frm.Height = 600;
+        frm.Width = 800;
 
-		LibRdlWpfViewer.RdlWpfViewer rdlView = new LibRdlWpfViewer.RdlWpfViewer();
-		rdlView.SourceFile = new Uri(@"Path\to\your\report.rdl");
-		rdlView.Rebuild();
+        LibRdlWpfViewer.RdlWpfViewer rdlView = new LibRdlWpfViewer.RdlWpfViewer();
+        rdlView.SourceFile = new Uri(@"Path\to\your\report.rdl");
+        rdlView.Rebuild();
 
-		frm.Content = rdlView;
-		System.Windows.Application app = new System.Windows.Application();
-		app.Run(frm);
-	}
+        frm.Content = rdlView;
+        System.Windows.Application app = new System.Windows.Application();
+        app.Run(frm);
+    }
 }
 ```

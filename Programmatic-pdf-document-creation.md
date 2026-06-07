@@ -1,7 +1,13 @@
-Programmatic pdf document creation requires [Majorsilence.Reporting.RdlCreator](https://www.nuget.org/packages/Majorsilence.Reporting.RdlCreator) / [Majorsilence.Reporting.RdlCreator.SkiaSharp](https://www.nuget.org/packages/Majorsilence.Reporting.RdlCreator.SkiaSharp) 5.0.4-alpha or newer.
+Programmatic pdf document creation requires [Majorsilence.Reporting.RdlCreator](https://www.nuget.org/packages/Majorsilence.Reporting.RdlCreator) / [Majorsilence.Reporting.RdlCreator.SkiaSharp](https://www.nuget.org/packages/Majorsilence.Reporting.RdlCreator.SkiaSharp) 5.0.4 or newer.
 
+Windows:
 ```xml
 <PackageReference Include="Majorsilence.Reporting.RdlCreator" />
+```
+
+Linux/macOS (SkiaSharp backend):
+```xml
+<PackageReference Include="Majorsilence.Reporting.RdlCreator.SkiaSharp" />
 ```
 
 The internal implementation is a combination of rdl and [iTextSharp.LGPLv2.Core](https://github.com/VahidN/iTextSharp.LGPLv2.Core).
