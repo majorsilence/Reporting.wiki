@@ -35,6 +35,7 @@ await report.RunRender(ofs, OutputPresentationType.PDF);
 * [All output formats — PDF, Excel, CSV, HTML, RTF, TIFF](https://github.com/majorsilence/Reporting/wiki/Output-Formats)
 * [Downloads and NuGet packages](https://github.com/majorsilence/Reporting/wiki/Downloads)
 * [Migrating from v4? See the migration guide](https://github.com/majorsilence/Reporting/wiki/Migration-to-v5)
+* **New here?** See [Getting Started — Choose Your Path](https://github.com/majorsilence/Reporting/wiki/Getting-Started)
 
 
 # Data Sources
@@ -43,6 +44,7 @@ await report.RunRender(ofs, OutputPresentationType.PDF);
     * [JSON Data Provider](https://github.com/majorsilence/Reporting/wiki/Json-Data-Provider)
     * [PostgreSQL](https://github.com/majorsilence/Reporting/wiki/PostgreSQL-Connection)
     * [Microsoft SQL Server](https://github.com/majorsilence/Reporting/wiki/SQL-Server-Connection)
+    * [MySQL](https://github.com/majorsilence/Reporting/wiki/MySQL-Connection)
     * [OLEDB and Microsoft Access](https://github.com/majorsilence/Reporting/wiki/OLEDB-and-Microsoft-Access) *(Windows only)*
     * [Microsoft SQL Compact Edition](https://github.com/majorsilence/Reporting/wiki/Microsoft-SQL-Compact-Edition-Connections) *(legacy v4 only)*
 
@@ -104,8 +106,10 @@ await report.RunRender(ofs, OutputPresentationType.PDF);
 
 # Advanced
 
+* [Advanced Data Sources and Output Targets](https://github.com/majorsilence/Reporting/wiki/Advanced-Data-Sources) — loading RDL from databases/memory, reusing connections, custom IStreamGen targets
 * [Programmatic Report Creation (code-first)](https://github.com/majorsilence/Reporting/wiki/Programmatic-report-creation)
 * [Programmatic PDF Document Creation](https://github.com/majorsilence/Reporting/wiki/Programmatic-pdf-document-creation)
+* [Web Designer](https://github.com/majorsilence/Reporting/wiki/Web-Designer)
 * [Docker Deployment](https://github.com/majorsilence/Reporting/wiki/Docker-Deployment)
 * [Linux — Fonts and SkiaSharp setup](https://github.com/majorsilence/Reporting/wiki/Linux-Fonts-and-SkiaSharp)
 * [Localization](https://github.com/majorsilence/Reporting/wiki/Localization)

@@ -107,6 +107,32 @@ private async void Window_Loaded(object sender, RoutedEventArgs e)
 }
 ```
 
+## Alternative parameter formats for viewers
+
+Beyond the ampersand string, `RdlViewer` accepts two other formats:
+
+### IDictionary
+
+```c#
+_rdlView.SetReportParameters(new Dictionary<string, string>
+{
+    { "StartDate",  "2024-01-01" },
+    { "EndDate",    "2024-12-31" },
+    { "CustomerId", "42" }
+});
+await _rdlView.Rebuild();
+```
+
+### JSON
+
+```c#
+_rdlView.SetReportParametersAsJson(
+    """{"StartDate":"2024-01-01","EndDate":"2024-12-31","CustomerId":"42"}""");
+await _rdlView.Rebuild();
+```
+
+All three formats (`Parameters +=`, `SetReportParameters`, `SetReportParametersAsJson`) are interchangeable — use whichever fits your calling code best.
+
 ## Passing parameters via RdlCmd
 
 Use the `-p:Name=Value` flag, repeating it for each parameter:

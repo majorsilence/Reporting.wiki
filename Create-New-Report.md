@@ -1,4 +1,4 @@
-# 0001 Create New Report
+# Create New Report
 Find RdlDesigner in your start menu or in the folder you downloaded it into.  Run **RdlDesigner.exe** and click the New Report button _(or top menu bar option File..New Report)_ for the "New Report from Database" wizard...
 
 ![New Report Button](images/fyi-0001-new-report-button.png)

@@ -1,4 +1,4 @@
-This code demonstrates the basics of loading a report with no GUI and exporting to various file formats.
+This page covers server-side report export: loading a report, running its data query, and writing output to a file or memory stream.
 
 For the full list of supported output types see [Output Formats](https://github.com/majorsilence/Reporting/wiki/Output-Formats). For streaming output to an HTTP response without writing to disk see [Streaming PDF — ASP.NET Core](https://github.com/majorsilence/Reporting/wiki/Streaming-PDF-ASP-NET-Core).
 
@@ -107,7 +107,46 @@ await report.RunRender(html, OutputPresentationType.HTML);
 using var rtf = new OneFileStreamGen(@"C:\output\report.rtf", true);
 await report.RunRender(rtf, OutputPresentationType.RTF);
 
-// Multi-page TIFF
+// Multi-page TIFF (colour)
 using var tif = new OneFileStreamGen(@"C:\output\report.tif", true);
 await report.RunRender(tif, OutputPresentationType.TIF);
+
+// Multi-page TIFF (black and white)
+using var tifBw = new OneFileStreamGen(@"C:\output\report-bw.tif", true);
+await report.RunRender(tifBw, OutputPresentationType.TIFBW);
 ```
+
+## Export to multiple formats from one data query
+
+`BuildPages()` separates the data query from the rendering step. Call it once to run the query and lay out all pages, then render to as many output formats as you need from the same in-memory pages — no repeated database round-trips.
+
+```c#
+using Majorsilence.Reporting.Rdl;
+
+RdlEngineConfig.RdlEngineConfigInit();
+
+var rdlp = new RDLParser(await File.ReadAllTextAsync(@"C:\reports\report.rdl"))
+{
+    Folder = @"C:\reports"
+};
+using var report = await rdlp.Parse();
+await report.RunGetData(null);      // query the database once
+
+// Build the page layout — this is the expensive step
+var pages = await report.BuildPages();
+
+// Render to multiple formats from the cached pages — no extra DB calls
+var pdfSg = new OneFileStreamGen(@"C:\output\report.pdf", true);
+await report.RunRenderPdf(pdfSg, pages);
+
+var tifSg = new OneFileStreamGen(@"C:\output\report.tif", true);
+await report.RunRenderTif(tifSg, pages, bColor: true);   // true = colour
+
+var tifBwSg = new OneFileStreamGen(@"C:\output\report-bw.tif", true);
+await report.RunRenderTif(tifBwSg, pages, bColor: false); // false = B&W
+```
+
+This pattern is most valuable when:
+- Generating PDF + Excel + HTML in the same request (e.g. an API that returns all three)
+- The dataset query is slow and you want to avoid running it multiple times
+- You need both colour and black-and-white TIFF variants

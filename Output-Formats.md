@@ -61,6 +61,25 @@ using var csv = new OneFileStreamGen("report.csv", true);
 await report.RunRender(csv, OutputPresentationType.CSV);
 ```
 
+## HTML output — accessing CSS and JavaScript
+
+After rendering to HTML, the `Report` object exposes the CSS and JavaScript needed to embed the output fragment into a larger page:
+
+```c#
+using var ms = new MemoryStreamGen();
+await report.RunRender(ms, OutputPresentationType.HTML);
+
+string htmlFragment = ms.GetText();
+string css          = report.CSS;        // stylesheet for this report
+string javascript   = report.JavaScript; // JS for interactive elements
+```
+
+To embed multiple reports on the same page, use the prefix overload to generate unique CSS class names:
+
+```c#
+await report.RunRender(ms, OutputPresentationType.HTML, "report1_");
+```
+
 ## Stream generators
 
 Two built-in `IStreamGen` implementations are available:
@@ -69,3 +88,38 @@ Two built-in `IStreamGen` implementations are available:
 |-------|---------|
 | `OneFileStreamGen(path, overwrite)` | Write directly to a file on disk. |
 | `MemoryStreamGen()` | Buffer in memory — for HTTP streaming, in-process use. Call `GetStream()` to access the result. See [Streaming PDF — ASP.NET Core](https://github.com/majorsilence/Reporting/wiki/Streaming-PDF-ASP-NET-Core). |
+
+## Custom output targets — IStreamGen
+
+Both built-in classes implement `IStreamGen`. You can implement the interface yourself to stream output to any target — Azure Blob Storage, Amazon S3, a network socket, or a custom pipeline — without writing to disk or holding the full output in memory.
+
+```c#
+public class AzureBlobStreamGen : IStreamGen, IDisposable
+{
+    private readonly MemoryStream _buffer = new();
+
+    public Stream GetStream() => _buffer;
+    public TextWriter GetTextWriter() => new StreamWriter(_buffer);
+    public Stream GetIOStream(out string relativeName, string extension)
+    {
+        relativeName = $"resource{extension}";
+        return _buffer;
+    }
+    public void CloseMainStream() { }
+
+    public async Task UploadAsync(BlobClient blob)
+    {
+        _buffer.Position = 0;
+        await blob.UploadAsync(_buffer, overwrite: true);
+    }
+
+    public void Dispose() => _buffer.Dispose();
+}
+
+// Usage
+using var sg = new AzureBlobStreamGen();
+await report.RunRender(sg, OutputPresentationType.PDF);
+await sg.UploadAsync(blobClient);
+```
+
+See [Advanced Data Sources and Output Targets](https://github.com/majorsilence/Reporting/wiki/Advanced-Data-Sources) for more patterns.
