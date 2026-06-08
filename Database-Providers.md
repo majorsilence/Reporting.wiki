@@ -26,20 +26,20 @@ RdlEngineConfig.RdlEngineConfigInit(
 
 # Default Supported Data Providers
 
-- [Microsoft.Data.SqlClient](https://github.com/majorsilence/My-FyiReporting/wiki/SQL-Server-Connection)
+- [Microsoft.Data.SqlClient](https://github.com/majorsilence/Reporting/wiki/SQL-Server-Connection)
 - Microsoft.Data.Sqlite
-- [PostgreSQL](https://github.com/majorsilence/My-FyiReporting/wiki/PostgreSQL-Connection)
+- [PostgreSQL](https://github.com/majorsilence/Reporting/wiki/PostgreSQL-Connection)
 - ODBC
 - Firebird.NET 2.0
 - XML
 - WebService
 - Text
-- [Json](https://github.com/majorsilence/My-FyiReporting/wiki/Json-Data-Provider)
+- [Json](https://github.com/majorsilence/Reporting/wiki/Json-Data-Provider)
 - FileDirectory
 
 ## Windows only Data Providers
 
-- [OLEDB](https://github.com/majorsilence/My-FyiReporting/wiki/OLEDB-and-Microsoft-Access)
+- [OLEDB](https://github.com/majorsilence/Reporting/wiki/OLEDB-and-Microsoft-Access)
 
 # Custom Data Provider Configuration
 

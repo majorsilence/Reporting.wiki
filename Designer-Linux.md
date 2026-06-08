@@ -2,7 +2,7 @@
 
 The RdlDesigner is a WinForms application that requires Windows. On Linux it can be run under **Wine** with the .NET Desktop Runtime installed inside the Wine prefix.
 
-> For cross-platform report viewing and server-side export, no Wine is needed — the core engine and the [Avalonia viewer](https://github.com/majorsilence/My-FyiReporting/wiki/Avalonia-Viewer) run natively on Linux. Wine is only required if you need the visual designer on a Linux desktop.
+> For cross-platform report viewing and server-side export, no Wine is needed — the core engine and the [Avalonia viewer](https://github.com/majorsilence/Reporting/wiki/Avalonia-Viewer) run natively on Linux. Wine is only required if you need the visual designer on a Linux desktop.
 
 ## Setup
 
@@ -56,5 +56,5 @@ The RdlDesigner is a WinForms application that requires Windows. On Linux it can
 ## Alternatives
 
 - Use a Windows VM or CI runner for designer work and commit the `.rdl` files to source control.
-- Use the [Avalonia viewer](https://github.com/majorsilence/My-FyiReporting/wiki/Avalonia-Viewer) on Linux for viewing and testing reports generated on Windows.
+- Use the [Avalonia viewer](https://github.com/majorsilence/Reporting/wiki/Avalonia-Viewer) on Linux for viewing and testing reports generated on Windows.
 - RDL files are plain XML — lightweight edits (connection strings, query text, labels) can be made in any text editor.

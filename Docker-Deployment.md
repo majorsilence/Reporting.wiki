@@ -122,7 +122,7 @@ await report.RunRender(ms, OutputPresentationType.PDF);
 var pdf = ((MemoryStream)ms.GetStream()).ToArray();
 ```
 
-See [Streaming PDF in ASP.NET Core](https://github.com/majorsilence/My-FyiReporting/wiki/Streaming-PDF-ASP-NET-Core) for the full HTTP response pattern.
+See [Streaming PDF in ASP.NET Core](https://github.com/majorsilence/Reporting/wiki/Streaming-PDF-ASP-NET-Core) for the full HTTP response pattern.
 
 ## Environment variables
 
@@ -145,4 +145,4 @@ var reportsPath = Environment.GetEnvironmentVariable("REPORTS_PATH") ?? "/report
 | `Unable to load shared library 'libfontconfig'` | fontconfig missing | Install `fontconfig` (Debian) or `fontconfig` (Alpine) |
 | Fonts present but wrong glyph rendering | Font substitution | Install the exact font the report was designed with |
 
-See [Linux — Fonts and SkiaSharp setup](https://github.com/majorsilence/My-FyiReporting/wiki/Linux-Fonts-and-SkiaSharp) for font installation details outside Docker.
+See [Linux — Fonts and SkiaSharp setup](https://github.com/majorsilence/Reporting/wiki/Linux-Fonts-and-SkiaSharp) for font installation details outside Docker.

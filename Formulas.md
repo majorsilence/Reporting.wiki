@@ -109,7 +109,7 @@ Pass a dataset or group name as the second argument to aggregate across a differ
 =Sum({Amount}, "CategoryGroup")     ' sum over a named group
 ```
 
-See [Grouping and Aggregates](https://github.com/majorsilence/My-FyiReporting/wiki/Grouping-and-Aggregates) for how scopes are defined.
+See [Grouping and Aggregates](https://github.com/majorsilence/Reporting/wiki/Grouping-and-Aggregates) for how scopes are defined.
 
 ## Combining expressions
 
@@ -134,7 +134,7 @@ Any VB.NET operator or string method works inside expressions:
 ## Where expressions appear
 
 - **Value** property of a Textbox — the cell's content
-- **Color / BackgroundColor** — for conditional formatting (see [Conditional Formatting](https://github.com/majorsilence/My-FyiReporting/wiki/Conditional-Formatting))
+- **Color / BackgroundColor** — for conditional formatting (see [Conditional Formatting](https://github.com/majorsilence/Reporting/wiki/Conditional-Formatting))
 - **Visibility/Hidden** — `=IIf({IsAdmin}, False, True)` to show/hide items
 - **SortExpression** — control sort order in tables
 - **Label** of a chart axis or series

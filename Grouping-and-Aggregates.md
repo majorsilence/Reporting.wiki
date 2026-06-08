@@ -116,4 +116,4 @@ To exclude groups based on a condition, set a **Filter** on the group in the Gro
 | Category row count (footer) | `=Count({OrderId}) & " orders"` |
 | Grand total (table footer) | `="Grand total: " & Format(Sum({LineTotal}, "SalesDataSet"), "C2")` |
 
-See also [Expressions and Formulas](https://github.com/majorsilence/My-FyiReporting/wiki/Formulas) for the full function reference.
+See also [Expressions and Formulas](https://github.com/majorsilence/Reporting/wiki/Formulas) for the full function reference.

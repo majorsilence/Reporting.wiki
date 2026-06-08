@@ -118,4 +118,4 @@ Or use a formatted representation:
 - Named colours (`LightGreen`, `Coral`, `SteelBlue`) are generally more readable in expressions than hex codes.
 - Test conditional formatting in the **Preview** tab to see realistic data before exporting.
 
-See also [Expressions and Formulas](https://github.com/majorsilence/My-FyiReporting/wiki/Formulas) for the full expression reference.
+See also [Expressions and Formulas](https://github.com/majorsilence/Reporting/wiki/Formulas) for the full expression reference.

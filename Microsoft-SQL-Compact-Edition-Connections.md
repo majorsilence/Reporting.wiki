@@ -1,4 +1,4 @@
-> **Legacy — v4 / .NET Framework only.** SQL Server Compact Edition is not supported in v5. For current SQL Server connectivity see [SQL Server Connection](https://github.com/majorsilence/My-FyiReporting/wiki/SQL-Server-Connection).
+> **Legacy — v4 / .NET Framework only.** SQL Server Compact Edition is not supported in v5. For current SQL Server connectivity see [SQL Server Connection](https://github.com/majorsilence/Reporting/wiki/SQL-Server-Connection).
 
 How to connect to MS SQL Server Compact Edition in the "New Report from Database" wizard, on the Connection tab.
 
@@ -10,4 +10,4 @@ Data Source=C:\ThePathToYour\Database.sdf;Persist Security Info=False;
 ```
 ![Microsoft SQL Compact Edition Connection](images/sqlce-connection.png)
 
-Note that this requires the [SQLce data provider](https://github.com/majorsilence/My-FyiReporting/wiki/Database-Providers) exists in the [RdlEngineConfig.xml](https://github.com/majorsilence/My-FyiReporting/wiki/Database-Providers) file.
+Note that this requires the [SQLce data provider](https://github.com/majorsilence/Reporting/wiki/Database-Providers) exists in the [RdlEngineConfig.xml](https://github.com/majorsilence/Reporting/wiki/Database-Providers) file.

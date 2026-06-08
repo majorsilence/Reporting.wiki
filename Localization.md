@@ -23,15 +23,15 @@ The designer uses resource files (`.resx`) for UI strings. To add a new language
 1. Copy the existing English `.resx` files in the `RdlDesign` project.
 2. Name the copies with the appropriate culture suffix — e.g. `strings.de.resx` for German.
 3. Translate the string values.
-4. Submit a pull request. See [Contribute](https://github.com/majorsilence/My-FyiReporting/wiki/Contribute) for the development setup.
+4. Submit a pull request. See [Contribute](https://github.com/majorsilence/Reporting/wiki/Contribute) for the development setup.
 
 ## Report content
 
-Report field values, parameter labels, and header/footer text are data-driven — localization of the report content itself is handled by your application and data layer, not by the reporting engine. Use [Report Parameters](https://github.com/majorsilence/My-FyiReporting/wiki/Report-Parameters) or dataset queries to supply translated text at run time.
+Report field values, parameter labels, and header/footer text are data-driven — localization of the report content itself is handled by your application and data layer, not by the reporting engine. Use [Report Parameters](https://github.com/majorsilence/Reporting/wiki/Report-Parameters) or dataset queries to supply translated text at run time.
 
 ## Number and date formatting
 
-Format report values using .NET format strings in [expressions](https://github.com/majorsilence/My-FyiReporting/wiki/Formulas):
+Format report values using .NET format strings in [expressions](https://github.com/majorsilence/Reporting/wiki/Formulas):
 
 ```vb
 =Format({Amount}, "C2")             ' uses the report's culture setting

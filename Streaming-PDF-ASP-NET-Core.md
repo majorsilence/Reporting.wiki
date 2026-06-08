@@ -62,7 +62,7 @@ public async Task<IActionResult> GetReportPdf()
 
 ## Stream other formats
 
-Change the `OutputPresentationType` value and MIME type to produce different formats. See [Output Formats](https://github.com/majorsilence/My-FyiReporting/wiki/Output-Formats) for the full list.
+Change the `OutputPresentationType` value and MIME type to produce different formats. See [Output Formats](https://github.com/majorsilence/Reporting/wiki/Output-Formats) for the full list.
 
 ```c#
 // Excel
@@ -136,4 +136,4 @@ return File(pdf, "application/pdf", "report.pdf");
 
 ## Using the RdlAsp.Mvc package
 
-For a higher-level route-based approach that lists and serves reports from a folder, see [ASP.NET Core MVC](https://github.com/majorsilence/My-FyiReporting/wiki/ASP-NET-Core-MVC).
+For a higher-level route-based approach that lists and serves reports from a folder, see [ASP.NET Core MVC](https://github.com/majorsilence/Reporting/wiki/ASP-NET-Core-MVC).

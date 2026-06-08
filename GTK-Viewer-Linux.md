@@ -48,7 +48,7 @@ public class GtkRdlViewerExample
 
 ## Font requirements on Linux
 
-SkiaSharp requires fonts to be installed on the host. See [Linux — PDF export and Fonts](https://github.com/majorsilence/My-FyiReporting/wiki/Linux-Fonts-and-SkiaSharp).
+SkiaSharp requires fonts to be installed on the host. See [Linux — PDF export and Fonts](https://github.com/majorsilence/Reporting/wiki/Linux-Fonts-and-SkiaSharp).
 
 ```bash
 sudo apt-get install -y fonts-liberation fontconfig

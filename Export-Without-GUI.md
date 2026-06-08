@@ -1,6 +1,6 @@
 This code demonstrates the basics of loading a report with no GUI and exporting to various file formats.
 
-For the full list of supported output types see [Output Formats](https://github.com/majorsilence/My-FyiReporting/wiki/Output-Formats). For streaming output to an HTTP response without writing to disk see [Streaming PDF — ASP.NET Core](https://github.com/majorsilence/My-FyiReporting/wiki/Streaming-PDF-ASP-NET-Core).
+For the full list of supported output types see [Output Formats](https://github.com/majorsilence/Reporting/wiki/Output-Formats). For streaming output to an HTTP response without writing to disk see [Streaming PDF — ASP.NET Core](https://github.com/majorsilence/Reporting/wiki/Streaming-PDF-ASP-NET-Core).
 
 ## Export to PDF
 

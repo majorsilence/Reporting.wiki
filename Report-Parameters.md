@@ -38,7 +38,7 @@ Inside report item expressions use the shorthand or the full syntax:
 ="Orders for customer " & {?CustomerName}
 ```
 
-See [Expressions and Formulas](https://github.com/majorsilence/My-FyiReporting/wiki/Formulas) for the full expression reference.
+See [Expressions and Formulas](https://github.com/majorsilence/Reporting/wiki/Formulas) for the full expression reference.
 
 ## Passing parameters from code — no GUI export
 
@@ -118,7 +118,7 @@ RdlCmd -f "orders.rdl" -o "orders.pdf" -t pdf \
        -p:CustomerId=42
 ```
 
-See [Using RdlCmd](https://github.com/majorsilence/My-FyiReporting/wiki/Using-RdlCmd) for the full flag reference.
+See [Using RdlCmd](https://github.com/majorsilence/Reporting/wiki/Using-RdlCmd) for the full flag reference.
 
 ## Multi-value parameters
 

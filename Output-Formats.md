@@ -68,4 +68,4 @@ Two built-in `IStreamGen` implementations are available:
 | Class | Use for |
 |-------|---------|
 | `OneFileStreamGen(path, overwrite)` | Write directly to a file on disk. |
-| `MemoryStreamGen()` | Buffer in memory — for HTTP streaming, in-process use. Call `GetStream()` to access the result. See [Streaming PDF — ASP.NET Core](https://github.com/majorsilence/My-FyiReporting/wiki/Streaming-PDF-ASP-NET-Core). |
+| `MemoryStreamGen()` | Buffer in memory — for HTTP streaming, in-process use. Call `GetStream()` to access the result. See [Streaming PDF — ASP.NET Core](https://github.com/majorsilence/Reporting/wiki/Streaming-PDF-ASP-NET-Core). |

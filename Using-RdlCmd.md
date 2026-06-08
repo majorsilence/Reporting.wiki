@@ -4,7 +4,7 @@ RdlCmd is a command-line tool that generates report output files from `.rdl` rep
 
 ## Download
 
-See the [Downloads](https://github.com/majorsilence/My-FyiReporting/wiki/Downloads) page. Self-contained builds require no .NET SDK on the target machine.
+See the [Downloads](https://github.com/majorsilence/Reporting/wiki/Downloads) page. Self-contained builds require no .NET SDK on the target machine.
 
 ## Basic syntax
 
@@ -75,7 +75,7 @@ RdlCmd "/fC:\reports\sales.rdl" "/tpdf" "/oC:\output" "/iC:\images\draft.png?x=1
 
 ## Linux / macOS
 
-RdlCmd runs cross-platform. On Linux, install the required fonts first — see [Linux — PDF export and Fonts](https://github.com/majorsilence/My-FyiReporting/wiki/Linux-Fonts-and-SkiaSharp).
+RdlCmd runs cross-platform. On Linux, install the required fonts first — see [Linux — PDF export and Fonts](https://github.com/majorsilence/Reporting/wiki/Linux-Fonts-and-SkiaSharp).
 
 ```bash
 ./RdlCmd "/f/home/user/reports/sales.rdl" "/tpdf" "/o/home/user/output"
@@ -84,6 +84,6 @@ RdlCmd runs cross-platform. On Linux, install the required fonts first — see [
 ## Calling from other languages
 
 See the dedicated pages:
-- [PHP — Generate Reports](https://github.com/majorsilence/My-FyiReporting/wiki/PHP-Generate-Reports)
-- [Python — Generate Reports](https://github.com/majorsilence/My-FyiReporting/wiki/Python-Generate-Reports)
-- [Ruby — Generate Reports](https://github.com/majorsilence/My-FyiReporting/wiki/Ruby-Generate-Reports)
+- [PHP — Generate Reports](https://github.com/majorsilence/Reporting/wiki/PHP-Generate-Reports)
+- [Python — Generate Reports](https://github.com/majorsilence/Reporting/wiki/Python-Generate-Reports)
+- [Ruby — Generate Reports](https://github.com/majorsilence/Reporting/wiki/Ruby-Generate-Reports)
