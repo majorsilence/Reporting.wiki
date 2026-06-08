@@ -1,7 +1,7 @@
 You can download the python wrapper for RdlCmd from the release page or you can download it from the master branch.
 
-* https://github.com/majorsilence/My-FyiReporting/releases
-* https://github.com/majorsilence/My-FyiReporting/tree/master/LanguageWrappers/python 
+* https://github.com/majorsilence/Reporting/releases
+* https://github.com/majorsilence/Reporting/tree/master/LanguageWrappers/python 
     * Examples of using python are in the Examples folder in the above link.
 
 Tested with python-3.13.2.
@@ -27,7 +27,7 @@ The recommend way to use this code is to copy the report.pyfile into your projec
 The examples demonstrate setup and generating a report.
 
 ## basic example
-Example of calling a [basic report](https://github.com/majorsilence/My-FyiReporting/blob/master/LanguageWrappers/python/Examples/test1.py) and generating the file test1.pdf.
+Example of calling a [basic report](https://github.com/majorsilence/Reporting/blob/master/LanguageWrappers/python/Examples/test1.py) and generating the file test1.pdf.
 
 ```python
 #! /usr/bin/env python

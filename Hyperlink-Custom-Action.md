@@ -2,7 +2,7 @@
 dotnet add package Majorsilence.Reporting.RdlViewer
 ```
 
-See [Sample Hyperlink Custom Action](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleAppHyperLinkCustomAction) example.
+See [Sample Hyperlink Custom Action](https://github.com/majorsilence/Reporting/tree/master/Examples/SampleAppHyperLinkCustomAction) example.
 
 Works in the .NET viewer control.
 

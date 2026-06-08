@@ -12,7 +12,7 @@ url=TestData.json;auth=Basic: PLACEHOLDER
 ```
 
 ```
-url=https://raw.githubusercontent.com/majorsilence/My-FyiReporting/refs/heads/master/RdlCreator.Tests/TestData.json;auth=basic: Placeholder
+url=https://raw.githubusercontent.com/majorsilence/Reporting/refs/heads/master/RdlCreator.Tests/TestData.json;auth=basic: Placeholder
 ```
      
 
@@ -31,7 +31,7 @@ columns=EmployeID,LastName,FirstName,Title
     <DataSource Name="DS1">
       <ConnectionProperties>
         <DataProvider>Json</DataProvider>
-        <ConnectString>file=C:\Users\peter\source\repos\My-FyiReporting\RdlCreator.Tests\NestedJsonData.json</ConnectString>
+        <ConnectString>file=C:\Users\peter\source\repos\Reporting\RdlCreator.Tests\NestedJsonData.json</ConnectString>
       </ConnectionProperties>
     </DataSource>
   </DataSources>
@@ -81,7 +81,7 @@ Work in Progress
 
 # Downloads
 
-- [Example Json Data Provider Report - JsonReport.rdl](https://github.com/majorsilence/My-FyiReporting/blob/master/Examples/JsonExamples/JsonReport.rdl)
-- [Reports_JsonDataProviderTest.cs](https://github.com/majorsilence/My-FyiReporting/blob/master/RdlCreator.Tests/Reports_JsonDataProviderTest.cs)
-- [NestedJsonData.json](https://github.com/majorsilence/My-FyiReporting/blob/master/RdlCreator.Tests/NestedJsonData.json)
+- [Example Json Data Provider Report - JsonReport.rdl](https://github.com/majorsilence/Reporting/blob/master/Examples/JsonExamples/JsonReport.rdl)
+- [Reports_JsonDataProviderTest.cs](https://github.com/majorsilence/Reporting/blob/master/RdlCreator.Tests/Reports_JsonDataProviderTest.cs)
+- [NestedJsonData.json](https://github.com/majorsilence/Reporting/blob/master/RdlCreator.Tests/NestedJsonData.json)
 

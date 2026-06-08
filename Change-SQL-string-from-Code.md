@@ -21,7 +21,7 @@ rpt.DataSets["DataSetNameInYourReport"].SetSource("SELECT CategoryID, CategoryNa
 await rdlView.Rebuild();
 ```
 
-See the [sample project](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleApp2-SetData).
+See the [sample project](https://github.com/majorsilence/Reporting/tree/master/Examples/SampleApp2-SetData).
 
 #  Find the dataset name in the designer
 

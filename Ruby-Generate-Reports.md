@@ -1,7 +1,7 @@
 You can download the ruby wrapper for RdlCmd from the release page or you can download it from the master branch.
 
-* https://github.com/majorsilence/My-FyiReporting/releases
-* https://github.com/majorsilence/My-FyiReporting/tree/master/LanguageWrappers/ruby
+* https://github.com/majorsilence/Reporting/releases
+* https://github.com/majorsilence/Reporting/tree/master/LanguageWrappers/ruby
     * Examples of using ruby are in the Examples folder in the above link.
 
 Tested with ruby-3.4.2.
@@ -27,7 +27,7 @@ The recommend way to use this code is to copy the report.rb file into your proje
 The examples demonstrate setup and generating a report.
 
 ## basic example
-Example of calling a [basic report](https://github.com/majorsilence/My-FyiReporting/blob/master/LanguageWrappers/ruby/Examples/test1.rb) and generating the file test1.pdf.
+Example of calling a [basic report](https://github.com/majorsilence/Reporting/blob/master/LanguageWrappers/ruby/Examples/test1.rb) and generating the file test1.pdf.
 
 ```ruby
 #!/usr/bin/env ruby

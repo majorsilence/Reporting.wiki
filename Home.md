@@ -6,10 +6,10 @@ Majorsilence Reporting is a powerful, open-source .NET reporting framework for c
 
 **The core engine supports Linux and macOS for server-side report generation. The WinForms designer and viewer are Windows-only but there is a cross platform avalonia viewer.**
 
-* [Main project page](https://github.com/majorsilence/My-FyiReporting/#readme)
+* [Main project page](https://github.com/majorsilence/Reporting/#readme)
 * Active project? Yes, still maintained as of 2026.
 * [Licence — free for commercial use (Apache 2.0)](https://github.com/majorsilence/Reporting/wiki/Licence-details)
-* Support: [Google Group](https://groups.google.com/d/forum/myfyireporting) · [GitHub Discussions](https://github.com/majorsilence/My-FyiReporting/discussions)
+* Support: [Google Group](https://groups.google.com/d/forum/myfyireporting) · [GitHub Discussions](https://github.com/majorsilence/Reporting/discussions)
 
 
 # Quick Start
@@ -141,7 +141,7 @@ These pages cover features available only on the v4 branch (.NET Framework 4.x).
 
 #### Code Examples (Windows Only — GitHub)
 
-* [Dynamic Connection String](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleApp)
-* [Set report data from code](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleApp2-SetData)
-* [Designer Control — WPF and WinForms](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleDesignerControl)
-* [Sample Report Viewer with toolbar](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/Sample-Report-Viewer)
+* [Dynamic Connection String](https://github.com/majorsilence/Reporting/tree/master/Examples/SampleApp)
+* [Set report data from code](https://github.com/majorsilence/Reporting/tree/master/Examples/SampleApp2-SetData)
+* [Designer Control — WPF and WinForms](https://github.com/majorsilence/Reporting/tree/master/Examples/SampleDesignerControl)
+* [Sample Report Viewer with toolbar](https://github.com/majorsilence/Reporting/tree/master/Examples/Sample-Report-Viewer)

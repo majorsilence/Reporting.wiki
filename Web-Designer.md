@@ -7,7 +7,7 @@ Majorsilence Reporting includes a browser-based report designer (`WebDesigner`) 
 ## Source location
 
 The web designer is in the `WebDesigner` project within the main repository:
-[github.com/majorsilence/My-FyiReporting — WebDesigner](https://github.com/majorsilence/My-FyiReporting/tree/master/WebDesigner)
+[github.com/majorsilence/Reporting — WebDesigner](https://github.com/majorsilence/Reporting/tree/master/WebDesigner)
 
 ## When to use
 
@@ -22,8 +22,8 @@ The web designer is in the `WebDesigner` project within the main repository:
 Clone the repository and run the `WebDesigner` project directly:
 
 ```bash
-git clone https://github.com/majorsilence/My-FyiReporting.git
-cd My-FyiReporting/WebDesigner
+git clone https://github.com/majorsilence/Reporting.git
+cd Reporting/WebDesigner
 dotnet run
 ```
 

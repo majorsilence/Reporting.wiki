@@ -7,7 +7,7 @@ using Majorsilence.Reporting.Rdl;
 RdlEngineConfig.RdlEngineConfigInit();
 ```
 
-Advanced configuration can be modified via [RdlEngineConfig.xml](https://github.com/majorsilence/My-FyiReporting/blob/master/RdlEngine/RdlEngineConfig.xml). This file lists all supported data sources and is embedded in the NuGet packages — copy it to your output directory and modify it only if you need to add or override a provider path.
+Advanced configuration can be modified via [RdlEngineConfig.xml](https://github.com/majorsilence/Reporting/blob/master/RdlEngine/RdlEngineConfig.xml). This file lists all supported data sources and is embedded in the NuGet packages — copy it to your output directory and modify it only if you need to add or override a provider path.
 
 ### Specifying custom search directories
 

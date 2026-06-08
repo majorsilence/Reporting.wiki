@@ -99,4 +99,4 @@ _viewer.Zoom = 0.75f;  // 75%
 ## Working example
 
 A complete sample application is available in the repository:
-[Examples/Sample-Report-Viewer](https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/Sample-Report-Viewer)
+[Examples/Sample-Report-Viewer](https://github.com/majorsilence/Reporting/tree/master/Examples/Sample-Report-Viewer)

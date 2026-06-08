@@ -18,7 +18,7 @@ If it doesn't have a feature that you want it to have, add it.  If it has a bug 
 * Minimum requirements is either visual studio 2022 or rider 2025.1
     * newer is better
 * Create github account if you already do not have one
-* Create a fork of My-FyiReporting master branch
+* Create a fork of Reporting master branch
 * Do your changes
 * Commit your changes to your fork
 * Send a pull request and it will merged or given feed back

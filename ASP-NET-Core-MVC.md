@@ -150,4 +150,4 @@ See [Streaming PDF — ASP.NET Core](https://github.com/majorsilence/Reporting/w
 ## Example project
 
 A working example is available in the repository:
-[Majorsilence.Reporting.WebExample](https://github.com/majorsilence/My-FyiReporting/tree/master/Majorsilence.Reporting.WebExample)
+[Majorsilence.Reporting.WebExample](https://github.com/majorsilence/Reporting/tree/master/Majorsilence.Reporting.WebExample)

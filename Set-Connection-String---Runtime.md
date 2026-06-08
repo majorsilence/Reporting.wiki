@@ -2,7 +2,7 @@
 dotnet add package Majorsilence.Reporting.RdlViewer
 ```
 
-Using a dynamic connection string in My-FyiReporting is easy and simple but it does require a few steps.
+Using a dynamic connection string in Majorsilence Reporting is easy and simple but it does require a few steps.
 
 The following will describe the steps necessary to dynamically set the connection strings.  Examine the screenshots below for more details.
 
@@ -104,39 +104,39 @@ class Program
 
 The first thing that needs to be done is open the report in the designer.  In the properties panel make sure "Report" is selected.  Find the "Parameters" and click the "..." load button
 
-![My-FyiReporting Connection String Runtime Image 1](images/connection-string-runtime/ConnectionStringRuntime001.png)
+![Majorsilence Reporting Connection String Runtime Image 1](images/connection-string-runtime/ConnectionStringRuntime001.png)
 
 
 In the parameter window that opens click "Add".  Enter a name.   If you want to prompt the user with the builtin prompt enter a prompt.   Set the datatype to "String".  Click OK.
 
-![My-FyiReporting Connection String Runtime Image 2](images/connection-string-runtime/ConnectionStringRuntime002.png)
+![Majorsilence Reporting Connection String Runtime Image 2](images/connection-string-runtime/ConnectionStringRuntime002.png)
 
 
 Back in the main designer go to the menu Data -> Data Sources
 
-![My-FyiReporting Connection String Runtime Image 3](images/connection-string-runtime/ConnectionStringRuntime003.png)
+![Majorsilence Reporting Connection String Runtime Image 3](images/connection-string-runtime/ConnectionStringRuntime003.png)
 
 
 Select the data source whose connection should be set by the parameter.  Either clear out the connection string and type in the parameter.  Or you can Click the "fx" button.  
-![My-FyiReporting Connection String Runtime Image 4](images/connection-string-runtime/ConnectionStringRuntime004.png)
+![Majorsilence Reporting Connection String Runtime Image 4](images/connection-string-runtime/ConnectionStringRuntime004.png)
 
 If you clicked the "fx" button clear the connection string, and find the Parameter under the available parameter and add it by selecting it and clicking the ">>" button.  Click OK.
 
-![My-FyiReporting Connection String Runtime Image 5](images/connection-string-runtime/ConnectionStringRuntime005.png)
+![Majorsilence Reporting Connection String Runtime Image 5](images/connection-string-runtime/ConnectionStringRuntime005.png)
 
 
 If satisfied with the connection string click OK.
 
-![My-FyiReporting Connection String Runtime Image 6](images/connection-string-runtime/ConnectionStringRuntime006.png)
+![Majorsilence Reporting Connection String Runtime Image 6](images/connection-string-runtime/ConnectionStringRuntime006.png)
 
 
-The next two screenshot shows a (sample application)[https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleApp] that lets the user enter the connection string.
+The next two screenshot shows a (sample application)[https://github.com/majorsilence/Reporting/tree/master/Examples/SampleApp] that lets the user enter the connection string.
 
 The first screenshot shows connecting to the sqlitetestdb2.db database and its data.
 
-![My-FyiReporting Connection String Runtime Image 7](images/connection-string-runtime/ConnectionStringRuntime007.png)
+![Majorsilence Reporting Connection String Runtime Image 7](images/connection-string-runtime/ConnectionStringRuntime007.png)
 
 
 The second screenshot shows the same report connecting to the northwindEF.db and shows that it has different data.
 
-![My-FyiReporting Connection String Runtime Image 8](images/connection-string-runtime/ConnectionStringRuntime008.png)
+![Majorsilence Reporting Connection String Runtime Image 8](images/connection-string-runtime/ConnectionStringRuntime008.png)

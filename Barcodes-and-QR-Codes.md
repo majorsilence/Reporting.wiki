@@ -1,4 +1,4 @@
-To insert a barcode or QR code in a report open a report in the report designer, right click a location on the report.  In the popup menu go to Insert and select one of the following options.   An updated list can always be found in the CustomReportItems section of [RdlEngineConfig.xml](https://github.com/majorsilence/My-FyiReporting/blob/master/RdlEngine/RdlEngineConfig.xml#L176).
+To insert a barcode or QR code in a report open a report in the report designer, right click a location on the report.  In the popup menu go to Insert and select one of the following options.   An updated list can always be found in the CustomReportItems section of [RdlEngineConfig.xml](https://github.com/majorsilence/Reporting/blob/master/RdlEngine/RdlEngineConfig.xml#L176).
 
 * `BarCode EAN-13`
 * `BarCode Bookland`
@@ -152,4 +152,4 @@ This screenshot is the xml code after the CustomReportItem has been moved into t
 
 # Related
 
-Also see the CustomReportItems/QrCode use in the [Reports_ChainedTest.cs](https://github.com/majorsilence/My-FyiReporting/blob/master/RdlCreator.Tests/Reports_ChainedTest.cs#L238) and [Reports_ManualDefinitionTest.cs](https://github.com/majorsilence/My-FyiReporting/blob/master/RdlCreator.Tests/Reports_ManualDefinitionTest.cs#L240) tests via Majorsilence.Reporting.RdlCreator.
+Also see the CustomReportItems/QrCode use in the [Reports_ChainedTest.cs](https://github.com/majorsilence/Reporting/blob/master/RdlCreator.Tests/Reports_ChainedTest.cs#L238) and [Reports_ManualDefinitionTest.cs](https://github.com/majorsilence/Reporting/blob/master/RdlCreator.Tests/Reports_ManualDefinitionTest.cs#L240) tests via Majorsilence.Reporting.RdlCreator.

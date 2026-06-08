@@ -1,7 +1,7 @@
 You can download the php wrapper for RdlCmd from the release page or you can download it from the master branch.
 
-* https://github.com/majorsilence/My-FyiReporting/releases
-* https://github.com/majorsilence/My-FyiReporting/tree/master/LanguageWrappers/php
+* https://github.com/majorsilence/Reporting/releases
+* https://github.com/majorsilence/Reporting/tree/master/LanguageWrappers/php
     * Examples of using php ares in the Examples folder in the above link.
 
 Tested with php-8.4.6.
@@ -28,7 +28,7 @@ The recommend way to use this code is to copy the report.php file into your proj
 The examples demonstrate setup and generating a report.
 
 ## basic example
-Example of calling a [basic report](https://github.com/majorsilence/My-FyiReporting/blob/master/LanguageWrappers/php/Examples/test1.php) and generating the file hello2.pdf.
+Example of calling a [basic report](https://github.com/majorsilence/Reporting/blob/master/LanguageWrappers/php/Examples/test1.php) and generating the file hello2.pdf.
 
 ```php
 <?php
@@ -132,7 +132,7 @@ $rpt->export("pdf", $output_directory . '/test2-parameters.pdf');
 
 ## Generate report and return the data
 
-This example generates a report and loads it into memory using the export_to_memory function.  It then [sends it to the browser to view](https://github.com/majorsilence/My-FyiReporting/blob/master/LanguageWrappers/php/Examples/test3-streaming.php) or download.
+This example generates a report and loads it into memory using the export_to_memory function.  It then [sends it to the browser to view](https://github.com/majorsilence/Reporting/blob/master/LanguageWrappers/php/Examples/test3-streaming.php) or download.
 
 ```php
 <?php

@@ -10,7 +10,7 @@ If you are adding to a WPF application also add references to:
 
 Call `RdlEngineConfig.RdlEngineConfigInit()` once at application startup before using any reporting controls. See [Database Providers Howto](https://github.com/majorsilence/Reporting/wiki/Database-Providers).
 
-See https://github.com/majorsilence/My-FyiReporting/tree/master/Examples/SampleDesignerControl for a fully working WinForms and WPF example.
+See https://github.com/majorsilence/Reporting/tree/master/Examples/SampleDesignerControl for a fully working WinForms and WPF example.
 
 # C# WinForms example
 ```c#
