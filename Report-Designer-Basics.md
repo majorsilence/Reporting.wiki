@@ -1,22 +1,126 @@
-The Report Designer interface follows a pattern familiar to most programmers, showing a visual representation of the report bands and a properties panel. It is also vital to note the three possible views that allow you to switch between the Designer, the RDL XML code that defines the report, and the Report Preview.
+# Report Designer Basics
 
-**A**: Designer panel. This shows the layout of the report bands (such as header, body, and footer). The items on each band may be moved, resized, selected to see/change their properties, etc.
+The Report Designer is a Windows application for creating and editing `.rdl` report files visually. It provides a WYSIWYG layout surface, a properties panel, and a live preview.
 
-**B**: The side panel contains all the properties of the selected report item.
+## The designer window
 
-**C**: There are three options for the report you are viewing; Designer, RDL Text, and Preview. Any changes made in either the Designer or the RDL Text views will show up afterwards in the other view, or the Preview. You may switch between these 3 views using the top menu option View.. _(which will tell you the F7 and F5 keyboard shortcuts)._
+The designer has three main areas:
 
-![Report Properties](images/fyi-0002-report-properties.png)
+**A — Design surface (centre):** Shows the report bands laid out vertically. Drag items from the toolbox onto a band to add them. Select an item to see its properties. Drag item edges or corners to resize.
 
-## Properties
+**B — Properties panel (right):** Shows all configurable properties for the currently selected item. Properties can also be accessed by right-clicking an item and choosing **Properties**, which opens a dialog with tabbed sections.
 
-You can select any item on the report to show the properties.  You can select the item in the drop down list **A** or by selecting it in the report designer.
+**C — View selector (top menu / F-keys):** Switch between three views:
 
-![Report Property Sections](images/fyi-0002-report-sections.png)
+| View | Key | Purpose |
+|------|-----|---------|
+| Designer | F7 | Visual layout |
+| RDL Text | — | Raw XML source of the report |
+| Preview | F5 | Render the report with live data |
 
-You may also Right-Click on a field and see the Properties in a pop-up window which may show you even more options for that field.
+Changes in Designer and RDL Text views are kept in sync. Preview runs the report against the data source defined in the report.
 
-### Numerical Formatting
-A common requirement is to format a numerical field.  To achieve this, right-click the field and select Properties. In the _Value_ field on the _Text_ tab, you will see something like `=Fields!NumberField.Value`  
-To format the number you may use the common formatting syntax like "#,##0.00" :  
-`=Format(Fields!NumberField.Value,"#,##0.00")`
+## Report bands
+
+From top to bottom, a report has these bands:
+
+| Band | Purpose |
+|------|---------|
+| Report Header | Rendered once at the very start |
+| Page Header | Repeated at the top of every page |
+| Body | The main data area — tables, charts, etc. |
+| Page Footer | Repeated at the bottom of every page |
+| Report Footer | Rendered once at the very end |
+
+Header and footer bands are optional. Enable them via **Report → Page Header**, **Report → Page Footer**, **Report → Report Header**, **Report → Report Footer**.
+
+## The toolbox
+
+Right-click the report body or a band and choose **Insert** to access all available items:
+
+| Item | Use |
+|------|-----|
+| **Textbox** | Display text, field values, or expressions |
+| **Table** | Tabular data grid with columns and group rows |
+| **List** | Free-form repeating layout (one instance per row) |
+| **Matrix** | Pivot/crosstab — rows and columns from data |
+| **Chart** | Bar, line, pie, area, scatter, and more |
+| **Image** | Static or data-driven image |
+| **Subreport** | Embed another `.rdl` file inline |
+| **Line** | Horizontal or vertical rule |
+| **Rectangle** | Container or decorative box |
+
+## Selecting and moving items
+
+- **Click** an item to select it.
+- **Drag** to move it.
+- **Drag a corner or edge handle** to resize.
+- **Ctrl+Click** to select multiple items.
+- **Arrow keys** nudge the selected item by 1px.
+- **Delete** removes the selected item.
+
+## The Properties panel
+
+With an item selected, the right-hand panel lists every property. Key properties for a Textbox:
+
+| Property | Purpose |
+|----------|---------|
+| `Value` | Expression for the cell content, e.g. `={CustomerName}` |
+| `Left`, `Top` | Position relative to the containing band |
+| `Width`, `Height` | Item dimensions |
+| `Color` | Text colour — accepts a colour name or expression |
+| `BackgroundColor` | Cell background |
+| `FontFamily`, `FontSize`, `FontWeight` | Font settings |
+| `Format` | .NET format string applied to the value |
+| `TextAlign` | Left, Center, Right |
+| `VerticalAlign` | Top, Middle, Bottom |
+| `Hidden` | Boolean expression to show/hide the item |
+
+## Right-click menu
+
+Right-clicking an item opens a context menu with shortcuts:
+
+- **Properties** — tabbed dialog with all settings including Action, Border, Fill, and Format tabs
+- **Cut / Copy / Paste**
+- **Bring to Front / Send to Back** — control z-order for overlapping items
+- **Add Group Above / Below** — (on table rows) add a group row
+- **Insert** — add an item inside a container (List, Rectangle)
+
+## Expressions and the formula bar
+
+Any property that shows an `fx` button or a `...` beside the input accepts an expression. Click it to open the expression editor, which provides:
+
+- A field picker listing all dataset fields
+- A function reference
+- Syntax highlighting and basic validation
+
+See [Expressions and Formulas](https://github.com/majorsilence/Reporting/wiki/Formulas) for the full function reference.
+
+## Keyboard shortcuts
+
+| Key | Action |
+|-----|--------|
+| F5 | Switch to Preview |
+| F7 | Switch to Designer |
+| Ctrl+Z | Undo |
+| Ctrl+Y | Redo |
+| Ctrl+S | Save |
+| Ctrl+A | Select all items in current band |
+| Delete | Delete selected item |
+
+## Numerical formatting
+
+To format a numeric field, set the `Value` expression using `Format()`:
+
+```vb
+=Format({Amount}, "C2")         ' $1,234.56
+=Format({Amount}, "#,##0.00")   ' 1,234.56
+=Format({Ratio}, "P1")          ' 42.3%
+=Format({OrderDate}, "yyyy-MM-dd")
+```
+
+Or use the **Format** property on the Textbox to apply a format string without wrapping the expression.
+
+## Saving and the RDL file
+
+Reports are saved as `.rdl` files — plain XML that you can commit to source control. The **RDL Text** view lets you hand-edit the XML for changes that are faster in text than in the visual designer (bulk search-replace, copy-paste of repeated sections).

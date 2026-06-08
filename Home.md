@@ -51,10 +51,14 @@ await report.RunRender(ofs, OutputPresentationType.PDF);
 
 * [Create a New Report](https://github.com/majorsilence/Reporting/wiki/Create-New-Report)
 * [Designer Basics](https://github.com/majorsilence/Reporting/wiki/Report-Designer-Basics)
+* [Page Layout — size, orientation, margins](https://github.com/majorsilence/Reporting/wiki/Page-Layout)
+* [Page Headers, Footers, and Page Numbers](https://github.com/majorsilence/Reporting/wiki/Page-Headers-and-Footers)
+* [Data Regions — Table, List, and Matrix](https://github.com/majorsilence/Reporting/wiki/Data-Regions)
 * [Expressions and Formulas](https://github.com/majorsilence/Reporting/wiki/Formulas)
 * [Grouping, Sorting, and Aggregates](https://github.com/majorsilence/Reporting/wiki/Grouping-and-Aggregates)
 * [Charts](https://github.com/majorsilence/Reporting/wiki/Charts)
 * [Conditional Formatting](https://github.com/majorsilence/Reporting/wiki/Conditional-Formatting)
+* [Images in Reports](https://github.com/majorsilence/Reporting/wiki/Images-in-Reports)
 * [Barcodes and QR Codes](https://github.com/majorsilence/Reporting/wiki/Barcodes-and-QR-Codes)
 * [Adding a Column to a Report](https://github.com/majorsilence/Reporting/wiki/Adding-Another-Column-to-a-Report)
 * [Running the Designer on Linux (via Wine)](https://github.com/majorsilence/Reporting/wiki/Designer-Linux)
@@ -85,6 +89,7 @@ await report.RunRender(ofs, OutputPresentationType.PDF);
 * [ASP.NET Core MVC integration](https://github.com/majorsilence/Reporting/wiki/ASP-NET-Core-MVC)
 * [Output Formats reference](https://github.com/majorsilence/Reporting/wiki/Output-Formats)
 * [Error Handling](https://github.com/majorsilence/Reporting/wiki/Error-Handling)
+* [Troubleshooting](https://github.com/majorsilence/Reporting/wiki/Troubleshooting)
 
 
 # Passing Data to Reports
@@ -94,6 +99,7 @@ await report.RunRender(ofs, OutputPresentationType.PDF);
 * [Change SQL query from code](https://github.com/majorsilence/Reporting/wiki/Change-SQL-string-from-Code)
 * [Pass an Image to a Report](https://github.com/majorsilence/Reporting/wiki/Pass-an-Image-to-a-Report)
 * [Sub-reports](https://github.com/majorsilence/Reporting/wiki/Subreports)
+* [Drill-through Reports](https://github.com/majorsilence/Reporting/wiki/Drill-through-Reports)
 
 
 # Advanced
