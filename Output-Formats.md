@@ -46,7 +46,7 @@ RdlEngineConfig.RdlEngineConfigInit();
 
 var rdlp = new RDLParser(await System.IO.File.ReadAllTextAsync("report.rdl"));
 using var report = await rdlp.Parse();
-await report.RunGetData(null);
+await report.RunGetData();
 
 // PDF
 using var pdf = new OneFileStreamGen("report.pdf", true);

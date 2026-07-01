@@ -65,7 +65,7 @@ await conn.OpenAsync();
 
 report.DataSources["DataSourceName"].UserConnection = conn;
 
-await report.RunGetData(null);
+await report.RunGetData();
 ```
 
 The `DataSource` name must match the one defined in the report. Use the designer's **Data → Data Sources** menu to find it.

@@ -155,7 +155,7 @@ version 5, async
 var reportSource = await System.IO.File.ReadAllTextAsync(sourcefile.AbsolutePath);
 var rdlp = new RDLParser(reportSource);
 var rpt = await rdlp.Parse();
-await rpt.RunGetData(null);
+await rpt.RunGetData();
 var sg = new Majorsilence.Reporting.Rdl.OneFileStreamGen(savePath, true);
 await rpt.RunRender(sg,  OutputPresentationType.PDF);
 ```

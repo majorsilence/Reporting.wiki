@@ -82,7 +82,7 @@ var report = await create.GenerateRdl(
 // Export to PDF
 string filepath = Path.Combine(Environment.CurrentDirectory, "AccessReport.pdf");
 var fileStream = new OneFileStreamGen(filepath, true);
-await report.RunGetData(null);
+await report.RunGetData();
 await report.RunRender(fileStream, OutputPresentationType.PDF);
 ```
 
@@ -193,7 +193,7 @@ var report = await create.GenerateRdl(
     pageHeaderText: "Report from Temporary Database");
 
 // 4. Generate PDF
-await report.RunGetData(null);
+await report.RunGetData();
 var ms = new MemoryStreamGen();
 await report.RunRender(ms, OutputPresentationType.PDF);
 
@@ -279,7 +279,7 @@ var report = await rdlParser.Parse();
 report.OverwriteConnectionString = @"Provider=Microsoft.ACE.OLEDB.12.0;Data Source=C:\new\path\database.accdb;";
 
 // Run report with new connection
-await report.RunGetData(null);
+await report.RunGetData();
 var ms = new MemoryStreamGen();
 await report.RunRender(ms, OutputPresentationType.PDF);
 ```
@@ -371,7 +371,7 @@ namespace AccessReportingExample
 
             string outputPath = "BasicReport.pdf";
             var fileStream = new OneFileStreamGen(outputPath, true);
-            await report.RunGetData(null);
+            await report.RunGetData();
             await report.RunRender(fileStream, OutputPresentationType.PDF);
 
             Console.WriteLine($"Report saved to: {outputPath}");
@@ -407,7 +407,7 @@ namespace AccessReportingExample
 
                 string outputPath = $"SalesReport_{year}.pdf";
                 var fileStream = new OneFileStreamGen(outputPath, true);
-                await report.RunGetData(null);
+                await report.RunGetData();
                 await report.RunRender(fileStream, OutputPresentationType.PDF);
 
                 Console.WriteLine($"Report saved to: {outputPath}");
@@ -444,7 +444,7 @@ namespace AccessReportingExample
 
                 string outputPath = $"{db.Title.Replace(" ", "")}.pdf";
                 var fileStream = new OneFileStreamGen(outputPath, true);
-                await report.RunGetData(null);
+                await report.RunGetData();
                 await report.RunRender(fileStream, OutputPresentationType.PDF);
 
                 Console.WriteLine($"Report saved to: {outputPath}");

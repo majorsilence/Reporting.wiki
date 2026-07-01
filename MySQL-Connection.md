@@ -55,7 +55,7 @@ var rdlp = new RDLParser(await File.ReadAllTextAsync("report.rdl"))
     OverwriteConnectionString = "Server=prod-db;Database=sales;Uid=app;Pwd=secret;"
 };
 using var report = await rdlp.Parse();
-await report.RunGetData(null);
+await report.RunGetData();
 ```
 
 See [Set Connection String — Runtime](https://github.com/majorsilence/Reporting/wiki/Set-Connection-String---Runtime) for the full runtime override pattern.
@@ -79,7 +79,7 @@ await conn.OpenAsync();
 // Assign the live connection to the report's data source
 report.DataSources["DataSourceName"].UserConnection = conn;
 
-await report.RunGetData(null);
+await report.RunGetData();
 ```
 
 The `DataSource` name must match the one defined in the report's dataset properties.

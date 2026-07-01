@@ -115,7 +115,7 @@ var rdlp = new RDLParser(await File.ReadAllTextAsync("/reports/sales.rdl"))
     Folder = "/reports"
 };
 using var report = await rdlp.Parse();
-await report.RunGetData(null);
+await report.RunGetData();
 
 using var ms = new MemoryStreamGen();
 await report.RunRender(ms, OutputPresentationType.PDF);

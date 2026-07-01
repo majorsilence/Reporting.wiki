@@ -30,7 +30,7 @@ var report = await create.GenerateRdl(dataProvider,
 
 string filepath = System.IO.Path.Combine(Environment.CurrentDirectory, "PLACEHOLDER.pdf");
 var ofs = new Majorsilence.Reporting.Rdl.OneFileStreamGen(filepath, true);
-await report.RunGetData(null);
+await report.RunGetData();
 await report.RunRender(ofs, Majorsilence.Reporting.Rdl.OutputPresentationType.PDF);
 ```
 
@@ -294,7 +294,7 @@ var report = new Majorsilence.Reporting.RdlCreator.Report
 var create = new Majorsilence.Reporting.RdlCreator.Create();
 var generatedReport = await create.GenerateRdl(report);
 using var ms = new Majorsilence.Reporting.Rdl.MemoryStreamGen();
-await generatedReport.RunGetData(null);
+await generatedReport.RunGetData();
 await generatedReport.RunRender(ms, Majorsilence.Reporting.Rdl.OutputPresentationType.PDF);
 var pdfStream = ms.GetStream();
 ```

@@ -121,7 +121,7 @@ using var report = await rdlp.Parse();
 await report.DataSets["Customers"].SetData(customers);
 
 // Parameters still go to RunGetData; pass null if none
-await report.RunGetData(null);
+await report.RunGetData();
 
 using var ms = new MemoryStreamGen();
 await report.RunRender(ms, OutputPresentationType.PDF);

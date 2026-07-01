@@ -48,7 +48,7 @@ report.SubreportDataRetrieval += (sender, e) =>
     e.Report.DataSets["ChildDataSetName"].SetData(childDataTable);
 };
 
-await report.RunGetData(null);
+await report.RunGetData();
 
 using var ms = new MemoryStreamGen();
 await report.RunRender(ms, OutputPresentationType.PDF);

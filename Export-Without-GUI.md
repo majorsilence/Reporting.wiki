@@ -35,7 +35,7 @@ namespace NoGuiExample
         }
         private static async Task SaveReport(string savePath, Report rpt)
         {
-            await rpt.RunGetData(null);
+            await rpt.RunGetData();
             var sg = new Majorsilence.Reporting.Rdl.OneFileStreamGen(savePath, true);
             await rpt.RunRender(sg,  OutputPresentationType.PDF);
         }
@@ -85,7 +85,7 @@ using var report = await rdlp.Parse();
 if (report.ErrorMaxSeverity > 4)
     return; // see Error-Handling wiki page
 
-await report.RunGetData(null);
+await report.RunGetData();
 
 // Excel workbook (full formatting)
 using var xlsx = new OneFileStreamGen(@"C:\output\report.xlsx", true);
@@ -130,7 +130,7 @@ var rdlp = new RDLParser(await File.ReadAllTextAsync(@"C:\reports\report.rdl"))
     Folder = @"C:\reports"
 };
 using var report = await rdlp.Parse();
-await report.RunGetData(null);      // query the database once
+await report.RunGetData();      // query the database once
 
 // Build the page layout — this is the expensive step
 var pages = await report.BuildPages();

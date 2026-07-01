@@ -49,7 +49,7 @@ public async Task<IActionResult> GetReportPdf()
     if (report.ErrorMaxSeverity > 4)
         return StatusCode(500, string.Join("; ", report.ErrorItems.Cast<string>()));
 
-    await report.RunGetData(null);
+    await report.RunGetData();
 
     using var ms = new MemoryStreamGen();
     await report.RunRender(ms, OutputPresentationType.PDF);
@@ -115,7 +115,7 @@ var rpt = report;
 await rpt.DataSets["DataSetNameInYourReport"].SetData(yourDataTable);
 
 using var ms = new MemoryStreamGen();
-await report.RunGetData(null);
+await report.RunGetData();
 await report.RunRender(ms, OutputPresentationType.PDF);
 var pdf = ((System.IO.MemoryStream)ms.GetStream()).ToArray();
 return File(pdf, "application/pdf", "report.pdf");

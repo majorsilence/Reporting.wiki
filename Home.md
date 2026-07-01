@@ -26,7 +26,7 @@ var rdlp = new RDLParser(await File.ReadAllTextAsync("report.rdl"))
 };
 using var report = await rdlp.Parse();
 
-await report.RunGetData(null);
+await report.RunGetData();
 
 var ofs = new OneFileStreamGen("output.pdf", true);
 await report.RunRender(ofs, OutputPresentationType.PDF);

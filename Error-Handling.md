@@ -40,7 +40,7 @@ if (report.ErrorMaxSeverity > 0)
     report.ErrorReset();
 }
 
-await report.RunGetData(null);
+await report.RunGetData();
 ```
 
 ## Checking errors after RunGetData / RunRender
@@ -48,7 +48,7 @@ await report.RunGetData(null);
 Errors can also be generated during data retrieval and rendering. Check again after each step if you need complete diagnostics.
 
 ```c#
-await report.RunGetData(null);
+await report.RunGetData();
 
 if (report.ErrorMaxSeverity > 4)
 {

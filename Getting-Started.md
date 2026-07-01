@@ -44,7 +44,7 @@ var rdlp = new RDLParser(await File.ReadAllTextAsync("report.rdl"))
     Folder = @"/reports"
 };
 using var report = await rdlp.Parse();
-await report.RunGetData(null);
+await report.RunGetData();
 
 var ofs = new OneFileStreamGen("output.pdf", true);
 await report.RunRender(ofs, OutputPresentationType.PDF);
@@ -77,7 +77,7 @@ var data = new List<SaleRow>
 };
 await report.DataSets["SalesData"].SetData(data);
 
-await report.RunGetData(null);
+await report.RunGetData();
 
 using var ms = new MemoryStreamGen();
 await report.RunRender(ms, OutputPresentationType.PDF);
@@ -101,7 +101,7 @@ var rdlp = new RDLParser(await File.ReadAllTextAsync("report.rdl"))
     OverwriteConnectionString = "Server=myserver;Database=mydb;..."
 };
 using var report = await rdlp.Parse();
-await report.RunGetData(null);
+await report.RunGetData();
 ```
 
 Next steps:
