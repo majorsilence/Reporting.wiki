@@ -109,6 +109,7 @@ await report.RunRender(ofs, OutputPresentationType.PDF);
 * [Advanced Data Sources and Output Targets](https://github.com/majorsilence/Reporting/wiki/Advanced-Data-Sources) — loading RDL from databases/memory, reusing connections, custom IStreamGen targets
 * [Programmatic Report Creation (code-first)](https://github.com/majorsilence/Reporting/wiki/Programmatic-report-creation)
 * [Programmatic PDF Document Creation](https://github.com/majorsilence/Reporting/wiki/Programmatic-pdf-document-creation)
+* [Majorsilence.Pdf — standalone low-level PDF library](https://github.com/majorsilence/Reporting/wiki/Majorsilence.Pdf)
 * [Web Designer](https://github.com/majorsilence/Reporting/wiki/Web-Designer)
 * [Docker Deployment](https://github.com/majorsilence/Reporting/wiki/Docker-Deployment)
 * [Linux — Fonts and SkiaSharp setup](https://github.com/majorsilence/Reporting/wiki/Linux-Fonts-and-SkiaSharp)
