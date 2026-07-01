@@ -1,5 +1,20 @@
 To insert a barcode or QR code in a report open a report in the report designer, right click a location on the report.  In the popup menu go to Insert and select one of the following options.   An updated list can always be found in the CustomReportItems section of [RdlEngineConfig.xml](https://github.com/majorsilence/Reporting/blob/master/RdlEngine/RdlEngineConfig.xml#L176).
 
+## `<Source>Embedded</Source>`
+
+Every `<CustomReportItem>` that renders a barcode or QR code should include `<Source>Embedded</Source>`. Without it, HTML exports write the barcode image to an external file alongside the HTML output. With it, the image is base64-encoded and embedded directly in the HTML as a data URI, producing a single self-contained file.
+
+```xml
+<CustomReportItem Name="...">
+  <Type>QrCode</Type>
+  ...
+  <CustomProperties>...</CustomProperties>
+  <Source>Embedded</Source>   <!-- embed image in HTML instead of writing an external file -->
+</CustomReportItem>
+```
+
+This has no effect on PDF, Excel, or other non-HTML output formats.
+
 * `BarCode EAN-13`
 * `BarCode Bookland`
 * `QR Code`
@@ -89,6 +104,24 @@ To insert a barcode or QR code in a report open a report in the report designer,
 </CustomReportItem>
 ```
 * `ITF-14`
+```xml
+<CustomReportItem Name="PLACEHOLDER_NAME">
+  <Type>ITF-14</Type>
+  <Height>39mm</Height>
+  <Width>78mm</Width>
+    <CustomProperties>
+      <CustomProperty>
+        <Name>ITF14</Name>
+        <Value>=Fields!PLACEHOLDER_FIELD.Value</Value>
+      </CustomProperty>
+    </CustomProperties>
+  <Left>1.13pt</Left>
+  <Top>0.75pt</Top>
+  <Source>Embedded</Source>
+</CustomReportItem>
+```
+> **Note:** The property name is `ITF14` (not `Code`). The value must be exactly 13 or 14 digits. Use landscape dimensions — approximately 78 mm × 39 mm for the optimal size.
+
 * `Pdf417`
 ```xml
 <CustomReportItem Name="PLACEHOLDER_NAME">
