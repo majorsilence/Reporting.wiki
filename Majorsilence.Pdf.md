@@ -175,6 +175,23 @@ PdfDocument.Create()
 
 Digital signatures (PKCS#7 detached, SHA-256) are added with `WithSignature(new PdfSignatureOptions(certificate))`.
 
+# PdfNative — using Majorsilence.Pdf from non-.NET languages
+
+`PdfNative` is a Native AOT-compiled C API (`libpdfnative.so` / `.dylib` / `pdfnative.dll`) that exposes the same document, canvas, table, merge, and security primitives as `Majorsilence.Pdf` to any language that can call a C ABI — Python, PHP, Ruby, Rust, or plain C — with no .NET runtime required at the call site. It ships opacity, PDF/A conformance, digital signing, and public-key encryption support, matching the managed library's feature set.
+
+```c
+pdf_init();
+void* doc = pdf_doc_create();
+pdf_doc_set_title(doc, "My Report");
+void* canvas = pdf_doc_add_page(doc, 595.28f, 841.89f); // A4
+pdf_canvas_draw_text(canvas, "Hello, PDF!", 72, 100, NULL);
+pdf_canvas_close(canvas);
+pdf_doc_save_file(doc, "/tmp/output.pdf");
+pdf_doc_close(doc);
+```
+
+The header (`PdfNative/pdfnative.h`) documents the full C API with quick-start, table, merge, and security examples. Prebuilt platform/architecture zips (Windows/Linux/macOS, x64/arm64) are attached to each [GitHub release](https://github.com/majorsilence/Reporting/releases). Like `Majorsilence.Pdf`, it is tri-licensed (MIT, Apache 2.0, or BSD 2-Clause).
+
 # See Also
 
 * [Examples/MajorsilencePdfExample](https://github.com/majorsilence/Reporting/tree/master/Examples/MajorsilencePdfExample) — full example project with 23 runnable examples (shapes, invoices, dashboards, annotations, tables, merging, PDF/A, RTL text, encryption, signatures, and more), each rendered for both PDF 1.4 and PDF 2.0

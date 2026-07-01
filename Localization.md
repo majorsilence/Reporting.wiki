@@ -39,3 +39,5 @@ Format report values using .NET format strings in [expressions](https://github.c
 ```
 
 The culture used for formatting follows the thread culture of the process rendering the report. Set `Thread.CurrentThread.CurrentCulture` before calling `RunRender` to control number separators, currency symbols, and date formats for a specific locale.
+
+If the RDL defines a `<Language>` element (a BCP 47 tag, e.g. `en-US`, `fr-FR`, `pt-BR`), that value takes precedence over the client/thread culture for formatting expressions in that report — it is no longer silently ignored. Omit `<Language>` from the RDL if you want the report to always follow the rendering process's thread culture instead.

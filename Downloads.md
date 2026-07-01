@@ -86,3 +86,7 @@ wine ReportDesigner.exe
         * [VERSION]-majorsilence-reporting-ruby.zip
         * [VERSION]-majorsilence-reporting-php.zip  
 
+## RdlNative / PdfNative (native C API for Python/PHP/Ruby/Rust/C)
+
+`RdlNative` (report rendering) and `PdfNative` (page-by-page PDF generation, see [Majorsilence.Pdf](https://github.com/majorsilence/Reporting/wiki/Majorsilence.Pdf)) are Native AOT shared libraries with a C API, released alongside the language wrapper zips above. Windows and Linux builds are published as separate x64 and arm64 zips — pick the one matching your target machine's architecture, not just its OS.
+
