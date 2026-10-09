@@ -1,6 +1,6 @@
 # Docker Deployment
 
-Majorsilence Reporting v5 runs on Linux inside Docker. The main requirement is that the SkiaSharp native library and a set of TrueType fonts are present in the image. This page covers production-ready Dockerfiles for both glibc-based and Alpine images.
+Majorsilence Reporting 26.x runs on Linux inside Docker. The main requirement is that the SkiaSharp native library and a set of TrueType fonts are present in the image. This page covers production-ready Dockerfiles for both glibc-based and Alpine images.
 
 ## glibc-based image (Debian / Ubuntu)
 

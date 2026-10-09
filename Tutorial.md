@@ -30,4 +30,4 @@ This gives you the power of RDL-based reports in just a line or two of code, wit
 
 ## Migrating from Version 4
 
-Please refer to the [Version 5 Migration Guide](https://github.com/majorsilence/Reporting/wiki/Migration-to-v5).
+Please refer to the [Version 26.x Migration Guide](https://github.com/majorsilence/Reporting/wiki/Migration-to-26x).

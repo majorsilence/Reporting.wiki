@@ -1,6 +1,6 @@
 # Linux — PDF Export and Fonts
 
-Majorsilence Reporting v5 uses **SkiaSharp** as its rendering backend on Linux and macOS. SkiaSharp requires:
+Majorsilence Reporting 26.x uses **SkiaSharp** as its rendering backend on Linux and macOS. SkiaSharp requires:
 
 1. Native SkiaSharp libraries (included via NuGet, see below)
 2. Fonts installed on the host system

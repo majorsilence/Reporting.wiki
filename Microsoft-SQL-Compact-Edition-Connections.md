@@ -1,4 +1,4 @@
-> **Legacy — v4 / .NET Framework only.** SQL Server Compact Edition is not supported in v5. For current SQL Server connectivity see [SQL Server Connection](https://github.com/majorsilence/Reporting/wiki/SQL-Server-Connection).
+> **Legacy — v4 / .NET Framework only.** SQL Server Compact Edition is not supported in 26.x. For current SQL Server connectivity see [SQL Server Connection](https://github.com/majorsilence/Reporting/wiki/SQL-Server-Connection).
 
 How to connect to MS SQL Server Compact Edition in the "New Report from Database" wizard, on the Connection tab.
 

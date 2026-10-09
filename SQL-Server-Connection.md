@@ -2,7 +2,7 @@
 
 How to connect to MS SQL Server in the "New Report from Database" wizard, on the Connection tab.
 
-> **v5 note:** Use the `Microsoft.Data.SqlClient` data provider name in new reports. The older `SQL` provider name (System.Data.SqlClient) is legacy and not supported on .NET 8+. If you have existing `.rdl` files with `<DataProvider>SQL</DataProvider>`, change it to `<DataProvider>Microsoft.Data.SqlClient</DataProvider>`.
+> **26.x note:** Use the `Microsoft.Data.SqlClient` data provider name in new reports. The older `SQL` provider name (System.Data.SqlClient) is legacy and not supported on .NET 8+. If you have existing `.rdl` files with `<DataProvider>SQL</DataProvider>`, change it to `<DataProvider>Microsoft.Data.SqlClient</DataProvider>`.
 
 ### Method 1
 I have found that the quickest way for me is to keep a line like the following in a notes text file I can quickly access, and I cut-n-paste it straight into the Connection field - this uses Windows Authentication so that no username and password needs to be specified :  

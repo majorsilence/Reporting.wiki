@@ -34,7 +34,7 @@ await report.RunRender(ofs, OutputPresentationType.PDF);
 
 * [All output formats — PDF, Excel, CSV, HTML, RTF, TIFF](https://github.com/majorsilence/Reporting/wiki/Output-Formats)
 * [Downloads and NuGet packages](https://github.com/majorsilence/Reporting/wiki/Downloads)
-* [Migrating from v4? See the migration guide](https://github.com/majorsilence/Reporting/wiki/Migration-to-v5)
+* [Migrating from v4? See the migration guide](https://github.com/majorsilence/Reporting/wiki/Migration-to-26x)
 * **New here?** See [Getting Started — Choose Your Path](https://github.com/majorsilence/Reporting/wiki/Getting-Started)
 
 
@@ -134,7 +134,7 @@ await report.RunRender(ofs, OutputPresentationType.PDF);
 # 27.x (main branch, upcoming release)
 
 These pages describe the `main` branch, which becomes the 27.x release. They do not apply to the
-current v5 packages above. In 27.x the viewer and designer are Majorsilence.Forms controls that run on
+current 26.x packages above. In 27.x the viewer and designer are Majorsilence.Forms controls that run on
 Windows, Linux and macOS, and `LibRdlWpfViewer` is retired.
 
 * [Hosting the viewer and designer in WinForms, WPF, Avalonia, Uno, GTK 4 or a terminal](https://github.com/majorsilence/Reporting/wiki/27x-Hosting-Controls)

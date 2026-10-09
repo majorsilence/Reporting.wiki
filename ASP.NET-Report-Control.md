@@ -1,4 +1,4 @@
-> **Legacy — v4 / .NET Framework 4.8 only.** This page does not apply to the current v5 release targeting .NET 8+. For v5 web integration see [ASP.NET Core MVC](https://github.com/majorsilence/Reporting/wiki/ASP-NET-Core-MVC) and [Streaming PDF in ASP.NET Core](https://github.com/majorsilence/Reporting/wiki/Streaming-PDF-ASP-NET-Core).
+> **Legacy — v4 / .NET Framework 4.8 only.** This page does not apply to the current 26.x release targeting .NET 8+. For 26.x web integration see [ASP.NET Core MVC](https://github.com/majorsilence/Reporting/wiki/ASP-NET-Core-MVC) and [Streaming PDF in ASP.NET Core](https://github.com/majorsilence/Reporting/wiki/Streaming-PDF-ASP-NET-Core).
 
 ```powershell
 dotnet add package Majorsilence.Reporting.RdlAsp

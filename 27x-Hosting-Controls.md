@@ -1,7 +1,7 @@
 # Hosting the viewer and designer in your UI framework (27.x)
 
 > **27.x only (the `main` branch, not yet released).** This page describes the upcoming 27.x
-> release. It does not apply to the current v5 packages, where the WinForms/WPF viewer pages
+> release. It does not apply to the current 26.x packages, where the WinForms/WPF viewer pages
 > ([WinForms](WinForms-Viewer), [WPF](WPF-Viewer)) are still correct.
 
 The report viewer (`Majorsilence.Reporting.RdlViewer`) and designer (`Majorsilence.Reporting.RdlDesign`)

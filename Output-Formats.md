@@ -12,7 +12,7 @@ await report.RunRender(streamGen, OutputPresentationType.PDF);
 
 | Value | Extension | Notes |
 |-------|-----------|-------|
-| `PDF` | .pdf | Recommended PDF output via SkiaSharp (v5+). |
+| `PDF` | .pdf | Recommended PDF output via SkiaSharp (26.x+). |
 | `Excel2007` | .xlsx | Excel workbook with full report formatting. |
 | `Excel2007DataOnly` | .xlsx | Excel workbook — data rows only, no headers/footers/formatting. Useful for data export. |
 | `HTML` | .html | HTML fragment. Can be embedded in a web page. |

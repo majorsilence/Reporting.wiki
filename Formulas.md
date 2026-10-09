@@ -4,7 +4,7 @@ Majorsilence Reporting evaluates expressions written in **VB.NET syntax**. Expre
 
 ## Shorthand field notation
 
-v5 introduced a compact shorthand to reduce noise in expressions:
+26.x introduced a compact shorthand to reduce noise in expressions:
 
 | Shorthand | Full VB.NET equivalent | Notes |
 |-----------|------------------------|-------|

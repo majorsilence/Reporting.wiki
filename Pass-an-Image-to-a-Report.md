@@ -11,7 +11,7 @@ Image field expression on the report:
 =Convert.FromBase64String(Parameters!image_parameter_name.Value)
 ```
 
-## Version 5
+## Version 26.x
 
 ```c#
 using Majorsilence.Reporting.Rdl;

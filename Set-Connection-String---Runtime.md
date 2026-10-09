@@ -27,7 +27,7 @@ These instructions will add a new report parameter called ConnectionString that 
       * Click OK
     * If satisfied with the connection string click OK
 
-## Version 5 — C# Connection String
+## Version 26.x — C# Connection String
 
 ```c#
 using System.Windows.Forms;

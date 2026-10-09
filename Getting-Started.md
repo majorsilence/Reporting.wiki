@@ -140,7 +140,7 @@ Use **RdlDesigner** — a Windows application included with the project.
 
 ## "I'm upgrading from version 4"
 
-See the [Migration to v5](https://github.com/majorsilence/Reporting/wiki/Migration-to-v5) guide. Key changes:
+See the [Migration to 26.x](https://github.com/majorsilence/Reporting/wiki/Migration-to-26x) guide. Key changes:
 - Namespace: `fyiReporting.*` → `Majorsilence.Reporting.*`
 - All API methods are now `async`/`await`
 - Target framework: .NET Framework 4.x → .NET 8.0+
