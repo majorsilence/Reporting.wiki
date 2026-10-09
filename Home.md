@@ -131,6 +131,15 @@ await report.RunRender(ofs, OutputPresentationType.PDF);
 * [All wiki pages index](https://github.com/majorsilence/Reporting/wiki/_pages)
 
 
+# 27.x (main branch, upcoming release)
+
+These pages describe the `main` branch, which becomes the 27.x release. They do not apply to the
+current v5 packages above. In 27.x the viewer and designer are Majorsilence.Forms controls that run on
+Windows, Linux and macOS, and `LibRdlWpfViewer` is retired.
+
+* [Hosting the viewer and designer in WinForms, WPF, Avalonia, Uno, GTK 4 or a terminal](https://github.com/majorsilence/Reporting/wiki/27x-Hosting-Controls)
+
+
 # Legacy (v4 / .NET Framework)
 
 These pages cover features available only on the v4 branch (.NET Framework 4.x).
