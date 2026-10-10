@@ -76,6 +76,7 @@ RdlEngineConfig.RegisterDataProvider("Microsoft.Data.Sqlite",
     tableSelect: "SELECT name FROM sqlite_master WHERE type = 'table'");
 RdlEngineConfig.RegisterDataProvider("Microsoft.Data.SqlClient", cs => new Microsoft.Data.SqlClient.SqlConnection(cs));
 RdlEngineConfig.RegisterDataProvider("PostgreSQL", cs => new Npgsql.NpgsqlConnection(cs));
+RdlEngineConfig.RegisterDataProvider("Oracle.ManagedDataAccess", cs => new Oracle.ManagedDataAccess.Client.OracleConnection(cs));
 RdlEngineConfig.RegisterDataProvider("MySQL.NET", cs => new MySqlConnector.MySqlConnection(cs),
     tableSelect: "show tables", replaceParameters: true);
 ```
@@ -90,10 +91,11 @@ file unchanged.
 | SQLite (`Microsoft.Data.Sqlite`) | Works. |
 | SQL Server (`Microsoft.Data.SqlClient`) | Works, with one condition: it does not support `InvariantGlobalization`, so leave that off. |
 | PostgreSQL (`Npgsql`) | Works. |
+| Oracle (`Oracle.ManagedDataAccess.Core`) | Works. Register it as `Oracle.ManagedDataAccess`; the AOT `RdlCmd` and `RdlNative` do. |
 | MySQL, Oracle's `MySql.Data` | **Does not work.** It can create a connection but fails to open one: its static initializer uses `System.Configuration`, which Native AOT cannot run. |
 | MySQL, `MySqlConnector` | Works. The AOT `RdlCmd` and `RdlNative` serve the `MySQL.NET` provider name with MySqlConnector, so existing MySQL reports run unchanged; in your own app register `MySqlConnector.MySqlConnection` as shown above. |
 
-CI proves this by running the smoke test as a Native AOT binary against real PostgreSQL, MySQL and SQL Server
+CI proves this by running the smoke test as a Native AOT binary against real PostgreSQL, MySQL, Oracle and SQL Server
 servers (service containers, `aot-databases` workflow), and against a SQLite file in the normal AOT job. The
 repository also runs the Python wrapper's own test suite against the published AOT `rdlnative` library, so the
 native-library route is covered end to end.
