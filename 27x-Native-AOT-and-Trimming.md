@@ -56,13 +56,54 @@ await report.RunRender(new OneFileStreamGen("out.pdf", true), OutputPresentation
 | Feature | Why | Use instead |
 | --- | --- | --- |
 | `<CodeModules>` (loading an assembly named in the report) | Assemblies cannot be loaded at runtime | `RegisterType` / `RegisterInstanceFactory` |
-| VB `<Code>` blocks | The VB source is compiled at runtime | `RegisterCodeProvider`, or move the logic into a registered class |
+| VB `<Code>` blocks | The VB source is compiled at runtime | [Precompile at build time](#precompiling-code-blocks-opt-in), `RegisterCodeProvider`, or move the logic into a registered class |
 | Data providers, custom report items or compression modules named in `RdlEngineConfig.xml` | They are loaded from assemblies at runtime | `RegisterDataProvider`, `RegisterCustomReportItem`; compression falls back to the built-in Deflate |
 | XSLT data transforms | `XslCompiledTransform` generates IL | Transform the data before pushing it |
 | The WSDL web service data provider | Generates a proxy assembly at runtime | Call the service in your code and push the data |
 
 Each of these throws `PlatformNotSupportedException` under AOT with a message naming the replacement.
 `RdlDoctor` reports `<Code>`, `<CodeModules>` and the WebService provider (rule `DOC011`), so reports can be checked ahead of time.
+
+## Precompiling `<Code>` blocks (opt-in)
+
+A report's `<Code>` block is VB source that arrives at runtime. Native AOT has no JIT and no VB
+compiler, so by default the block is rejected with a report error. The opt-in `RdlCodeGen` build task
+moves the compilation to **build time**, where the VB compiler is available.
+
+> **Warning: full VB is not supported by the AOT runtime.** Only the `<Code>` text of the reports you list
+> at build time is compiled. A report loaded later with different code fails. Late binding
+> (`Option Strict Off` calls on `Object`) and reflection inside the code fail under AOT. ByRef, Optional
+> and ParamArray methods are skipped, and `Public Const`/`Public Dim` members are not reachable from
+> expressions. The build prints warning `RDLCODE100` every time until you set
+> `RdlPrecompileAcknowledgeLimits` to `true`. Treat the report files as trusted source: the build compiles
+> whatever VB they contain.
+
+How it works:
+
+1. A small **Visual Basic** class library imports the targets and lists the reports:
+
+   ```xml
+   <PropertyGroup>
+     <RdlPrecompileCode>true</RdlPrecompileCode>
+     <RootNamespace>ReportCode</RootNamespace>
+   </PropertyGroup>
+   <ItemGroup>
+     <RdlReports Include="../Reports/**/*.rdl" />
+   </ItemGroup>
+   ```
+
+2. Before compilation, `RdlCodeGen` reads each report's `<Code>`, wraps it in the same class the runtime
+   compiler would generate, and writes `RdlPrecompiledCode.g.vb`. For every public method it also writes a
+   direct-call dispatcher (no reflection), so the trimmer keeps the code.
+3. The VB compiler builds that file; your C# app references the library and calls
+   `ReportCode.RdlPrecompiledCode.Register()` once at startup, before parsing.
+4. When a report is parsed, the engine hashes its `<Code>` text (ignoring line endings and surrounding
+   whitespace) and uses the matching precompiled block. A block that was not precompiled gives the report
+   error `...requires VB.NET compilation... (code hash xxxx)`, naming the hash to look for.
+
+The same block works without AOT, so the report is unchanged. The repo example is
+`Examples/AotPrecompiledCode` (a `ReportCode.vbproj` plus an AOT console app). To write the functions by hand
+instead, see `Examples/AotCodeProvider`.
 
 ## Database drivers
 
