@@ -80,9 +80,14 @@ moves the compilation to **build time**, where the VB compiler is available.
 
 How it works:
 
-1. A small **Visual Basic** class library imports the targets and lists the reports:
+1. A small **Visual Basic** class library references the `Majorsilence.Reporting.AotCode` NuGet package (the
+   MSBuild targets and the generator tool; it imports itself) and lists the reports. It also references the
+   RdlEngine:
 
    ```xml
+   <ItemGroup>
+     <PackageReference Include="Majorsilence.Reporting.AotCode" Version="27.*" PrivateAssets="all" />
+   </ItemGroup>
    <PropertyGroup>
      <RdlPrecompileCode>true</RdlPrecompileCode>
      <RootNamespace>ReportCode</RootNamespace>
@@ -102,7 +107,8 @@ How it works:
    error `...requires VB.NET compilation... (code hash xxxx)`, naming the hash to look for.
 
 The same block works without AOT, so the report is unchanged. The repo example is
-`Examples/AotPrecompiledCode` (a `ReportCode.vbproj` plus an AOT console app). To write the functions by hand
+`Examples/AotPrecompiledCode` (a `ReportCode.vbproj` plus an AOT console app; inside the repo it imports the targets
+from source instead of the package). To write the functions by hand
 instead, see `Examples/AotCodeProvider`.
 
 ## Database drivers
@@ -138,8 +144,9 @@ file unchanged.
 
 CI proves this by running the smoke test as a Native AOT binary against real PostgreSQL, MySQL, Oracle and SQL Server
 servers (service containers, `aot-databases` workflow), and against a SQLite file in the normal AOT job. The
-repository also runs the Python wrapper's own test suite against the published AOT `rdlnative` library, so the
-native-library route is covered end to end.
+repository also runs the own test suites of the Python, Ruby, PHP and Rust wrappers against the published AOT
+`rdlnative` library (the `linux-build` job checks out each wrapper's default branch), so the native-library route
+is covered end to end for all four languages.
 
 The built-in providers in `Majorsilence.Reporting.DataProviders` (JSON, XML, text, file-directory, log, Gedcom,
 iTunes) are analyzed and warning-free; only the WSDL web service provider is unsupported (see above).
