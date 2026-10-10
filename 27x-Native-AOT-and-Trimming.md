@@ -17,18 +17,19 @@ in CI (`Examples/RdlAotSmokeTest`), so these claims are exercised, not just anal
 | --- | --- |
 | Built-in expression functions | `Math`, `Convert`, `String`, `Financial` and the VB functions (`Left`, `Format`, `IIf`, ...). |
 | Tables, lists, matrices, charts, groups, aggregates, subreports | |
-| Output formats | PDF, HTML, XML, CSV, RTF, Excel, TIFF. |
+| Output formats | PDF (including encryption and signing), HTML, XML, CSV, RTF, Word, MHTML, Excel, TIFF. |
 | Databases | SQLite, SQL Server, PostgreSQL, MySQL through `RegisterDataProvider` (see below). |
 | Pushing data | `DataSet.SetData<T>(IEnumerable<T>)`, `DataSet.SetCollectionData(...)`, `SetData(DataTable)`, `SetData(IDataReader)`, `SetData(XmlDocument)`. |
 | Static helper classes in expressions | Register with `RdlEngineConfig.RegisterType`. |
 | Instance helper classes (`<Classes>`) | Register with `RegisterType` **and** `RegisterInstanceFactory`. |
-| Custom report items (barcodes, QR codes, your own) | Register with `RegisterCustomReportItem<T>(name)`. |
+| Custom report items (barcodes, QR codes, your own) | Register with `RegisterCustomReportItem<T>(name)`; every barcode type shipped in `RdlCri` is tested. |
 | Custom code in expressions | Register a code provider with `RdlEngineConfig.RegisterCodeProvider`. |
 
 The CI smoke test renders built-in functions, registered static and instance helpers, a registered custom
 report item, every way of pushing data (`SetData<T>`, `SetCollectionData`, `DataTable`, `IDataReader`,
 `XmlDocument`), groups and aggregates, a matrix, a list, a chart, a subreport, a SQLite query, and the PDF,
-HTML, XML, CSV, RTF, Excel and TIFF renderers.
+HTML, XML, CSV, RTF, Word, MHTML, Excel (three variants) and TIFF renderers, all ten barcode and QR types,
+and PDF encryption and digital signing applied by the engine.
 
 Call every `Register...` method before `RdlEngineConfigInit()` and before parsing a report.
 
@@ -75,19 +76,27 @@ RdlEngineConfig.RegisterDataProvider("Microsoft.Data.Sqlite",
     tableSelect: "SELECT name FROM sqlite_master WHERE type = 'table'");
 RdlEngineConfig.RegisterDataProvider("Microsoft.Data.SqlClient", cs => new Microsoft.Data.SqlClient.SqlConnection(cs));
 RdlEngineConfig.RegisterDataProvider("PostgreSQL", cs => new Npgsql.NpgsqlConnection(cs));
-RdlEngineConfig.RegisterDataProvider("MySQL.NET", cs => new MySql.Data.MySqlClient.MySqlConnection(cs),
+RdlEngineConfig.RegisterDataProvider("MySQL.NET", cs => new MySqlConnector.MySqlConnection(cs),
     tableSelect: "show tables", replaceParameters: true);
 ```
 
 Call it before `RdlEngineConfigInit()`. A registered provider takes precedence over a config-file entry of
 the same name, and it also tells `RdlDoctor` the provider exists. `RdlCmd` and `RdlNative` register these
-four drivers themselves when they run as a Native AOT binary; in a normal .NET run they keep using the config
+drivers themselves when they run as a Native AOT binary; in a normal .NET run they keep using the config
 file unchanged.
 
-What is exercised in CI, as a Native AOT binary: a real SQLite query with a report parameter, and the
-SQL Server, PostgreSQL and MySQL drivers creating connections and commands (no server is contacted, so a live
-connection to those three is not tested). The drivers' own AOT support is theirs; the ADO.NET providers named
-above load and build commands under AOT, but check your own queries and types against your server.
+| Driver | Under Native AOT |
+| --- | --- |
+| SQLite (`Microsoft.Data.Sqlite`) | Works. |
+| SQL Server (`Microsoft.Data.SqlClient`) | Works, with one condition: it does not support `InvariantGlobalization`, so leave that off. |
+| PostgreSQL (`Npgsql`) | Works. |
+| MySQL, Oracle's `MySql.Data` | **Does not work.** It can create a connection but fails to open one: its static initializer uses `System.Configuration`, which Native AOT cannot run. |
+| MySQL, `MySqlConnector` | Works. The AOT `RdlCmd` and `RdlNative` serve the `MySQL.NET` provider name with MySqlConnector, so existing MySQL reports run unchanged; in your own app register `MySqlConnector.MySqlConnection` as shown above. |
+
+CI proves this by running the smoke test as a Native AOT binary against real PostgreSQL, MySQL and SQL Server
+servers (service containers, `aot-databases` workflow), and against a SQLite file in the normal AOT job. The
+repository also runs the Python wrapper's own test suite against the published AOT `rdlnative` library, so the
+native-library route is covered end to end.
 
 The built-in providers in `Majorsilence.Reporting.DataProviders` (JSON, XML, text, file-directory, log, Gedcom,
 iTunes) are analyzed and warning-free; only the WSDL web service provider is unsupported (see above).
