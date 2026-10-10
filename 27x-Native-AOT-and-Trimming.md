@@ -60,14 +60,15 @@ await report.RunRender(new OneFileStreamGen("out.pdf", true), OutputPresentation
 | The WSDL web service data provider | Generates a proxy assembly at runtime | Call the service in your code and push the data |
 
 Each of these throws `PlatformNotSupportedException` under AOT with a message naming the replacement.
-`RdlDoctor` reports `<CodeModule>` usage so reports can be checked ahead of time.
+`RdlDoctor` reports `<Code>`, `<CodeModules>` and the WebService provider (rule `DOC011`), so reports can be checked ahead of time.
 
 ## Database drivers
 
 Database access goes through the third-party drivers you reference
 (`Microsoft.Data.SqlClient`, `Npgsql`, `MySql.Data`, `Microsoft.Data.Sqlite`). Their AOT support is theirs,
-and has not been verified here. The `Majorsilence.Reporting.DataProviders` package is still being
-brought up to the same standard; see the issue tracker.
+and has not been verified here. The `Majorsilence.Reporting.DataProviders` package (JSON, XML, text,
+file-directory, log, Gedcom, iTunes) is analyzed and warning-free; only its WSDL web service provider is
+unsupported (see above).
 
 ## Publishing
 
