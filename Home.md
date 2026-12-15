@@ -139,6 +139,7 @@ Windows, Linux and macOS, and `LibRdlWpfViewer` is retired.
 
 * [Hosting the viewer and designer in WinForms, WPF, Avalonia, Uno, GTK 4 or a terminal](https://github.com/majorsilence/Reporting/wiki/27x-Hosting-Controls)
 * [Native AOT and trimming — what works, what to register, what is unsupported](https://github.com/majorsilence/Reporting/wiki/27x-Native-AOT-and-Trimming)
+* Language libraries for reports and PDFs: [Python](https://github.com/majorsilence/Reporting/wiki/27x-Python) · [Ruby](https://github.com/majorsilence/Reporting/wiki/27x-Ruby) · [PHP](https://github.com/majorsilence/Reporting/wiki/27x-PHP) · [Rust](https://github.com/majorsilence/Reporting/wiki/27x-Rust)
 
 
 # Legacy (v4 / .NET Framework)
