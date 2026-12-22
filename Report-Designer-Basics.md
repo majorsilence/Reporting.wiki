@@ -1,5 +1,7 @@
 # Report Designer Basics
 
+> **Using 27.x?** The designer has a new interface and runs on Windows, macOS and Linux. See [The report designer (27.x)](27x-Designer).
+
 The Report Designer is a Windows application for creating and editing `.rdl` report files visually. It provides a WYSIWYG layout surface, a properties panel, and a live preview.
 
 ## The designer window

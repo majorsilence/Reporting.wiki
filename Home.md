@@ -4,7 +4,7 @@ Welcome to the Majorsilence Reporting (formerly My-FyiReporting) wiki.
 
 Majorsilence Reporting is a powerful, open-source .NET reporting framework for creating, designing, and delivering rich reports. Supporting .NET 8.0 and 10.0, it provides a flexible platform for building reports from a variety of data sources. With a drag-and-drop designer, multiple viewer options, and cross-platform rendering via SkiaSharp, it suits both desktop and web applications.
 
-**The core engine supports Linux and macOS for server-side report generation. The WinForms designer and viewer are Windows-only but there is a cross platform avalonia viewer.**
+**The core engine supports Linux and macOS for server-side report generation. The WinForms designer and viewer are Windows-only but there is a cross platform avalonia viewer. From [27.x](#27x-main-branch-upcoming-release), currently a pre-release, the designer and viewer run on Windows, macOS and Linux.**
 
 * [Main project page](https://github.com/majorsilence/Reporting/#readme)
 * Active project? Yes, still maintained as of 2026.
@@ -137,6 +137,8 @@ These pages describe the `main` branch, which becomes the 27.x release. They do 
 current 26.x packages above. In 27.x the viewer and designer are Majorsilence.Forms controls that run on
 Windows, Linux and macOS, and `LibRdlWpfViewer` is retired.
 
+* [The report designer — ribbon, properties, themes, shortcuts, and where the old menus went](https://github.com/majorsilence/Reporting/wiki/27x-Designer)
+* [The report viewer and reader — toolbar, themes, new members, upgrading](https://github.com/majorsilence/Reporting/wiki/27x-Viewer)
 * [Hosting the viewer and designer in WinForms, WPF, Avalonia, Uno, GTK 4 or a terminal](https://github.com/majorsilence/Reporting/wiki/27x-Hosting-Controls)
 * [Native AOT and trimming — what works, what to register, what is unsupported](https://github.com/majorsilence/Reporting/wiki/27x-Native-AOT-and-Trimming)
 * Language libraries for reports and PDFs: [Python](https://github.com/majorsilence/Reporting/wiki/27x-Python) · [Ruby](https://github.com/majorsilence/Reporting/wiki/27x-Ruby) · [PHP](https://github.com/majorsilence/Reporting/wiki/27x-PHP) · [Rust](https://github.com/majorsilence/Reporting/wiki/27x-Rust)

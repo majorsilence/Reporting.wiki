@@ -41,6 +41,9 @@ In every snippet below:
 var viewer = new Majorsilence.Reporting.RdlViewer.RdlViewer { Dock = Majorsilence.Forms.DockStyle.Fill };
 ```
 
+For the toolbar, themes and new members, see [The report viewer and reader](27x-Viewer) and
+[The report designer](27x-Designer#embedding-the-designer).
+
 ## System.Windows.Forms (existing WinForms apps)
 
 This is how existing WinForms users keep embedding the same controls they had before the move to

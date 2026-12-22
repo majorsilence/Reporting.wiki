@@ -1,3 +1,5 @@
+> **Using 27.x?** The designer is no longer Windows-only. See [Hosting the viewer and designer (27.x)](27x-Hosting-Controls).
+
 ```powershell
 dotnet add package Majorsilence.Reporting.ReportDesigner
 ```

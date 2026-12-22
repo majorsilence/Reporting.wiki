@@ -1,3 +1,5 @@
+> **Using 27.x?** The viewer looks and is hosted differently. See [The report viewer and reader (27.x)](27x-Viewer) and [Hosting the viewer and designer (27.x)](27x-Hosting-Controls).
+
 ```powershell
 dotnet add package Majorsilence.Reporting.RdlViewer
 ```

@@ -1,3 +1,5 @@
+> **Using 27.x?** The control is no longer Windows-only, and it has a new interface. See [Embedding the designer](27x-Designer#embedding-the-designer) and [Hosting the viewer and designer (27.x)](27x-Hosting-Controls).
+
 The Majorsilence Reporting designer control can be used from a Windows Forms or WPF application (Windows-only).
 
 ```powershell

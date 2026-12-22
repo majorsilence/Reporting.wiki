@@ -1,5 +1,7 @@
 # Report Parameters
 
+> **Using 27.x?** There is no Report menu. See [Where did it go?](27x-Designer#where-did-it-go) for opening the parameters.
+
 Parameters let you pass values into a report at run time — filtering SQL queries, controlling layout, or displaying user-selected dates and IDs. This page covers defining parameters in the designer and supplying values from code.
 
 ## Defining parameters in the designer

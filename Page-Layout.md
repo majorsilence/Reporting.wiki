@@ -1,5 +1,7 @@
 # Page Layout
 
+> **Using 27.x?** There is no Report menu. See [Where did it go?](27x-Designer#where-did-it-go) for opening Report Properties.
+
 Page layout settings control the physical size, orientation, and margins of each page in the rendered output. These settings are stored in the RDL file and apply to all output formats (PDF, Excel, HTML, TIFF, etc.).
 
 ## Opening Report Properties

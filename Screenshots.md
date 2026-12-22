@@ -1,5 +1,7 @@
 # Screenshots
 
+> **Using 27.x?** These pictures show the 26.x interface. The new one is in [The report designer (27.x)](27x-Designer) and [The report viewer and reader (27.x)](27x-Viewer).
+
 Designer with data
 
 ![Designer with Data](screenshots/DesignerWithData.png)

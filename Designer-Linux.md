@@ -1,5 +1,7 @@
 # Running the Designer on Linux
 
+> **Using 27.x?** The designer runs on Linux without Wine. See [The report designer (27.x)](27x-Designer).
+
 The RdlDesigner is a WinForms application that requires Windows. On Linux it can be run under **Wine** with the .NET Desktop Runtime installed inside the Wine prefix.
 
 > For cross-platform report viewing and server-side export, no Wine is needed — the core engine and the [Avalonia viewer](https://github.com/majorsilence/Reporting/wiki/Avalonia-Viewer) run natively on Linux. Wine is only required if you need the visual designer on a Linux desktop.

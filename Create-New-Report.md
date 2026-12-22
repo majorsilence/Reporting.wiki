@@ -1,4 +1,7 @@
 # Create New Report
+
+> **Using 27.x?** The wizard has the same steps in a new layout, and the menus are now a ribbon. See [The report designer (27.x)](27x-Designer).
+
 Find RdlDesigner in your start menu or in the folder you downloaded it into.  Run **RdlDesigner.exe** and click the New Report button _(or top menu bar option File..New Report)_ for the "New Report from Database" wizard...
 
 ![New Report Button](images/fyi-0001-new-report-button.png)

@@ -1,5 +1,7 @@
 # Viewer Toolbar Control
 
+> **Using 27.x?** The toolbar has different buttons. See [The report viewer and reader (27.x)](27x-Viewer).
+
 `ViewerToolstrip` is a WinForms control that wraps `RdlViewer` and provides a standard report toolbar — open, save, print, zoom, and page navigation — without requiring you to build it yourself.
 
 ## Install
