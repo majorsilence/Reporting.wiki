@@ -14,25 +14,24 @@ dotnet add package Majorsilence.Reporting.RdlAsp.Mvc
 
 ```c#
 using Majorsilence.Reporting.Rdl;
+using Majorsilence.Reporting.RdlAsp;
 
 var builder = WebApplication.CreateBuilder(args);
+
+// Reads ReportsFolder from appsettings.json
+var settings = new Settings();
+builder.Configuration.Bind("Settings", settings);
+builder.Services.AddSingleton(settings);
 builder.Services.AddControllersWithViews();
 
 var app = builder.Build();
 
-// Initialise the reporting engine once at startup
+// One time per app instance
 RdlEngineConfig.RdlEngineConfigInit();
 
 app.UseStaticFiles();
 app.UseRouting();
-app.MapControllerRoute(
-    name: "default",
-    pattern: "{controller=Home}/{action=Index}/{id?}");
-
-// Register the built-in report routes
-app.MapControllerRoute(
-    name: "msr",
-    pattern: "msr/{controller=RdlReport}/{action=Index}/{id?}");
+app.MapControllers();
 
 app.Run();
 ```
@@ -63,29 +62,35 @@ The path is relative to the application's working directory (`ContentRootPath`).
 
 | Route | Method | Description |
 |-------|--------|-------------|
-| `/msr/RdlList` | GET | Returns a list of all `.rdl` files in the reports folder |
+| `/msr/RdlList` | GET | A web page with links to the `.rdl` files in the reports folder |
 | `/msr/RdlReport/ShowFile/{reportFile}/{type?}` | GET | Renders the named report |
 
 ### Report list
 
-`GET /msr/RdlList` returns a JSON array of available report filenames found in the configured reports folder.
+`GET /msr/RdlList` returns an HTML table with a link to each report in the reports folder.
 
 ### Render a report
 
 `GET /msr/RdlReport/ShowFile/MyReport.rdl/pdf`
 
-The `type` segment controls output format. Supported values mirror `OutputPresentationType`:
+The `type` segment sets the output format. Without it you get HTML.
 
 | `type` value | Output |
 |-------------|--------|
 | `pdf` | PDF document |
-| `excel` | Excel 2007 workbook |
+| `xlsx` | Excel workbook |
 | `csv` | Comma-separated values |
-| `html` | HTML fragment |
+| `html` | HTML |
+| `xml` | XML |
+| `rtf` | Rich text |
+| `docx`, `pptx` | Word and PowerPoint (27.x only) |
 
 The response sets the correct `Content-Type` header and streams the output directly.
 
 ## Passing parameters via query string
+
+> **26.0.10:** links with parameters fail with a server error, and only `html` and `pdf` return a report; the other formats
+> come back empty. Use 27.x, or write [your own controller](#custom-controller-approach).
 
 Append report parameters as query string values:
 

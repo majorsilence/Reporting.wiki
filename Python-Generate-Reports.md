@@ -1,12 +1,13 @@
-You can download the python wrapper for RdlCmd from the release page or you can download it from the master branch.
+The Python wrapper has its own repository, [reporting-python](https://github.com/majorsilence/reporting-python). Its readme is the most
+up-to-date guide, and has two other wrappers that don't need .NET installed. For 27.x, see also [Python (27.x)](27x-Python).
 
-* https://github.com/majorsilence/Reporting/releases
-* https://github.com/majorsilence/Reporting/tree/master/LanguageWrappers/python 
-    * Examples of using python are in the Examples folder in the above link.
+```bash
+pip install majorsilence-reporting
+```
 
-Tested with python-3.13.2.
-
-The recommend way to use this code is to copy the report.pyfile into your project.  It is a thin layer and rarely changes.
+This page covers the wrapper that runs RdlCmd, [report.py](https://github.com/majorsilence/reporting-python/blob/main/src/majorsilence_reporting/report.py).
+RdlCmd is on the [release page](https://github.com/majorsilence/Reporting/releases). You can also copy that one file into your
+project, which is what the examples below do.
 
 # Details
 
@@ -14,11 +15,11 @@ The recommend way to use this code is to copy the report.pyfile into your projec
 * Class: __Report(path_to_rdl_file, path_to_rdlcmd, path_to_dotnet)__
 * Functions: 
     * __export(export_type, save_path)__
-        * export_type: "pdf", "csv", "xslx", "xml", "rtf", "tif", "html"
+        * export_type: "pdf", "csv", "xlsx", "xml", "rtf", "tif", "html"
             * If type does not match it will default to pdf
         * save_path: the directory path and file name that will be generated
     * __export_to_memory(export_type)__
-        * export type: "pdf", "csv", "xslx", "xml", "rtf", "tif", "html"
+        * export type: "pdf", "csv", "xlsx", "xml", "rtf", "tif", "html"
         * If type does not match it will default to pdf
 
 
@@ -27,7 +28,7 @@ The recommend way to use this code is to copy the report.pyfile into your projec
 The examples demonstrate setup and generating a report.
 
 ## basic example
-Example of calling a [basic report](https://github.com/majorsilence/Reporting/blob/master/LanguageWrappers/python/Examples/test1.py) and generating the file test1.pdf.
+Example of calling a [basic report](https://github.com/majorsilence/reporting-python/blob/main/Examples/test1.py) and generating the file test1.pdf.
 
 ```python
 #! /usr/bin/env python

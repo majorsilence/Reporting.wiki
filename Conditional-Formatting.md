@@ -113,7 +113,8 @@ Or use a formatted representation:
 
 ## Tips
 
-- **`IIf` evaluates both branches** even when a branch won't be returned. If either branch can throw (e.g. division by zero, null access), guard it first with `IsNothing` or a null check.
+- `IIf` only works out the value it returns, so `=IIf({Count} = 0, 0.0, {Total} / {Count})` is safe.
+- The result takes the type of the first value. Write `0.0` instead of `0` when the other value has decimals, or it is rounded to a whole number.
 - For more than two conditions, `Switch` is cleaner than nested `IIf` calls.
 - Named colours (`LightGreen`, `Coral`, `SteelBlue`) are generally more readable in expressions than hex codes.
 - Test conditional formatting in the **Preview** tab to see realistic data before exporting.

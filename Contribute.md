@@ -15,16 +15,29 @@ If it doesn't have a feature that you want it to have, add it.  If it has a bug 
 
 
 # Setup
-* Minimum requirements is either visual studio 2022 or rider 2025.1
-    * newer is better
+* For `main`, install the .NET 10 and .NET 11 SDKs, and an editor that supports them
+* For `release/26.0.x`, use Visual Studio 2022 or Rider 2025.1, or newer
 * Create github account if you already do not have one
-* Create a fork of Reporting master branch
+* Create a fork of Reporting, and a branch from `main` for 27.x or `release/26.0.x` for fixes to the stable version
 * Do your changes
 * Commit your changes to your fork
 * Send a pull request and it will merged or given feed back
 
 
+# Building
+
+On `main`, one script builds and tests everything on Windows, Linux and macOS:
+
+```bash
+dotnet build/build.cs -- --target=Build
+dotnet build/build.cs -- --target=Test
+```
+
+The [Readme](https://github.com/majorsilence/Reporting#building) lists the other targets.
+
 # Layout:
+
+The designer, viewer, reader and map designer run on Windows, Linux and macOS on `main` (27.x), and only on Windows in 26.x.
 
 * DataProviders
 * Majorsilence.Reporting.UI.RdlAvalonia
@@ -38,7 +51,6 @@ If it doesn't have a feature that you want it to have, add it.  If it has a bug 
 * RdlCreator
     * Code-first report creation and generation
 * RdlDesign
-    * Windows only
     * Graphical drag-and-drop report designer
 * RdlDesktop
     * Simple HTTP report server
@@ -49,21 +61,17 @@ If it doesn't have a feature that you want it to have, add it.  If it has a bug 
 * RdlGtk3Viewer
     * GTK Sharp 3 standalone viewer application
 * RdlReader
-    * Windows only
     * Standalone viewer executable
 * RdlViewer
-    * Windows only
-    * WinForms viewer control
+    * Report viewer control
 * LibRdlWpfViewer
-    * Windows only
-    * WPF viewer control
+    * WPF viewer control (26.x only, on Windows)
 * RdlMapFile
-    * Windows only
-    * Map viewer
+    * Map file designer
 
 # Build configurations
 
-The solution has four build configurations:
+In 26.x, the solution has four build configurations:
 
 | Configuration | Backend | Use for |
 |---|---|---|
@@ -77,6 +85,5 @@ Report file format specifications can be obtained from microsoft.  I believe fyi
 compatible with RDL 2005.  If you want to add more features see the specifications.
 
 * RDL specifications: [http://msdn.microsoft.com/en-us/library/dd297486%28v=sql.100%29.aspx](http://msdn.microsoft.com/en-us/library/dd297486%28v=sql.100%29.aspx)
-* 2005 direct link: [http://download.microsoft.com/download/c/2/0/c2091a26-d7bf-4464-8535-dbc31fb45d3c/rdlNov05.pdf](http://download.microsoft.com/download/c/2/0/c2091a26-d7bf-4464-8535-dbc31fb45d3c/rdlNov05.pdf)
-* 2008 direct link: [http://download.microsoft.com/download/6/5/7/6575f1c8-4607-48d2-941d-c69622e11c32/RDL_spec_08.pdf](http://download.microsoft.com/download/6/5/7/6575f1c8-4607-48d2-941d-c69622e11c32/RDL_spec_08.pdf)
+* All versions, from 2005 on: [MS-RDL, Report Definition Language File Format](https://learn.microsoft.com/en-us/openspecs/sql_server_protocols/ms-rdl/53287204-7cd0-4bc9-a5cd-d42a5925dca1)
 * 2008 R2 direct link: [http://download.microsoft.com/download/B/E/1/BE1AABB3-6ED8-4C3C-AF91-448AB733B1AF/Report%20Definition.xps](http://download.microsoft.com/download/B/E/1/BE1AABB3-6ED8-4C3C-AF91-448AB733B1AF/Report%20Definition.xps)

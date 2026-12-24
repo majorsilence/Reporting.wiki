@@ -12,7 +12,7 @@ url=TestData.json;auth=Basic: PLACEHOLDER
 ```
 
 ```
-url=https://raw.githubusercontent.com/majorsilence/Reporting/refs/heads/master/RdlCreator.Tests/TestData.json;auth=basic: Placeholder
+url=https://raw.githubusercontent.com/majorsilence/Reporting/refs/heads/main/RdlCreator.Tests/TestData.json;auth=basic: Placeholder
 ```
      
 
@@ -21,6 +21,8 @@ url=https://raw.githubusercontent.com/majorsilence/Reporting/refs/heads/master/R
 ```
 columns=EmployeID,LastName,FirstName,Title
 ```
+
+The names must match the ones in the file. `EmployeID` is how the sample file, `TestData.json`, spells it.
 
 # Example DataSource and CommandText
 
@@ -31,7 +33,7 @@ columns=EmployeID,LastName,FirstName,Title
     <DataSource Name="DS1">
       <ConnectionProperties>
         <DataProvider>Json</DataProvider>
-        <ConnectString>file=C:\Users\peter\source\repos\Reporting\RdlCreator.Tests\NestedJsonData.json</ConnectString>
+        <ConnectString>file=C:\data\NestedJsonData.json</ConnectString>
       </ConnectionProperties>
     </DataSource>
   </DataSources>
@@ -42,7 +44,7 @@ columns=EmployeID,LastName,FirstName,Title
         <DataSourceName>DS1</DataSourceName>
         <CommandText>columns=EmployeeID,FirstName,LastName,ContactInfo_Phone,ContactInfo_Email</CommandText>
       </Query>
-    <DataSet>
+    </DataSet>
  </DataSets>
 </Report>
 ```

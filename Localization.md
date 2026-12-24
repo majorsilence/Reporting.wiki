@@ -33,10 +33,10 @@ Report field values, parameter labels, and header/footer text are data-driven â€
 
 Format report values using .NET format strings in [expressions](https://github.com/majorsilence/Reporting/wiki/Formulas):
 
-```vb
-=Format({Amount}, "C2")             ' uses the report's culture setting
-=Format({OrderDate}, "d")           ' short date, culture-aware
-```
+| Expression | Result |
+|---|---|
+| `=Format({Amount}, "C2")` | Currency, in the report's language |
+| `=Format({OrderDate}, "d")` | Short date, in the report's language |
 
 The culture used for formatting follows the thread culture of the process rendering the report. Set `Thread.CurrentThread.CurrentCulture` before calling `RunRender` to control number separators, currency symbols, and date formats for a specific locale.
 

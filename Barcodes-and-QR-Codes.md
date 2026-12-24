@@ -26,7 +26,7 @@ This has no effect on PDF, Excel, or other non-HTML output formats.
     <CustomProperties>
       <CustomProperty>
         <Name>Code</Name>
-        <Value>=Fields!PLACEHODER_FIELD.Value</Value>
+        <Value>=Fields!PLACEHOLDER_FIELD.Value</Value>
       </CustomProperty>
     </CustomProperties>
   <Left>1.13pt</Left>
@@ -43,7 +43,7 @@ This has no effect on PDF, Excel, or other non-HTML output formats.
     <CustomProperties>
       <CustomProperty>
         <Name>Code</Name>
-        <Value>=Fields!PLACEHODER_FIELD.Value</Value>
+        <Value>=Fields!PLACEHOLDER_FIELD.Value</Value>
       </CustomProperty>
     </CustomProperties>
   <Left>1.13pt</Left>
@@ -60,7 +60,7 @@ This has no effect on PDF, Excel, or other non-HTML output formats.
     <CustomProperties>
       <CustomProperty>
         <Name>Code</Name>
-        <Value>=Fields!PLACEHODER_FIELD.Value</Value>
+        <Value>=Fields!PLACEHOLDER_FIELD.Value</Value>
       </CustomProperty>
     </CustomProperties>
   <Left>1.13pt</Left>
@@ -78,7 +78,7 @@ This has no effect on PDF, Excel, or other non-HTML output formats.
     <CustomProperties>
       <CustomProperty>
         <Name>Code</Name>
-        <Value>=Fields!PLACEHODER_FIELD.Value</Value>
+        <Value>=Fields!PLACEHOLDER_FIELD.Value</Value>
       </CustomProperty>
     </CustomProperties>
   <Left>1.13pt</Left>
@@ -95,7 +95,7 @@ This has no effect on PDF, Excel, or other non-HTML output formats.
     <CustomProperties>
       <CustomProperty>
         <Name>Code</Name>
-        <Value>=Fields!PLACEHODER_FIELD.Value</Value>
+        <Value>=Fields!PLACEHOLDER_FIELD.Value</Value>
       </CustomProperty>
     </CustomProperties>
   <Left>1.13pt</Left>
@@ -131,7 +131,7 @@ This has no effect on PDF, Excel, or other non-HTML output formats.
     <CustomProperties>
       <CustomProperty>
         <Name>Code</Name>
-        <Value>=Fields!PLACEHODER_FIELD.Value</Value>
+        <Value>=Fields!PLACEHOLDER_FIELD.Value</Value>
       </CustomProperty>
     </CustomProperties>
   <Left>1.13pt</Left>
@@ -148,7 +148,7 @@ This has no effect on PDF, Excel, or other non-HTML output formats.
     <CustomProperties>
       <CustomProperty>
         <Name>Code</Name>
-        <Value>=Fields!PLACEHODER_FIELD.Value</Value>
+        <Value>=Fields!PLACEHOLDER_FIELD.Value</Value>
       </CustomProperty>
     </CustomProperties>
   <Left>1.13pt</Left>

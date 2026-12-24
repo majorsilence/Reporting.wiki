@@ -91,19 +91,29 @@ Use the `RunningValue` function to accumulate a value across rows:
 
 Add a footer row to the outermost group (or the table itself) and use the dataset name as scope:
 
-```vb
-=Sum({Amount}, "OrdersDataSet")          ' grand total
-=Count({OrderId}, "OrdersDataSet")       ' total row count
-=Avg({OrderTotal}, "OrdersDataSet")      ' overall average
-```
+| Expression | Result |
+|---|---|
+| `=Sum({Amount}, "OrdersDataSet")` | Grand total |
+| `=Count({OrderId}, "OrdersDataSet")` | Number of rows |
+| `=Avg({OrderTotal}, "OrdersDataSet")` | Overall average |
 
 ## Filtering groups
 
-To exclude groups based on a condition, set a **Filter** on the group in the Grouping Properties dialog. For example, to show only groups where the total exceeds 1000:
+Filter groups in the query. A **Filter** on the group itself doesn't work in 26.0.10 or 27.0.0-alpha.23: one that uses a total, such as
+`=Sum({Amount})`, stops the report from running, and any other is ignored.
 
-- **Expression:** `=Sum({Amount})`
-- **Operator:** `>`
-- **Value:** `1000`
+This keeps only the categories that total more than 1000:
+
+```sql
+SELECT CategoryName, ProductName, LineTotal
+FROM Sales
+WHERE CategoryName IN (
+    SELECT CategoryName
+    FROM Sales
+    GROUP BY CategoryName
+    HAVING SUM(LineTotal) > 1000
+)
+```
 
 ## Example: Sales by category with subtotals
 

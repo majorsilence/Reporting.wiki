@@ -93,12 +93,12 @@ See [Sub-reports](https://github.com/majorsilence/Reporting/wiki/Subreports).
 
 ---
 
-## Expression errors / #Error in cells
+## Expression errors: blank cells or ∞
 
-An expression error renders as `#Error` in the affected cell and adds a message to `ErrorItems` with severity 1–4 (the report still runs).
+When an expression fails for a row, its cell is left blank and a message is added to `ErrorItems` with severity 4. The report still runs.
 
 Common causes:
-- Division by zero: `=Fields!Total.Value / Fields!Count.Value` when `Count` is 0. Fix: `=IIf({Count} = 0, 0, {Total} / {Count})`.
+- Division by zero: `={Total} / {Count}` shows `∞` when `Count` is 0. Fix: `=IIf({Count} = 0, 0.0, {Total} / {Count})`. Write `0.0`, not `0`: the result takes the type of the first value, so `0` would round every result to a whole number.
 - Null reference: accessing a field that is `NULL` in the database. Fix: `=IIf(IsNothing({Notes}), "", {Notes})`.
 - Type mismatch: passing a string field to a numeric function. Fix: `=CDbl({StringAmount})`.
 

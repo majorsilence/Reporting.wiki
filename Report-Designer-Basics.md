@@ -82,7 +82,7 @@ With an item selected, the right-hand panel lists every property. Key properties
 
 Right-clicking an item opens a context menu with shortcuts:
 
-- **Properties** — tabbed dialog with all settings including Action, Border, Fill, and Format tabs
+- **Properties** — tabbed dialog with all settings, on tabs such as Interactivity and Format
 - **Cut / Copy / Paste**
 - **Bring to Front / Send to Back** — control z-order for overlapping items
 - **Add Group Above / Below** — (on table rows) add a group row
@@ -114,12 +114,12 @@ See [Expressions and Formulas](https://github.com/majorsilence/Reporting/wiki/Fo
 
 To format a numeric field, set the `Value` expression using `Format()`:
 
-```vb
-=Format({Amount}, "C2")         ' $1,234.56
-=Format({Amount}, "#,##0.00")   ' 1,234.56
-=Format({Ratio}, "P1")          ' 42.3%
-=Format({OrderDate}, "yyyy-MM-dd")
-```
+| Expression | Result |
+|---|---|
+| `=Format({Amount}, "C2")` | `$1,234.56` |
+| `=Format({Amount}, "#,##0.00")` | `1,234.56` |
+| `=Format({Ratio}, "P1")` | `42.3%` |
+| `=Format({OrderDate}, "yyyy-MM-dd")` | `2024-01-15` |
 
 Or use the **Format** property on the Textbox to apply a format string without wrapping the expression.
 

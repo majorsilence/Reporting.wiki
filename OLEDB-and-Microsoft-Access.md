@@ -271,16 +271,16 @@ If you have an existing RDL report definition and want to change its connection 
 ```csharp
 using Majorsilence.Reporting.Rdl;
 
-// Load existing report
-var rdlParser = new RDLParser("path/to/existing/report.rdl");
-var report = await rdlParser.Parse();
+// RDLParser takes the report's XML, not its path
+var rdlParser = new RDLParser(await File.ReadAllTextAsync("path/to/existing/report.rdl"))
+{
+    Folder = "path/to/existing",
+    OverwriteConnectionString = @"Provider=Microsoft.ACE.OLEDB.12.0;Data Source=C:\new\path\database.accdb;"
+};
+using var report = await rdlParser.Parse();
 
-// Override connection string at runtime
-report.OverwriteConnectionString = @"Provider=Microsoft.ACE.OLEDB.12.0;Data Source=C:\new\path\database.accdb;";
-
-// Run report with new connection
 await report.RunGetData();
-var ms = new MemoryStreamGen();
+using var ms = new MemoryStreamGen();
 await report.RunRender(ms, OutputPresentationType.PDF);
 ```
 

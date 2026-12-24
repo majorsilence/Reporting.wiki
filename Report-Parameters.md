@@ -34,11 +34,11 @@ The engine binds the parameter values before executing the query.
 
 Inside report item expressions use the shorthand or the full syntax:
 
-```
-{?StartDate}                         -- shorthand
-=Parameters!StartDate.Value          -- full VB.NET syntax
-="Orders for customer " & {?CustomerName}
-```
+| Expression | |
+|---|---|
+| `={?StartDate}` | Short form |
+| `=Parameters!StartDate.Value` | Full form |
+| `="Orders for customer " & {?CustomerName}` | Joined with text |
 
 See [Expressions and Formulas](https://github.com/majorsilence/Reporting/wiki/Formulas) for the full expression reference.
 
@@ -137,14 +137,14 @@ All three formats (`Parameters +=`, `SetReportParameters`, `SetReportParametersA
 
 ## Passing parameters via RdlCmd
 
-Use the `-p:Name=Value` flag, repeating it for each parameter:
+Put the parameters after the file name, starting with `?` and separated by `&`. Keep the quotes, because most command
+lines give `&` a meaning of its own:
 
 ```bash
-RdlCmd -f "orders.rdl" -o "orders.pdf" -t pdf \
-       -p:StartDate=2024-01-01 \
-       -p:EndDate=2024-12-31 \
-       -p:CustomerId=42
+RdlCmd "/forders.rdl?StartDate=2024-01-01&EndDate=2024-12-31&CustomerId=42" "/tpdf" "/ooutput"
 ```
+
+`/o` is the folder to write to. The file is named after the report, `orders.pdf` here.
 
 See [Using RdlCmd](https://github.com/majorsilence/Reporting/wiki/Using-RdlCmd) for the full flag reference.
 

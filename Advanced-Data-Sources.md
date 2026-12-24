@@ -121,7 +121,7 @@ public sealed class AzureBlobStreamGen : IStreamGen, IDisposable
 
 // Usage
 var blobClient = containerClient.GetBlobClient("reports/sales-2024.pdf");
-await using var sg = new AzureBlobStreamGen(blobClient);
+using var sg = new AzureBlobStreamGen(blobClient);
 await report.RunRender(sg, OutputPresentationType.PDF);
 await sg.CommitAsync();
 ```

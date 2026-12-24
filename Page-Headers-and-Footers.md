@@ -26,20 +26,33 @@ To add a **Report Header** or **Report Footer**, use **Report → Report Header 
 
 Use the built-in globals in any expression inside a page header or footer:
 
-```
-={@PageNumber}                        simple page number: 1, 2, 3 …
-={@TotalPages}                        total page count
-="Page " & {@PageNumber} & " of " & {@TotalPages}
-```
+| Expression | Result |
+|---|---|
+| `={@PageNumber}` | `1`, `2`, `3`... |
+| `={@TotalPages}` | The number of pages |
+| `="Page " & {@PageNumber} & " of " & {@TotalPages}` | `Page 1 of 12` |
 
 Place a Textbox in the page footer, set its **Value** expression to the formula above, and align it right for a standard footer.
 
 ## Resetting page numbers per group
 
-To restart page numbering at 1 for each group (e.g. each customer in a multi-customer report):
+**27.x only.** To start again at page 1 for each group, such as each customer, add a `PageBreak` to the group. The designer
+has no setting for it, so switch to the report's source and add it inside the group's `<Grouping>`:
 
-1. Select the group in the table's grouping properties.
-2. Set **NewSection** to `True` on the group — this inserts a page break and resets `{@PageNumber}`.
+```xml
+<Grouping Name="ByCustomer">
+  <GroupExpressions>
+    <GroupExpression>=Fields!CustomerId.Value</GroupExpression>
+  </GroupExpressions>
+  <PageBreak>
+    <BreakLocation>Between</BreakLocation>
+    <ResetPageNumber>true</ResetPageNumber>
+  </PageBreak>
+</Grouping>
+```
+
+26.x can start each group on a new page, with `<PageBreakAtEnd>true</PageBreakAtEnd>` in the same place, but the page
+numbers carry on. To get separate numbering there, run the report once for each customer.
 
 ## Print date and execution time
 

@@ -1,12 +1,13 @@
-You can download the php wrapper for RdlCmd from the release page or you can download it from the master branch.
+The PHP wrapper has its own repository, [reporting-php](https://github.com/majorsilence/reporting-php). Its readme is the most
+up-to-date guide, and has two other wrappers that don't need .NET installed. For 27.x, see also [PHP (27.x)](27x-PHP).
 
-* https://github.com/majorsilence/Reporting/releases
-* https://github.com/majorsilence/Reporting/tree/master/LanguageWrappers/php
-    * Examples of using php ares in the Examples folder in the above link.
+```bash
+composer require majorsilence/reporting
+```
 
-Tested with php-8.4.6.
-
-The recommend way to use this code is to copy the report.php file into your project.  It is a thin layer and rarely changes.
+This page covers the wrapper that runs RdlCmd, [Report.php](https://github.com/majorsilence/reporting-php/blob/main/src/Report.php).
+RdlCmd is on the [release page](https://github.com/majorsilence/Reporting/releases). You can also copy that one file into your
+project, which is what the examples below do.
 
 # Details
 
@@ -15,11 +16,11 @@ The recommend way to use this code is to copy the report.php file into your proj
 * Class: __Report(path_to_rdl_file, path_to_rdlcmd, path_to_dotnet)__
 * Functions: 
     * __export(export_type, save_path)__
-        * export_type: "pdf", "csv", "xslx", "xml", "rtf", "tif", "html"
+        * export_type: "pdf", "csv", "xlsx", "xml", "rtf", "tif", "html"
             * If type does not match it will default to pdf
         * save_path: the directory path and file name that will be generated
     * __export_to_memory(export_type)__
-        * export type: "pdf", "csv", "xslx", "xml", "rtf", "tif", "html"
+        * export type: "pdf", "csv", "xlsx", "xml", "rtf", "tif", "html"
         * If type does not match it will default to pdf
 
 
@@ -28,7 +29,7 @@ The recommend way to use this code is to copy the report.php file into your proj
 The examples demonstrate setup and generating a report.
 
 ## basic example
-Example of calling a [basic report](https://github.com/majorsilence/Reporting/blob/master/LanguageWrappers/php/Examples/test1.php) and generating the file hello2.pdf.
+Example of calling a [basic report](https://github.com/majorsilence/reporting-php/blob/main/Examples/test1.php) and generating the file hello2.pdf.
 
 ```php
 <?php
@@ -132,7 +133,7 @@ $rpt->export("pdf", $output_directory . '/test2-parameters.pdf');
 
 ## Generate report and return the data
 
-This example generates a report and loads it into memory using the export_to_memory function.  It then [sends it to the browser to view](https://github.com/majorsilence/Reporting/blob/master/LanguageWrappers/php/Examples/test3-streaming.php) or download.
+This example generates a report and loads it into memory using the export_to_memory function.  It then [sends it to the browser to view](https://github.com/majorsilence/reporting-php/blob/main/Examples/test3-streaming.php) or download.
 
 ```php
 <?php

@@ -2,11 +2,17 @@
 
 Majorsilence Reporting covers several different use cases. This page helps you find the right starting point.
 
+The code here works in both 26.x, the current stable version, and 27.x, which is a pre-release. The desktop viewers and the
+designer differ between the two, and the sections below say how.
+
 ---
 
 ## "I want to show reports in a desktop application"
 
-Choose a viewer based on your UI framework:
+**27.x:** there is one viewer for Windows, Linux and macOS. You can use it on its own, or inside a WinForms, WPF, Avalonia,
+Uno or GTK 4 application. Start with [Hosting the viewer and designer](27x-Hosting-Controls).
+
+**26.x:** choose a viewer for your UI framework:
 
 | Framework | Viewer | Platform |
 |-----------|--------|----------|
@@ -15,9 +21,9 @@ Choose a viewer based on your UI framework:
 | Avalonia | [Avalonia Viewer](https://github.com/majorsilence/Reporting/wiki/Avalonia-Viewer) | Windows, Linux, macOS |
 | GTK# | [GTK# Viewer](https://github.com/majorsilence/Reporting/wiki/GTK-Viewer-Linux) | Linux, macOS |
 
-**Recommended for new projects:** the Avalonia viewer works on all platforms and is the most actively developed.
+In 27.x the WPF viewer package is gone, and the Avalonia and GTK# ones only get maintenance.
 
-**Minimum working example (WinForms):**
+**Minimum working example (WinForms, 26.x):**
 
 ```c#
 // One time per app instance
@@ -130,11 +136,12 @@ Next steps:
 
 ## "I want to design reports visually"
 
-Use **RdlDesigner** — a Windows application included with the project.
+Use the report designer. In 27.x it runs on Windows, Linux and macOS. In 26.x it is a Windows application.
 
+- [The report designer (27.x)](27x-Designer)
 - [Create a New Report](https://github.com/majorsilence/Reporting/wiki/Create-New-Report) — step-by-step wizard
-- [Designer Basics](https://github.com/majorsilence/Reporting/wiki/Report-Designer-Basics) — interface overview
-- [Running the Designer on Linux](https://github.com/majorsilence/Reporting/wiki/Designer-Linux) — via Wine
+- [Designer Basics](https://github.com/majorsilence/Reporting/wiki/Report-Designer-Basics) — interface overview (26.x)
+- [Running the Designer on Linux](https://github.com/majorsilence/Reporting/wiki/Designer-Linux) — via Wine (26.x)
 
 ---
 
@@ -153,8 +160,9 @@ See the [Migration to 26.x](https://github.com/majorsilence/Reporting/wiki/Migra
 | Scenario | Windows | Linux / macOS |
 |----------|---------|---------------|
 | Server-side export | `Majorsilence.Reporting.RdlEngine` + `RdlCri` | `...RdlEngine.SkiaSharp` + `...RdlCri.SkiaSharp` |
-| WinForms viewer | `Majorsilence.Reporting.RdlViewer` | — (Windows only) |
-| WPF viewer | `Majorsilence.Reporting.LibRdlWpfViewer` | — (Windows only) |
+| Viewer | `Majorsilence.Reporting.RdlViewer` | Same, in 27.x only |
+| Designer | `Majorsilence.Reporting.ReportDesigner` | Same, in 27.x only |
+| WPF viewer (26.x only) | `Majorsilence.Reporting.LibRdlWpfViewer` | — |
 | Avalonia viewer | `Majorsilence.Reporting.UI.RdlAvalonia` | Same |
 | GTK# viewer | — | `Majorsilence.Reporting.RdlGtk3` |
 | Code-first report creation | `Majorsilence.Reporting.RdlCreator` (or `.SkiaSharp`) | Same |

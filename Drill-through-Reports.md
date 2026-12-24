@@ -1,84 +1,124 @@
 # Drill-through Reports
 
-A drill-through action lets a user click a value in one report to open a second, more detailed report filtered to that value. For example, clicking a customer name in a summary report opens a detail report showing only that customer's orders.
+Drill-through lets someone click a value in one report to open a second, more detailed report. For example, clicking a
+customer's name in a summary opens that customer's orders.
 
-## Setting up a drill-through action in the designer
+> **Use a hyperlink for this.** RDL also has a **Drill Through** action, and the designer lets you choose it, but in
+> 26.0.10 and 27.0.0-alpha.23 it doesn't work: the viewers don't make it clickable, PDF files leave it out, and HTML files
+> get a link with the wrong parameter values.
 
-1. Open the parent (summary) report in the designer.
-2. Select the Textbox or field that should be clickable.
-3. Right-click → **Properties** → **Action** tab.
-4. Set **Action type** to **Drill-through report**.
-5. In the **Report** field, enter the path to the child `.rdl` file (relative to the parent report's folder).
-6. Under **Parameters**, map parent field values to child report parameters:
-   - **Parameter name** — the parameter name as defined in the child report
-   - **Value** — an expression from the parent dataset, e.g. `={CustomerId}`
+* [1. Add the link to the summary report](#1-add-the-link-to-the-summary-report)
+* [2. Set up the detail report](#2-set-up-the-detail-report)
+* [3. Open the detail report from your application](#3-open-the-detail-report-from-your-application)
+* [Avalonia viewer](#avalonia-viewer)
+* [PDF, HTML and web applications](#pdf-html-and-web-applications)
+* [Drill-through or sub-report?](#drill-through-or-sub-report)
 
-## Child report setup
+## 1. Add the link to the summary report
 
-The child report must define a [Report Parameter](https://github.com/majorsilence/Reporting/wiki/Report-Parameters) matching the name you mapped in step 6. The parameter filters the child report's dataset query:
+1. Open the summary report in the designer.
+2. Right-click the text box that should be clickable and choose **Properties**.
+3. On the **Interactivity** tab, choose **Hyperlink** and enter an expression like this one:
+
+```vb
+="report:Orders?CustomerId=" & {CustomerId}
+```
+
+`report:` is a name made up for this example, so your application can tell these links from ordinary web links. `Orders` is
+the name of the detail report. To pass more values, join them with `&`, and use `EscapeDataString` on text:
+
+```vb
+="report:Orders?CustomerId=" & {CustomerId} & "&Region=" & EscapeDataString({Region})
+```
+
+## 2. Set up the detail report
+
+Give the detail report a [parameter](https://github.com/majorsilence/Reporting/wiki/Report-Parameters) for each value in the link, and use it in the query:
 
 ```sql
--- Child report dataset SQL
 SELECT OrderId, Amount, OrderDate
 FROM Orders
 WHERE CustomerId = @CustomerId
 ```
 
-## Handling drill-through in the WinForms viewer
+## 3. Open the detail report from your application
 
-The WinForms viewer raises the `HyperlinkAction` event when any action link is clicked, including drill-through. Wire up the event to load the child report in a new window or panel:
+The viewer raises its `Hyperlink` event when someone clicks a link. This form opens the detail report in a new window:
 
 ```c#
-rdlView.HyperlinkAction += async (sender, e) =>
+using System.Windows.Forms;     // 27.x: using Majorsilence.Forms;
+using Majorsilence.Reporting.Rdl;
+using Majorsilence.Reporting.RdlViewer;
+
+public class SummaryForm : Form
 {
-    if (e.Hyperlink.StartsWith("report://", StringComparison.OrdinalIgnoreCase))
+    private readonly RdlViewer _viewer = new RdlViewer { Dock = DockStyle.Fill };
+
+    public SummaryForm(string rdlPath)
     {
-        // Parse the drill-through URL to extract report path and parameters
-        var uri = new Uri(e.Hyperlink);
-        var childPath = uri.LocalPath;
-        var query = System.Web.HttpUtility.ParseQueryString(uri.Query);
-
-        var childViewer = new RdlViewerForm(childPath, query);
-        childViewer.Show();
-        e.Handled = true;
+        Controls.Add(_viewer);
+        _viewer.Hyperlink += Viewer_Hyperlink;
+        Load += async (s, e) =>
+        {
+            await _viewer.SetSourceFile(new Uri(rdlPath));
+            await _viewer.Rebuild();
+        };
     }
-};
+
+    private async void Viewer_Hyperlink(object sender, HyperlinkEventArgs e)
+    {
+        var link = new Uri(e.Hyperlink);
+        if (link.Scheme != "report")
+            return;             // an ordinary link
+
+        e.Cancel = true;        // stop the viewer from trying to open it itself
+
+        var values = System.Web.HttpUtility.ParseQueryString(link.Query);
+        var parameters = new Dictionary<string, string>();
+        foreach (string name in values)
+            parameters[name] = values[name];
+
+        var detail = new RdlViewer { Dock = DockStyle.Fill };
+        var window = new Form { Text = "Orders", Width = 900, Height = 700 };
+        window.Controls.Add(detail);
+        window.Show();
+
+        // link.AbsolutePath is the report's name, "Orders" in this example
+        await detail.SetSourceFile(new Uri(Path.Combine(@"C:\reports", link.AbsolutePath + ".rdl")));
+        detail.SetReportParameters(parameters);
+        await detail.Rebuild();
+    }
+}
 ```
 
-See [Hyperlink Custom Action](https://github.com/majorsilence/Reporting/wiki/Hyperlink-Custom-Action) for the full event API.
+Call `RdlEngineConfig.RdlEngineConfigInit()` once when your application starts. Set `e.Cancel` before the first `await`, or
+the viewer will already have tried to open the link.
 
-## Handling drill-through in the Avalonia viewer
+See [Hyperlink Custom Action](https://github.com/majorsilence/Reporting/wiki/Hyperlink-Custom-Action) for a smaller example with screenshots.
 
-```c#
-ReportViewer.HyperlinkClicked += async (sender, e) =>
-{
-    // Open child report in a new Avalonia window
-    var childWindow = new ReportWindow(e.Hyperlink);
-    await childWindow.ShowDialog(this);
-};
+## Avalonia viewer
+
+`AvaloniaReportViewer` opens links itself with the operating system and has no event for them. Link to a web address, such as
+a page in your own web application, instead of a made-up name like `report:`.
+
+## PDF, HTML and web applications
+
+Hyperlinks also work in PDF and HTML files. A `report:` link won't open from there, so use the address of a page that shows
+the detail report:
+
+```vb
+="https://example.com/reports/orders.pdf?customerId=" & {CustomerId}
 ```
 
-## Drill-through in server-side / no-GUI output
+[ASP.NET Core MVC](https://github.com/majorsilence/Reporting/wiki/ASP-NET-Core-MVC#custom-controller-approach) has a controller that returns a report as a PDF
+and takes its parameters from the address.
 
-Drill-through is an interactive feature for viewers. In PDF, Excel, and TIFF output the links are rendered as static hyperlinks pointing to the raw action URL. In HTML output the links are rendered as `<a href>` elements.
-
-For ASP.NET Core, intercept the link URL server-side and render the child report on demand, returning it as a new HTTP response.
-
-## Drill-through vs sub-reports
+## Drill-through or sub-report?
 
 | | Drill-through | Sub-report |
 |--|--------------|------------|
-| Triggered by | User click at run time | Always rendered inline |
-| Child report visible | Only when user navigates | Embedded in parent output |
-| PDF output | Link in PDF (navigates if PDF viewer supports it) | Rendered inline in the same PDF |
-| Use case | Interactive exploration, detail-on-demand | Fixed composite reports |
+| Detail shown | After a click | Always, inside the main report |
+| Runs the detail query | Only for what is clicked | For every row that contains it |
+| Good for | Exploring on screen | Printed or saved reports that need everything |
 
-Use sub-reports when the child content must always appear in the output. Use drill-through when the detail is optional and driven by user interaction.
-
-## Passing multiple parameters
-
-Map as many parameters as needed in the Action dialog. Common patterns:
-
-- Pass a surrogate key (`CustomerId`, `OrderId`) — the child filters by ID.
-- Pass a date range — the child shows data for the clicked period.
-- Pass the parent's connection string override — the child queries the same dynamic database.
+See [Sub-reports](https://github.com/majorsilence/Reporting/wiki/Subreports).

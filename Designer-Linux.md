@@ -21,12 +21,12 @@ The RdlDesigner is a WinForms application that requires Windows. On Linux it can
     sudo pacman -S wine
     ```
 
-2. **Install .NET Desktop Runtime 8 (or newer) inside Wine:**
+2. **Install .NET 10 Desktop Runtime inside Wine:**
 
-    Download the Windows x64 `.NET Desktop Runtime` installer from [dotnet.microsoft.com](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) and run it through Wine:
+    Download the Windows x64 `.NET Desktop Runtime` installer from [dotnet.microsoft.com](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) and run it through Wine:
 
     ```bash
-    wine dotnet-desktop-runtime-8.x.x-win-x64.exe
+    wine windowsdesktop-runtime-10.x.x-win-x64.exe
     ```
 
     Follow the installer prompts inside the Wine window.
@@ -34,13 +34,13 @@ The RdlDesigner is a WinForms application that requires Windows. On Linux it can
 3. **Run the designer:**
 
     ```bash
-    wine RdlDesign.exe
+    wine ReportDesigner.exe
     ```
 
     Or point Wine at the installed path if running from a published build:
 
     ```bash
-    wine /path/to/publish/RdlDesign.exe
+    wine /path/to/publish/ReportDesigner.exe
     ```
 
 ## Known limitations
