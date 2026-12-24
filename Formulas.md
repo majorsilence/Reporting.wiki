@@ -6,6 +6,9 @@ a colour, whether an item is hidden, a sort order, a group or a filter. Text wit
 Expressions look like VB.NET, but only the functions and operators on this page work, plus any [code of your own](#your-own-code).
 Everything here works in both 26.x and 27.x unless it's marked **27.x**.
 
+Looking for something to copy? [Expression Examples](Expression-Examples) has about 40 longer ones for invoices, overdue accounts, totals, dates
+and table layout.
+
 * [Quick examples](#quick-examples)
 * [Fields, parameters and globals](#fields-parameters-and-globals)
 * [Operators](#operators)
